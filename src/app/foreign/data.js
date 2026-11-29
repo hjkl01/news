@@ -1,5 +1,71 @@
 const jsonData = [
   {
+    "id": "国外-NPR News-https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+    "pub_date": "2026-11-29 10:03:19",
+    "author": "",
+    "description": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+    "content": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+    "pub_date": "2026-11-29 06:30:32",
+    "author": "",
+    "description": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
+    "content": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Argentina's bid to stop Falklands oil drilling rejected",
+    "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-11-29 02:01:05",
+    "author": "",
+    "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+    "content": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+    "pub_date": "2026-11-29 01:32:26",
+    "author": "",
+    "description": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
+    "content": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-11-29 00:53:20",
+    "author": "",
+    "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+    "content": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+    "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-11-29 00:18:58",
+    "author": "",
+    "description": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+    "content": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
+  },
+  {
     "id": "国外-NPR News-https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
     "feed_name": "NPR News",
     "category": "国外",
@@ -20,17 +86,6 @@ const jsonData = [
     "author": "",
     "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
     "content": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Argentina's bid to stop Falklands oil drilling rejected",
-    "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-11-28 21:36:36",
-    "author": "",
-    "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-    "content": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
@@ -58,7 +113,7 @@ const jsonData = [
     "id": "国外-NPR News-https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
     "feed_name": "NPR News",
     "category": "国外",
-    "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+    "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
     "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
     "pub_date": "2026-11-28 19:32:37",
     "author": "",
@@ -121,6 +176,17 @@ const jsonData = [
     "content": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
   },
   {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+    "link": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-11-28 09:31:28",
+    "author": "",
+    "description": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
+    "content": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing."
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -152,17 +218,6 @@ const jsonData = [
     "author": "",
     "description": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
     "content": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-    "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-11-28 08:05:17",
-    "author": "",
-    "description": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-    "content": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
@@ -284,39 +339,6 @@ const jsonData = [
     "author": "",
     "description": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
     "content": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes",
-    "link": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday",
-    "pub_date": "2026-11-27 18:59:36",
-    "author": "",
-    "description": "A storm battered much of the country on Thursday, knocking out power to thousands of homes and disrupting travel. Today, Black Friday shopping deals kick off, and on Saturday New York City will hold the postponed Macy's …",
-    "content": "A storm battered much of the country on Thursday, knocking out power to thousands of homes and disrupting travel. Today, Black Friday shopping deals kick off, and on Saturday New York City will hold the postponed Macy's Thanksgiving Day Parade."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Can luxury save Macy's?",
-    "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-    "pub_date": "2026-11-27 18:01:00",
-    "author": "",
-    "description": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
-    "content": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Screen-free tweens try their hand at Dungeons & Dragons",
-    "link": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-    "pub_date": "2026-11-27 18:00:00",
-    "author": "",
-    "description": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s.",
-    "content": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",

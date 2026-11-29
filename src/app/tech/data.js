@@ -1,5 +1,720 @@
 const jsonData = [
   {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502085.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "AI短剧，正把游戏踹下吸金王座",
+    "link": "https://www.woshipm.com/ai/6502085.html",
+    "pub_date": "2026-11-29 10:38:14",
+    "author": "",
+    "description": "网易财报罕见下滑，丁磊直言短剧分流用户注意力，游戏行业增长逻辑正在失效。AI短剧以更低成本、更高效的方式抢占用户时间，甚至开始吸引中重度游戏玩家。本文剖析游戏与短剧的用户争夺战，探讨游戏行业面临的深层危机与转型挑战。 一向闷声赚大钱的网易，发布了一份罕见的难看财报，丁磊的发声，更是让整个游戏行业感受到了更大的危机。 就在前几日，网易发布2026年第三季度财报，实现净收入279亿元，同比下降1.8%；毛利润190亿元，同比增长4.8%。作…",
+    "content": "网易财报罕见下滑，丁磊直言短剧分流用户注意力，游戏行业增长逻辑正在失效。AI短剧以更低成本、更高效的方式抢占用户时间，甚至开始吸引中重度游戏玩家。本文剖析游戏与短剧的用户争夺战，探讨游戏行业面临的深层危机与转型挑战。 一向闷声赚大钱的网易，发布了一份罕见的难看财报，丁磊的发声，更是让整个游戏行业感受到了更大的危机。 就在前几日，网易发布2026年第三季度财报，实现净收入279亿元，同比下降1.8%；毛利润190亿元，同比增长4.8%。作为最重要的收入来源，游戏业务同比下滑，是拖累整体营收的主要因素。数据显示，网易三…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502232.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "link": "https://www.woshipm.com/ai/6502232.html",
+    "pub_date": "2026-11-29 10:29:45",
+    "author": "",
+    "description": "谷歌一位工程师公开Gemini 4 Neon用法：先把过时GEMINI.md删到一屏看完，旧规则会和指令打架、多耗token还易误执行。长对话分阶段收尾、记下目标和文件路径再开新会话，工具规则删示例，让模型直接读接口。 这两天转投Gemini的有福了！ 就在刚刚，谷歌版Tibo Philipp Schmid发推，分享了这几天大受好评的Gemini 4 Neon的内部打开方式，直接来了一波现场教学！ 他表示，所有使用Neon的用户，都应该…",
+    "content": "谷歌一位工程师公开Gemini 4 Neon用法：先把过时GEMINI.md删到一屏看完，旧规则会和指令打架、多耗token还易误执行。长对话分阶段收尾、记下目标和文件路径再开新会话，工具规则删示例，让模型直接读接口。 这两天转投Gemini的有福了！ 就在刚刚，谷歌版Tibo Philipp Schmid 发推，分享了这几天大受好评的Gemini 4 Neon的 内部打开方式 ，直接来了一波现场教学！ 他表示，所有使用Neon的用户，都应该好好检查一下自己的旧配置，清理过时、重复的规则。 现在，他自己的GEMIN…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6501579.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "AI创新项目在企业端怎么落地？——我理解的本体论",
+    "link": "https://www.woshipm.com/ai/6501579.html",
+    "pub_date": "2026-11-29 10:28:16",
+    "author": "",
+    "description": "AI冲击下，行业不会消失而是升级。作者结合零售归因分析和企业ELN培训平台两个实战项目，复盘如何抛开技术炫技，回归业务本源，用「人货场时」拆解经营、用「人知识动作结果」重构培训，把问题拆到最小颗粒度，让AI真正落地解决实际问题。 从2022年到2026年，AI对很多行业造成了冲击，～比如教辅教培、客服、SaaS软件、市场调研等。但我认为，AI的出现并不意味着这些行业会消失——需求依然存在，变化的是服务形态，AI推动他们升级为一种新的服务…",
+    "content": "AI冲击下，行业不会消失而是升级。作者结合零售归因分析和企业ELN培训平台两个实战项目，复盘如何抛开技术炫技，回归业务本源，用「人货场时」拆解经营、用「人知识动作结果」重构培训，把问题拆到最小颗粒度，让AI真正落地解决实际问题。 从2022年到2026年，AI对很多行业造成了冲击，～比如教辅教培、客服、SaaS软件、市场调研等。但我认为，AI的出现并不意味着这些行业会消失——需求依然存在，变化的是服务形态，AI推动他们升级为一种新的服务形态。 就像内燃机出现后，马车演变为汽车，马车夫转变为司机。因此，我个人认为，未…"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/034/069.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心",
+    "link": "https://www.ithome.com/1/034/069.htm",
+    "pub_date": "2026-11-29 10:27:12",
+    "author": "",
+    "description": "IT之家 11 月 29 日消息，据法新社报道，当地时间 28 日，谷歌宣布，因未取得符合要求的规划许可，公司按照比利时地方政府的要求暂停当地一座数据中心的建设工程。 谷歌发言人向法新社回应称：“我们按照地方政府的要求暂停施工，等待进一步指示。谷歌在比利时经营超过 15 年，始终致力于遵守当地法律。” 当地时间 26 日，比利时有关部门透露，谷歌的数据中心项目位于比利时南部沙勒罗瓦附近一处占地 50 公顷的原矿区。由于谷歌未取得规划许可…",
+    "content": "IT之家 11 月 29 日消息，据法新社报道，当地时间 28 日，谷歌宣布，因未取得符合要求的规划许可，公司按照比利时地方政府的要求 暂停当地一座数据中心的建设工程 。 谷歌发言人向法新社回应称：“我们按照地方政府的要求暂停施工，等待进一步指示。谷歌在比利时经营超过 15 年，始终致力于遵守当地法律。” 当地时间 26 日，比利时有关部门透露，谷歌的数据中心项目位于比利时南部沙勒罗瓦附近一处占地 50 公顷的原矿区。由于谷歌未取得规划许可，当局要求公司停工。 瓦隆大区政府发言人尼古拉 · 耶尔诺此前指出， 谷歌非…"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8221747.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "2026年三季度私募基金评级——债券型基金管理能力明显提升",
+    "link": "https://www.tmtpost.com/8221747.html",
+    "pub_date": "2026-11-29 10:22:17",
+    "author": "",
+    "description": "公私募基金对比来看，在相同的评价标准下，本期私募债券型基金五星级、四星级比例均高于公募对应星级的基准比例，而二星级基金占比则远低于公募。总体来看，在该基金类别下，私募债券型基金整体表现较上期出现明显提升。",
+    "content": "公私募基金对比来看，在相同的评价标准下，本期私募债券型基金五星级、四星级比例均高于公募对应星级的基准比例，而二星级基金占比则远低于公募。总体来看，在该基金类别下，私募债券型基金整体表现较上期出现明显提升。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8221742.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "营收增长与PS变化：A股一级行业五年估值位移的经济含义",
+    "link": "https://www.tmtpost.com/8221742.html",
+    "pub_date": "2026-11-29 10:21:56",
+    "author": "",
+    "description": "本文要回答三个问题：PS 的五年变化由谁推动；估值上行有多少来自重估，多少是被收入收缩推上去的；涨幅与位置是否同步——一个行业的 PS 上行，是否也抬高了它在自己五年区间里的位置。",
+    "content": "本文要回答三个问题：PS 的五年变化由谁推动；估值上行有多少来自重估，多少是被收入收缩推上去的；涨幅与位置是否同步——一个行业的 PS 上行，是否也抬高了它在自己五年区间里的位置。"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502218.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "利润率冲上44%，Boss直聘先用AI革了谁的命？",
+    "link": "https://www.woshipm.com/ai/6502218.html",
+    "pub_date": "2026-11-29 10:14:51",
+    "author": "",
+    "description": "BOSS直聘在一线城市取消免费职位名额，创始人称流失的招聘者不到2%。三季报营收24.16亿元、经调整经营利润率44.5%创新高，但月活冲到7300万的同时付费企业客户停在720万。涨价之后，自研小模型能不能挤出效率，决定了下一轮定价权。 今年秋天，BOSS直聘在一线城市推进了一场定价改革，过去免费的职位发布名额和每天1元的超低价名额陆续退场。 创始人赵鹏在三季报电话会上交了底：调价之后，放弃使用平台的招聘者比例不到2%，每付费用户平均…",
+    "content": "BOSS直聘在一线城市取消免费职位名额，创始人称流失的招聘者不到2%。三季报营收24.16亿元、经调整经营利润率44.5%创新高，但月活冲到7300万的同时付费企业客户停在720万。涨价之后，自研小模型能不能挤出效率，决定了下一轮定价权。 今年秋天，BOSS直聘在一线城市推进了一场定价改革，过去免费的职位发布名额和每天1元的超低价名额陆续退场。 创始人赵鹏在三季报电话会上交了底：调价之后，放弃使用平台的招聘者比例不到2%，每付费用户平均收入正在加速增长。 单看主业的赚钱能力，这家国内最大的在线招聘平台似乎并不缺这三…"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8221734.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "有多少“924”可以重来｜财经峰评",
+    "link": "https://www.tmtpost.com/8221734.html",
+    "pub_date": "2026-11-29 10:13:20",
+    "author": "",
+    "description": "为什么反复倡导耐心资本，而大资金都在做波段？",
+    "content": "为什么反复倡导耐心资本，而大资金都在做波段？"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8221731.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "过去五年A股一级行业市销率（PS）估值的变化趋势与周期规律",
+    "link": "https://www.tmtpost.com/8221731.html",
+    "pub_date": "2026-11-29 10:03:29",
+    "author": "",
+    "description": "本文把观察窗口从单一时点扩展到五年，以 45 个一级行业为对象，逐一标定其当前中位数 PS 在自身五年序列中的历史分位，并据此划入低估至高估的档位，进而观察各档的成因与分布形态。",
+    "content": "本文把观察窗口从单一时点扩展到五年，以 45 个一级行业为对象，逐一标定其当前中位数 PS 在自身五年序列中的历史分位，并据此划入低估至高估的档位，进而观察各档的成因与分布形态。"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502240.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "开源「反转X」插件，帮你跳出信息茧房，避开中文X圈有毒文化！",
+    "link": "https://www.woshipm.com/ai/6502240.html",
+    "pub_date": "2026-11-29 10:03:19",
+    "author": "",
+    "description": "作者开源的反转X插件按语言而非账号筛选信息流：马斯克和LeCun等人在发中文，中文博主反而说英文，辱骂直接屏蔽，回复框写中文自动译成英文。插件没有自己的服务器，文本只发给用户自选的翻译服务，国产模型月费可压到十元以内。 看了这么多条，你应该发现规律了吧…信息流现在的质量还不错，以及，最最关键的，里面马斯克和LeCun、Paul Graham等人都在发中文，而卡兹克、王川、dontbesilent等都在发英文。 这就是我刚刚推出的「反转X…",
+    "content": "作者开源的反转X插件按语言而非账号筛选信息流：马斯克和LeCun等人在发中文，中文博主反而说英文，辱骂直接屏蔽，回复框写中文自动译成英文。插件没有自己的服务器，文本只发给用户自选的翻译服务，国产模型月费可压到十元以内。 看了这么多条，你应该发现规律了吧…信息流现在的质量还不错，以及，最最关键的，里面马斯克和LeCun、Paul Graham等人都在发中文，而卡兹克、王川、dontbesilent等都在发英文。 这就是我刚刚推出的「反转X」插件，为我实现的效果。 先说清楚，截图里的每一位博主我都没意见，都是我自己关注…"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/034/065.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "“武祖”接棒“炎帝”：国漫《武动乾坤》第七季今日首播，三集连发",
+    "link": "https://www.ithome.com/1/034/065.htm",
+    "pub_date": "2026-11-29 10:03:17",
+    "author": "",
+    "description": "IT之家 11 月 29 日消息，国漫《武动乾坤》官方微博今日宣布，“武祖”林动接棒“炎帝”萧炎，新番今日开播，首播 3 集连发。 《武动乾坤》第七季终极 PV： IT之家注：动漫版《武动乾坤》改编自天蚕土豆同名小说，第一季已于 2019 年 1 月播出，今年已经是连载的第七个年头。原著小说讲述了落魄林氏子弟林动，在小貂帮助下踏上修行一途为父复仇，后闯荡天玄大陆，最终踏入祖境（武祖）护佑苍生迎战异魔皇的故事。 根据原作走向，动漫第七季将…",
+    "content": "IT之家 11 月 29 日消息，国漫《武动乾坤》官方微博今日宣布，“武祖”林动接棒“炎帝”萧炎， 新番今日开播，首播 3 集连发 。 《武动乾坤》第七季终极 PV： IT之家注：动漫版《武动乾坤》改编自天蚕土豆同名小说，第一季已于 2019 年 1 月播出，今年已经是连载的第七个年头。原著小说讲述了落魄林氏子弟林动，在小貂帮助下踏上修行一途为父复仇，后闯荡天玄大陆，最终踏入祖境（武祖）护佑苍生迎战异魔皇的故事。 根据原作走向，动漫第七季将迎来一段高燃剧情。同时宗派大赛结束后，主角林动三兄弟还将遭遇生死危机，并会开…"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+    "link": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+    "pub_date": "2026-11-29 10:00:38",
+    "author": "",
+    "description": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades.",
+    "content": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades."
+  },
+  {
+    "id": "科技-InfoQ 中文-https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+    "feed_name": "InfoQ 中文",
+    "category": "科技",
+    "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+    "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+    "pub_date": "2026-11-29 10:00:00",
+    "author": "",
+    "description": "Datadog 正在扩展其 Agent Observability 平台，新增 Online Experiments 能力，让工程团队能够基于真实生产流量比较 AI 智能体的不同版本，而不是完全依赖预定义的评估数据集。该能力将智能体评估得分与延迟、token 消耗、执行成本和错误数等运营指标结合起来，帮助团队确认对模型、提示词、检索策略或工具的改动是否真正改进了智能体。 本次发布旨在解决智能体开发中一个日益凸显的难题：在受控测试中表现更…",
+    "content": "Datadog 正在扩展其 Agent Observability 平台 ，新增 Online Experiments 能力，让工程团队能够基于真实生产流量比较 AI 智能体的不同版本，而不是完全依赖预定义的评估数据集。该能力将智能体评估得分与延迟、token 消耗、执行成本和错误数等运营指标结合起来，帮助团队确认对模型、提示词、检索策略或工具的改动是否真正改进了智能体。 本次发布旨在解决智能体开发中一个日益凸显的难题：在受控测试中表现更好的改动在面对不可预测的用户请求时行为可能会有很大不同。Datadog 将受控…"
+  },
+  {
+    "id": "科技-InfoQ 中文-https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+    "feed_name": "InfoQ 中文",
+    "category": "科技",
+    "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+    "link": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+    "pub_date": "2026-11-29 10:00:00",
+    "author": "",
+    "description": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。 12 月 18 日-19 日，2026 年 AICon 人工智能开发与应用大会 · 北京站将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 …",
+    "content": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。 12 月 18 日-19 日， 2026 年 AICon 人工智能开发与应用大会 · 北京站 将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与…"
+  },
+  {
+    "id": "科技-InfoQ 中文-https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA",
+    "feed_name": "InfoQ 中文",
+    "category": "科技",
+    "title": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+    "link": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA",
+    "pub_date": "2026-11-29 10:00:00",
+    "author": "",
+    "description": "Dropbox 工程团队发布了一篇详细文章，介绍其内部 Cookie 审计器如何验证 200 多个 Web 页面的用户同意行为，展现了企业在大规模维持隐私合规时面临的实际挑战。文章由 Yasmin McDowell 和 Lawrence Good 撰写，介绍了一套基于 Playwright 的系统。该系统会像一名注重隐私的访问者一样浏览页面，检查页面加载的 Cookie 是否符合用户明确表达的偏好。 审计器会对范围内的每个页面分别运行三…",
+    "content": "Dropbox 工程团队发布了一篇 详细文章 ，介绍其内部 Cookie 审计器如何验证 200 多个 Web 页面的用户同意行为，展现了企业在大规模维持隐私合规时面临的实际挑战。文章由 Yasmin McDowell 和 Lawrence Good 撰写，介绍了一套基于 Playwright 的系统。该系统会像一名注重隐私的访问者一样浏览页面，检查页面加载的 Cookie 是否符合用户明确表达的偏好。 审计器会对范围内的每个页面分别运行三项测试：一项模拟普通美国访问者，一项模拟欧盟访问者，第三项则发送全球隐私控制…"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+    "link": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+    "pub_date": "2026-11-29 09:59:08",
+    "author": "",
+    "description": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now.",
+    "content": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now."
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8221720.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "价值判断：涨停板的投资机会和风险提示（11月27日）｜上市公司观察",
+    "link": "https://www.tmtpost.com/8221720.html",
+    "pub_date": "2026-11-29 09:59:00",
+    "author": "",
+    "description": "盘面上半导体、通信设备、CPO 与算力领涨，银行、煤炭与家电走弱。本期6只标的分为两端：3只首板折价，收在济安定价40%一线，分别落在通信设备、零售与存储芯片方向；3只连板溢价，克来机电6连板收在定价的2倍一线，利君股份、全筑股份同为4连板，分别落在约1.7倍。",
+    "content": "盘面上半导体、通信设备、CPO 与算力领涨，银行、煤炭与家电走弱。本期6只标的分为两端：3只首板折价，收在济安定价40%一线，分别落在通信设备、零售与存储芯片方向；3只连板溢价，克来机电6连板收在定价的2倍一线，利君股份、全筑股份同为4连板，分别落在约1.7倍。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8221701.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "Anthropic上市历险记 ——一场AI资产的公开定价实验",
+    "link": "https://www.tmtpost.com/8221701.html",
+    "pub_date": "2026-11-29 09:49:03",
+    "author": "",
+    "description": "这是第一家把账本摊在公开市场面前的前沿模型公司。",
+    "content": "这是第一家把账本摊在公开市场面前的前沿模型公司。"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502216.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "豆包工作接入剪映插件实现一句话剪辑视频",
+    "link": "https://www.woshipm.com/ai/6502216.html",
+    "pub_date": "2026-11-29 09:44:49",
+    "author": "",
+    "description": "剪映插件已默认接入一家字节系办公Agent的技能连接器。作者实测一句话唤起电脑客户端完成粗剪切片，却卡在积分消耗与智能包装的三次重试上。流程最终跑通，代价是豆包侧免费、剪映侧扣费，两个额度体系之间的缝隙，成了自动化剪辑真正的边界。 小伙伴们，老马要开始投奔敌军了，开个玩笑。目前已经累计写了100篇WorkBuddy的文章，虽然WorkBuddy每个月给作为高贵的自媒体大使免费发放2000积分，但确实不够老马测试使用的。 再加上有些能力方…",
+    "content": "剪映插件已默认接入一家字节系办公Agent的技能连接器。作者实测一句话唤起电脑客户端完成粗剪切片，却卡在积分消耗与智能包装的三次重试上。流程最终跑通，代价是豆包侧免费、剪映侧扣费，两个额度体系之间的缝隙，成了自动化剪辑真正的边界。 小伙伴们，老马要开始投奔敌军了，开个玩笑。目前已经累计写了100篇WorkBuddy的文章，虽然WorkBuddy每个月给作为高贵的自媒体大使免费发放2000积分，但确实不够老马测试使用的。 再加上有些能力方面，豆包工作会更胜一筹，比如生图和生视频能力。所以不能老一棵树上吊死，就像经常有…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502230.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "黎曼猜想压缩成功！MIT全票通过：7.6万行紧凑证明无误",
+    "link": "https://www.woshipm.com/ai/6502230.html",
+    "pub_date": "2026-11-29 09:31:16",
+    "author": "",
+    "description": "7.6万行黎曼猜想形式化证明通过MIT、滑铁卢等机构验证，六个内核全部接受、零拒绝，794个模块无一被拒。Claude Code参与验证，算术界证明也由Agent编写。167年的难题被压到家用电脑一两小时可构建，读懂它的人却没多少。 就在刚刚，黎曼猜想的7.6万行证明，已正式通过全球顶级学术机构的独立验证！ 这7.6万行的形式化证明代码，一举通过了MIT、滑铁卢大学等多家全球顶级机构，以及多个独立机器证明内核的全面、交叉验证。 结果是：…",
+    "content": "7.6万行黎曼猜想形式化证明通过MIT、滑铁卢等机构验证，六个内核全部接受、零拒绝，794个模块无一被拒。Claude Code参与验证，算术界证明也由Agent编写。167年的难题被压到家用电脑一两小时可构建，读懂它的人却没多少。 就在刚刚，黎曼猜想的7.6万行证明，已正式通过全球顶级学术机构的独立验证！ 这7.6万行的形式化证明代码，一举通过了MIT、滑铁卢大学等多家全球顶级机构，以及多个独立机器证明内核的全面、交叉验证。 结果是：全部接受，零拒绝。 11月28日凌晨01:27，MIT数学家 Andrew Su…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502222.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "DeepSeek Harness最夯玩法，让你做DIY Agent达人",
+    "link": "https://www.woshipm.com/ai/6502222.html",
+    "pub_date": "2026-11-29 09:29:43",
+    "author": "",
+    "description": "DeepSeek Harness采用Cordis内核和Everything is a Plugin设计，能力按需加载。作者实测多智能体群聊薅签到积分、办公工作台出PPT、轻应用联网识图纠正错判。不用开四五个会员，代价是要自己配模型API，门槛略高。 最近都在传DeepSeek App要收费，我们很少使用网页或者App，因为DeepSeek Harness（简称DSH）才是更自由、更强大的AI Agent工具。 相比Workbuddy、C…",
+    "content": "DeepSeek Harness采用Cordis内核和Everything is a Plugin设计，能力按需加载。作者实测多智能体群聊薅签到积分、办公工作台出PPT、轻应用联网识图纠正错判。不用开四五个会员，代价是要自己配模型API，门槛略高。 最近都在传DeepSeek App要收费，我们很少使用网页或者App，因为DeepSeek Harness（简称DSH）才是更自由、更强大的AI Agent工具。 相比Workbuddy、Codex等大众熟知的Agent产品，DeepSeek Harness可能存在上手…"
+  },
+  {
+    "id": "科技-极客公园-http://www.geekpark.net/news/374627",
+    "feed_name": "极客公园",
+    "category": "科技",
+    "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
+    "link": "http://www.geekpark.net/news/374627",
+    "pub_date": "2026-11-29 09:19:43",
+    "author": "",
+    "description": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。 作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国…",
+    "content": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。 作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起。该机型首销期（首销日 + 后三天）销量接近 20 万…"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169365.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "联合华为鸿蒙突击队深度调优！WPS鸿蒙移动端安装量达8219万",
+    "link": "https://news.mydrivers.com/1/1169/1169365.htm",
+    "pub_date": "2026-11-29 09:12:48",
+    "author": "",
+    "description": "",
+    "content": "快科技11月29日消息，日前，2026开源鸿蒙技术大会在南京举行，金山办公研发总监陈旺在会上公布了WPS鸿蒙版的最新进展。 截至目前， WPS鸿蒙移动端安装量已达8219万，PC及平板端安装量达600万。 据介绍， WPS联合华为鸿蒙突击队，针对文档办公场景开展深度调优，并结合开源鸿蒙高性能算法库Fast Kit，进一步提升办公场景下的全链路使用体验。 AI方面，WPS已将端侧AI能力覆盖至高频办公场景，同时向华为小艺开放相关能力，为用户提供更加智能、高效的办公体验。 据了解，早在2024年3月，WPS就已完成鸿蒙…"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169364.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "5000张英伟达GPU！微盟4.3亿元算力采购计划出炉",
+    "link": "https://news.mydrivers.com/1/1169/1169364.htm",
+    "pub_date": "2026-11-29 09:10:13",
+    "author": "",
+    "description": "",
+    "content": "快科技11月29日消息， 微盟集团发布公告称，旗下全资附属公司微盟智算分别与英迈电子、上海赋欣签署GPU算力设备采购协议，将分批采购高性能推理GPU及配套算力设备，合计购入5000张英伟达RTX PRO 5500 Blackwell GPU，协议总金额约4.3亿元。 这是微盟集团首次披露大规模GPU采购安排，标志着公司在AI应用层之外，正式向算力基础设施层延伸。 微盟表示，通过多家供应商采购，旨在实现采购渠道多元化，提升供应稳定性与算力部署灵活性。 公告显示，本次采购将重点支持旗下AI产品的多模态推理及内容生成需求…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/it/6502158.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "腾讯产品/AI产品类岗位扩招39%，0经验 不懂技术如何高效转型AI产品经理？",
+    "link": "https://www.woshipm.com/it/6502158.html",
+    "pub_date": "2026-11-29 09:06:49",
+    "author": "",
+    "description": "2026腾讯招聘最新消息 ，AI产品岗位持续热招 其它产品经理 产品策划岗位扩招39%。今年无论是一些头部企业，还是中小厂商，从海外到国内，大中小公司都在积极拥抱讨论AI和拥抱AI。不少人也在积极规划转型做AI产品经理。 AI 相关的人才缺口已达 500 万，其中AI产品经理需求旺盛，薪资中位数再创新高，36k/月。如果是在头部公司，加上年终奖、项目奖金和期权等，一年50W不是梦想！ 随着Ai在不同业务场景中价值体现，AI产品经理岗位要…",
+    "content": "2026腾讯招聘最新消息 ，AI产品岗位持续热招 其它产品经理 产品策划岗位扩招39%。今年无论是一些头部企业，还是中小厂商，从海外到国内，大中小公司都在积极拥抱讨论AI和拥抱AI。不少人也在积极规划转型做AI产品经理。 AI 相关的人才缺口已达 500 万，其中AI产品经理需求旺盛，薪资中位数再创新高，36k/月。如果是在头部公司，加上年终奖、项目奖金和期权等，一年50W不是梦想！ 随着Ai在不同业务场景中价值体现，AI产品经理岗位要求也越发细分，B端方向成为主阵地。不少人十分心动，没有吃上移动互联网的红利，这波…"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169363.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "为改论文吃饭钱都花掉了 AI检测成大学生毕业路上最大拦路虎",
+    "link": "https://news.mydrivers.com/1/1169/1169363.htm",
+    "pub_date": "2026-11-29 08:45:11",
+    "author": "",
+    "description": "",
+    "content": "快科技11月29日消息，明明是自己一字一句写出来的毕业论文，却被检测工具判定为AI生成，这届大学生有苦难言。 据统计， 截至目前，我国已有超过100家高校将AI检测率纳入学生毕业论文审核流程，多数高校设定的警戒线落在30%至40%之间，一旦检测值越过阈值，论文便可能与盲审答辩无缘，一些学术期刊甚至把检测值前置为投稿准入门槛 。 然而尴尬的是，目前市面上的AI检测工具并不靠谱！ 有学生明明是自己写的论文，AI率却高达95%；还有学生在半小时内未对论文进行任何修改，两次检测结果竟然从71.2%降到了18.4% 。 甚至…"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8221674.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "Edge AI Daily 早报（11月29日）",
+    "link": "https://www.tmtpost.com/8221674.html",
+    "pub_date": "2026-11-29 08:44:14",
+    "author": "",
+    "description": "马斯克称谷歌拟增租SpaceX算力，高带宽集群租金上行；OpenAI反诉苹果，AI硬件入口与供应链竞争升级。iPhone Duo中国五周销量43.57万台，集邦预计2026年全球出货约500万部。三星因Maxell专利遭ITC有限排除令。Grok Bot拟公司化，智能体组织能力成门槛。Jev推动模型从生成转向决策；英伟达限制中国先进AI算力。",
+    "content": "马斯克称谷歌拟增租SpaceX算力，高带宽集群租金上行；OpenAI反诉苹果，AI硬件入口与供应链竞争升级。iPhone Duo中国五周销量43.57万台，集邦预计2026年全球出货约500万部。三星因Maxell专利遭ITC有限排除令。Grok Bot拟公司化，智能体组织能力成门槛。Jev推动模型从生成转向决策；英伟达限制中国先进AI算力。"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169362.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "华擎Taichi AQUA 360 LCD水冷亮相：双水泵 支持拓展循环水路",
+    "link": "https://news.mydrivers.com/1/1169/1169362.htm",
+    "pub_date": "2026-11-29 08:31:04",
+    "author": "",
+    "description": "",
+    "content": "快科技11月29日消息， 华擎推出了Taichi AQUA 360 LCD一体式360水冷散热器，该产品采用多项创新设计：冷头配备双水泵，支持拓展循环水路，散热器内置流量指示器。 华擎Taichi AQUA 360 LCD采用双水泵设计，既能提供双倍流速，也能为系统提供多一倍的安全冗余； 散热器还配有蜂鸣器，当其中一个水泵故障时可发出警报提醒用户。 冷头设计方面，华擎Taichi AQUA 360 LCD原生采用透明面板设计，从官方宣传物料可以看出，用户可透过冷头直接观察内部水路。 同时，该产品支持拓展磁吸式3.4…"
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "Almost every great Black Friday deal is still available",
+    "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+    "pub_date": "2026-11-29 08:29:18",
+    "author": "Cameron Faulkner",
+    "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn…",
+    "content": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your ey…"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169361.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "8587元起 vivo X500系列印度发布！Pro Max贵近5000元 这价格还是国行香",
+    "link": "https://news.mydrivers.com/1/1169/1169361.htm",
+    "pub_date": "2026-11-29 08:27:13",
+    "author": "",
+    "description": "",
+    "content": "快科技11月29日消息，日前， vivo X500系列正式在印度发布，带来vivo X500、vivo X500 Pro和vivo X500 Pro Max三款机型，将于12月3日正式开售。 相比国内市场，vivo X500系列在印度的售价明显更高，具体如下： vivo X500 12GB+256GB：119999印度卢比（快科技注：约合人民币8587元）； vivo X500 Pro 12GB+256GB：149999印度卢比（快科技注：约合人民币10734元）； vivo X500 Pro Max 12GB+2…"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/034/045.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖",
+    "link": "https://www.ithome.com/1/034/045.htm",
+    "pub_date": "2026-11-29 08:17:48",
+    "author": "",
+    "description": "感谢IT之家网友 Autumn_Dream 的线索投递！ IT之家 11 月 29 日消息，据华为无线网络公众号分享，在 2026 年非洲科技节（Africa Tech Festival）期间，华为与合作伙伴凭借“真 5G 微波回传”解决方案，获得了“年度最佳联接解决方案（Connectivity Solution of the Year）”大奖。 华为官方表示，长期以来，复杂地理环境、高昂部署成本及频谱资源紧缺等挑战，制约着非洲广大区…",
+    "content": "感谢IT之家网友 Autumn_Dream 的线索投递！ IT之家 11 月 29 日消息，据华为无线网络公众号分享，在 2026 年非洲科技节（Africa Tech Festival）期间，华为与合作伙伴凭借“真 5G 微波回传”解决方案， 获得了“年度最佳联接解决方案（Connectivity Solution of the Year）”大奖 。 华为官方表示，长期以来，复杂地理环境、高昂部署成本及频谱资源紧缺等挑战，制约着非洲广大区域实现高效、经济的 5G 网络覆盖。为破解这一难题，华为联合当地运营商深入开…"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/034/043.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高",
+    "link": "https://www.ithome.com/1/034/043.htm",
+    "pub_date": "2026-11-29 08:02:32",
+    "author": "",
+    "description": "IT之家 11 月 29 日消息，据路透社 28 日报道，Adobe Analytics 的数据显示，美国“黑色星期五”线上消费额增长 11%，达到 131 亿美元（IT之家注：现汇率约合 873.89 亿元人民币），高于预期并创下新高。消费者争相购买热门玩具和搭载 AI 功能的电子设备，同时趁着促销囤积生活必需品，以应对通胀给节日消费预算带来的压力。 Adobe 此前预计当天的线上消费额约为 129 亿美元（现汇率约合 860.55 …",
+    "content": "IT之家 11 月 29 日消息，据路透社 28 日报道，Adobe Analytics 的数据显示，美国“黑色星期五”线上消费额增长 11%， 达到 131 亿美元 （IT之家注：现汇率约合 873.89 亿元人民币） ，高于预期并创下新高 。消费者争相购买热门玩具和搭载 AI 功能的电子设备，同时趁着促销囤积生活必需品，以应对通胀给节日消费预算带来的压力。 Adobe 此前预计当天的线上消费额约为 129 亿美元 （现汇率约合 860.55 亿元人民币） 。为吸引受到通胀和高油价困扰的美国消费者，零售商纷纷推出…"
+  },
+  {
+    "id": "科技-InfoQ 中文-https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+    "feed_name": "InfoQ 中文",
+    "category": "科技",
+    "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+    "link": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+    "pub_date": "2026-11-29 08:00:00",
+    "author": "",
+    "description": "Microsoft 发布了 Azure Logic Apps Standard 本地命令行界面的公开预览版，并以 Azure CLI 的 logicapp 扩展形式提供。此前，该工具只能管理已经部署的应用；如今，它增加了项目创建、工作流编写、本地运行时、连接器与连接管理、运行记录检查以及测试脚手架等功能，使开发者无须使用 Visual Studio Code，也能创建、运行和测试 Standard 工作流。 在 Azure CLI 2.…",
+    "content": "Microsoft 发布了 Azure Logic Apps Standard 本地命令行界面的公开预览版，并以 Azure CLI 的 logicapp 扩展形式提供。此前，该工具只能管理已经部署的应用；如今，它增加了项目创建、工作流编写、本地运行时、连接器与连接管理、运行记录检查以及测试脚手架等功能，使开发者无须使用 Visual Studio Code，也能创建、运行和测试 Standard 工作流。 在 Azure CLI 2.67.0 或更高版本中，首次运行 az logicapp developer 命…"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/034/039.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露",
+    "link": "https://www.ithome.com/1/034/039.htm",
+    "pub_date": "2026-11-29 07:50:37",
+    "author": "",
+    "description": "IT之家 11 月 29 日消息，据路透社报道，负责 SAT 大学入学考试运营的美国大学理事会表示，黑客侵入了用于新建账号和提交助学金申请的相关系统，这也是近期大型机构接连遭遇网络攻击事件中的最新一起。 据IT之家了解，这家非营利机构同时承办大学先修课程考试，运营一套应用广泛的大学助学金申请服务。其在当地时间周五晚间发布声明称，本次数据泄露事件导致部分用户的基础账号信息暴露，黑客还在部分情况下发起了密码重置操作。 这次攻击瞄准的是美国高…",
+    "content": "IT之家 11 月 29 日消息，据路透社报道，负责 SAT 大学入学考试运营的美国大学理事会表示，黑客侵入了用于新建账号和提交助学金申请的相关系统，这也是近期大型机构接连遭遇网络攻击事件中的最新一起。 据IT之家了解，这家非营利机构同时承办大学先修课程考试，运营一套应用广泛的大学助学金申请服务。其在当地时间周五晚间发布声明称，本次数据泄露事件导致部分用户的基础账号信息暴露，黑客还在部分情况下发起了密码重置操作。 这次攻击瞄准的是美国高等教育体系里一个关键入口。每年有数百万学生使用美国大学理事会的相关服务申请大学、…"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+    "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
+    "pub_date": "2026-11-29 07:47:11",
+    "author": "",
+    "description": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+    "content": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend."
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/034/036.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
+    "link": "https://www.ithome.com/1/034/036.htm",
+    "pub_date": "2026-11-29 07:35:14",
+    "author": "",
+    "description": "“IT早报”时间，大家好，现在是 2026 年 11 月 29 日星期日，今天的重要科技资讯有： 1. 实测电视开机仍有广告引热议：小米客服称可向其申请关闭，消息称海信商场展示机已无广告 11 月 27 日，国家广播电视总局第 17 号令与第 18 号令正式施行，有线电视与 IPTV 广告禁令正式生效。据大风新闻 28 日报道，记者走访商场，实测 10 个品牌的电视机，仅小米电视仍存在开机广告。小米客服对此表示，小米电视属于互联网电视（…",
+    "content": "“IT早报”时间，大家好，现在是 2026 年 11 月 29 日星期日，今天的重要科技资讯有： 1. 实测电视开机仍有广告引热议：小米客服称可向其申请关闭，消息称海信商场展示机已无广告 11 月 27 日，国家广播电视总局第 17 号令与第 18 号令正式施行，有线电视与 IPTV 广告禁令正式生效。据大风新闻 28 日报道，记者走访商场，实测 10 个品牌的电视机，仅小米电视仍存在开机广告。小米客服对此表示，小米电视属于互联网电视（OTT），用户只能向客服申请关闭开机广告，申请提交后，会在 24 小时内协助关闭…"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
+    "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
+    "pub_date": "2026-11-29 06:33:42",
+    "author": "",
+    "description": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
+    "content": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30."
+  },
+  {
+    "id": "科技-TechCrunch-https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "feed_name": "TechCrunch",
+    "category": "科技",
+    "title": "Iran reportedly used Starlink in military operations against U.S.",
+    "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "pub_date": "2026-11-29 06:28:01",
+    "author": "",
+    "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    "content": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
+    "link": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+    "pub_date": "2026-11-29 05:30:00",
+    "author": "",
+    "description": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes.",
+    "content": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes."
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+    "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+    "pub_date": "2026-11-29 05:15:00",
+    "author": "Sheena Vasani",
+    "description": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and G…",
+    "content": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Fri…"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
+    "link": "https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
+    "pub_date": "2026-11-29 05:01:24",
+    "author": "",
+    "description": "My go-to frying pan, a deep sauté pan for one-pot dinners, and a countertop-worthy pepper mill are all on sale for Black Friday.",
+    "content": "My go-to frying pan, a deep sauté pan for one-pot dinners, and a countertop-worthy pepper mill are all on sale for Black Friday."
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
+    "link": "https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
+    "pub_date": "2026-11-29 05:00:00",
+    "author": "",
+    "description": "It’s not often that buying the newest tech is also the better bargain. This is one of those times.",
+    "content": "It’s not often that buying the newest tech is also the better bargain. This is one of those times."
+  },
+  {
+    "id": "科技-TechCrunch-https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "feed_name": "TechCrunch",
+    "category": "科技",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "pub_date": "2026-11-29 04:45:00",
+    "author": "",
+    "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "content": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
+    "link": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
+    "pub_date": "2026-11-29 04:19:56",
+    "author": "",
+    "description": "Black Friday sales are still going strong on our favorite air purifiers from Coway, Levoit, Air Doctor, and more.",
+    "content": "Black Friday sales are still going strong on our favorite air purifiers from Coway, Levoit, Air Doctor, and more."
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "A tech girlie’s Black Friday guide to fabulous nails",
+    "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+    "pub_date": "2026-11-29 04:15:00",
+    "author": "Victoria Song",
+    "description": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in b…",
+    "content": "You may have noticed some chic press-on nails in The Verge ’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like B…"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
+    "link": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/",
+    "pub_date": "2026-11-29 04:15:00",
+    "author": "",
+    "description": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
+    "content": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo."
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "People are pissed about Shrek 5’s new look",
+    "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+    "pub_date": "2026-11-29 04:04:57",
+    "author": "Terrence O’Brien",
+    "description": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dr…",
+    "content": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June . But today's post, showin…"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/best-black-friday-camera-deals-11-28-26/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "The Best Black Friday Action Camera Deals (2026)",
+    "link": "https://www.wired.com/story/best-black-friday-camera-deals-11-28-26/",
+    "pub_date": "2026-11-29 04:00:00",
+    "author": "",
+    "description": "Action cameras are perfect for capturing travel adventures, recording social media vlogs, and more. Grab one for less today with these Black Friday deals.",
+    "content": "Action cameras are perfect for capturing travel adventures, recording social media vlogs, and more. Grab one for less today with these Black Friday deals."
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+    "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+    "pub_date": "2026-11-29 03:15:00",
+    "author": "Brad Bourque",
+    "description": "The Birdbuddy Nook, ready to spot some birds. | Photo: Jennifer Pattison Tuohy / The Verge If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup o…",
+    "content": "The Birdbuddy Nook, ready to spot some birds. | Photo: Jennifer Pattison Tuohy / The Verge If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black …"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
+    "link": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/",
+    "pub_date": "2026-11-29 03:00:00",
+    "author": "",
+    "description": "It’s our favorite portable Bluetooth speaker for three reasons—namely portability, durability, and sound quality.",
+    "content": "It’s our favorite portable Bluetooth speaker for three reasons—namely portability, durability, and sound quality."
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "pub_date": "2026-11-29 02:54:58",
+    "author": "Terrence O’Brien",
+    "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and bui…",
+    "content": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users wou…"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
+    "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
+    "pub_date": "2026-11-29 02:30:00",
+    "author": "",
+    "description": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit.",
+    "content": "Give your DoorDash habit a much-needed intervention with a nutritious meal kit."
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+    "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+    "pub_date": "2026-11-29 02:15:00",
+    "author": "Brad Bourque",
+    "description": "The aptly titled SharePower comes in four colors, including a crystal pink option. | Image: Nimble Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Ama…",
+    "content": "The aptly titled SharePower comes in four colors, including a crystal pink option. | Image: Nimble Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 …"
+  },
+  {
+    "id": "科技-TechCrunch-https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "feed_name": "TechCrunch",
+    "category": "科技",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "pub_date": "2026-11-29 01:46:47",
+    "author": "",
+    "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "content": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "The Best Hatch Black Friday Deals (2026)",
+    "link": "https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/",
+    "pub_date": "2026-11-29 01:46:22",
+    "author": "",
+    "description": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30.",
+    "content": "Grab the Hatch Sleep Clock for $188 (25 percent off) through November 30."
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+    "link": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+    "pub_date": "2026-11-29 01:15:00",
+    "author": "Allison Johnson",
+    "description": "The Pixel 11 Pro can now be had starting at $749, which is a far more approachable price. | Photo: David Imel / The Verge Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are g…",
+    "content": "The Pixel 11 Pro can now be had starting at $749, which is a far more approachable price. | Photo: David Imel / The Verge Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a …"
+  },
+  {
+    "id": "科技-TechCrunch-https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+    "feed_name": "TechCrunch",
+    "category": "科技",
+    "title": "This new sports app is designed specifically for women’s sports",
+    "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+    "pub_date": "2026-11-29 00:43:39",
+    "author": "",
+    "description": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+    "content": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling."
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "Here’s what other Verge readers bought during Black Friday",
+    "link": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+    "pub_date": "2026-11-29 00:17:05",
+    "author": "Cameron Faulkner",
+    "description": "The Xteink X4 Classic has been a popular product during Black Friday. | Photo: Andrew Liszewski / The Verge We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to s…",
+    "content": "The Xteink X4 Classic has been a popular product during Black Friday. | Photo: Andrew Liszewski / The Verge We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major f…"
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+    "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+    "pub_date": "2026-11-29 00:04:47",
+    "author": "Terrence O’Brien",
+    "description": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, whic…",
+    "content": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters . The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressur…"
+  },
+  {
+    "id": "科技-Solidot-https://www.solidot.org/story?sid=86020",
+    "feed_name": "Solidot",
+    "category": "科技",
+    "title": "图书作者指控英伟达做种盗版电子书",
+    "link": "https://www.solidot.org/story?sid=86020",
+    "pub_date": "2026-11-28 23:37:07",
+    "author": "",
+    "description": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来…",
+    "content": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF 文件中提取 token 去构建差异化模…"
+  },
+  {
+    "id": "科技-爱范儿-https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
+    "feed_name": "爱范儿",
+    "category": "科技",
+    "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+    "link": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
+    "pub_date": "2026-11-28 23:09:52",
+    "author": "",
+    "description": "猛将也懂兵法，可当帅才。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "content": "猛将也懂兵法，可当帅才。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+    "id": "科技-Solidot-https://www.solidot.org/story?sid=86019",
+    "feed_name": "Solidot",
+    "category": "科技",
+    "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+    "link": "https://www.solidot.org/story?sid=86019",
+    "pub_date": "2026-11-28 23:03:53",
+    "author": "",
+    "description": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几…",
+    "content": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻…"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/034/022.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "美国航空公司两架客机发生擦碰事故，其中一架客机的翼梢小翼撞断",
+    "link": "https://www.ithome.com/1/034/022.htm",
+    "pub_date": "2026-11-28 22:55:30",
+    "author": "",
+    "description": "IT之家 11 月 28 日消息，据央视新闻今日报道，美国航空公司两架客机 27 日在罗纳德 · 里根华盛顿国家机场发生机翼擦碰事故，其中一架客机的翼梢小翼撞断，所幸没有人员伤亡。 报道提到，这两架客机机型均为波音 737，航班号分别是 638 和 2152，一架目的地为达拉斯，另一架计划飞往芝加哥。 事故发生在客机滑行前往跑道期间。空管无线电通话录音显示，638 航班于 27 日 17 时许准备起飞时，机长报告说该机位置略微越过了等待…",
+    "content": "IT之家 11 月 28 日消息，据央视新闻今日报道，美国航空公司两架客机 27 日在罗纳德 · 里根华盛顿国家机场发生机翼擦碰事故， 其中一架客机的翼梢小翼撞断 ，所幸没有人员伤亡。 报道提到，这两架客机机型均为波音 737，航班号分别是 638 和 2152，一架目的地为达拉斯，另一架计划飞往芝加哥。 事故发生在客机滑行前往跑道期间。空管无线电通话录音显示，638 航班于 27 日 17 时许准备起飞时，机长报告说该机位置略微越过了等待线， 机翼与紧随其后的一架客机发生擦碰 。 其中一架飞机上的一名乘客回忆说：…"
+  },
+  {
+    "id": "科技-爱范儿-https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
+    "feed_name": "爱范儿",
+    "category": "科技",
+    "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
+    "link": "https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
+    "pub_date": "2026-11-28 22:49:04",
+    "author": "",
+    "description": "纯电很猛，但纯电不是全部，更不是长城的全部。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "content": "纯电很猛，但纯电不是全部，更不是长城的全部。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/034/021.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "【视频】车展逛累了，来奇瑞风云展台喝杯咖啡",
+    "link": "https://www.ithome.com/1/034/021.htm",
+    "pub_date": "2026-11-28 22:32:43",
+    "author": "",
+    "description": "广州车展逛累了，被奇瑞风云展台旁的 F.LAB 咖啡救了——「去班味·冷萃」一口下去，卸下奔波疲惫。坐进风云A9，将座椅放平，喧嚣在外，松弛在内，切身感受其带来的治愈第三空间。生活不将就，相逢见风云。 点击关注IT之家视频号 广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。",
+    "content": "广州车展逛累了，被奇瑞风云展台旁的 F.LAB 咖啡救了——「去班味·冷萃」一口下去，卸下奔波疲惫。坐进风云A9，将座椅放平，喧嚣在外，松弛在内，切身感受其带来的治愈第三空间。生活不将就，相逢见风云。 点击关注IT之家视频号 广告声明：文内含有的对外跳转链接（包括不限于超链接、二维码、口令等形式），用于传递更多信息，节省甄选时间，结果仅供参考，IT之家包含外链的文章均包含本声明。"
+  },
+  {
     "id": "科技-爱范儿-https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign",
     "feed_name": "爱范儿",
     "category": "科技",
@@ -9,6 +724,17 @@ const jsonData = [
     "author": "",
     "description": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
     "content": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502170.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "AI 健康的三种“疗法”：京东筑基、字节解绑、阿里融合",
+    "link": "https://www.woshipm.com/ai/6502170.html",
+    "pub_date": "2026-11-28 22:10:25",
+    "author": "",
+    "description": "阿里健康、字节、京东健康近期动作频频，共同宣告医疗赛道“流量为王”时代终结。从京东深耕新药供应链，到字节拆分小荷押注AI医疗，再到阿里健康定位“AI健康管家”，巨头们正将AI能力与产业纵深融合，开启AI健康管理的新阶段。本文深度解析三大巨头的战略调整与行业逻辑。 最近，AI健康领域发生了一些新变化。 11月25日，在2027财年中期业绩分析师会议上，阿里健康董事会主席兼首席执行官余涌明确了下一阶段的战略重心——做中国家庭长期可托付的AI…",
+    "content": "阿里健康、字节、京东健康近期动作频频，共同宣告医疗赛道“流量为王”时代终结。从京东深耕新药供应链，到字节拆分小荷押注AI医疗，再到阿里健康定位“AI健康管家”，巨头们正将AI能力与产业纵深融合，开启AI健康管理的新阶段。本文深度解析三大巨头的战略调整与行业逻辑。 最近，AI健康领域发生了一些新变化。 11月25日，在2027财年中期业绩分析师会议上，阿里健康董事会主席兼首席执行官余涌明确了下一阶段的战略重心——做中国家庭长期可托付的AI健康管家。 阿里健康由此开启新一轮战略调整。 不只是阿里健康。 11月，字节计划…"
   },
   {
     "id": "科技-Wired-https://www.wired.com/story/black-friday-best-buy-deals-11-28-2026/",
@@ -22,17 +748,6 @@ const jsonData = [
     "content": "Score deals on WIRED-tested headphones, laptops, and soundbars."
   },
   {
-    "id": "科技-The Verge-https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-    "link": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-    "pub_date": "2026-11-28 22:00:00",
-    "author": "Jennifer Pattison Tuohy",
-    "description": "The Alexa Photo Frame is a smart speaker disguised as a digital photo frame. | Photo by Jennifer Pattison Tuohy / The Verge I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark…",
-    "content": "The Alexa Photo Frame is a smart speaker disguised as a digital photo frame. | Photo by Jennifer Pattison Tuohy / The Verge I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of…"
-  },
-  {
     "id": "科技-TechCrunch-https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "feed_name": "TechCrunch",
     "category": "科技",
@@ -42,17 +757,6 @@ const jsonData = [
     "author": "",
     "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
     "content": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-  },
-  {
-    "id": "科技-The Verge-https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "Almost every great Black Friday deal is still happening this weekend",
-    "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-    "pub_date": "2026-11-28 21:57:03",
-    "author": "Cameron Faulkner",
-    "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn…",
-    "content": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your ey…"
   },
   {
     "id": "科技-Solidot-https://www.solidot.org/story?sid=86018",
@@ -66,17 +770,6 @@ const jsonData = [
     "content": "Nala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。 结果claude花了20分钟用汇编写了个微缩版本，可以在PC上直接启动并且进入打方块游戏，游戏是用Scheme写的，用我的Laco编译器编译的。理论上如果bios支持legacy CSM的话，是可以直接把这7KB镜像烧入软盘或者U盘直接启动的，否则只能在qemu上启动。 我认为这是AI试图挑战old-school hacker的一…"
   },
   {
-    "id": "科技-IT 之家-https://www.ithome.com/1/034/011.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "记者实测十品牌仅小米电视有开机广告：客服回应称属互联网电视（OTT），用户只能向其申请关闭",
-    "link": "https://www.ithome.com/1/034/011.htm",
-    "pub_date": "2026-11-28 21:30:44",
-    "author": "",
-    "description": "IT之家 11 月 28 日消息，昨日（11 月 27 日），国家广播电视总局第 17 号令与第 18 号令正式施行。两项规定均明确，有线电视与 IPTV 运营服务提供者应坚持直播优先原则，不得播放开机广告。 图源：Pexels 据大风新闻今日报道，华商报大风新闻记者走访商场，实测 TCL、卡萨帝、创维、飞利浦、长虹、东芝、海信、华为、小米、三星等 10 个品牌的电视机，通过遥控器或电视机设置的开关按钮尝试，仅小米电视仍存在开机广告。 …",
-    "content": "IT之家 11 月 28 日消息，昨日（11 月 27 日），国家广播电视总局第 17 号令与第 18 号令正式施行。两项规定均明确， 有线电视与 IPTV 运营服务提供者应坚持直播优先原则 ，不得播放开机广告 。 图源：Pexels 据大风新闻今日报道，华商报大风新闻记者走访商场，实测 TCL、卡萨帝、创维、飞利浦、长虹、东芝、海信、华为、小米、三星等 10 个品牌的电视机，通过遥控器或电视机设置的开关按钮尝试， 仅小米电视仍存在开机广告 。 报道提到，小米客服对此表示， 小米电视属于互联网电视（OTT），用户只…"
-  },
-  {
     "id": "科技-钛媒体-https://www.tmtpost.com/8220970.html",
     "feed_name": "钛媒体",
     "category": "科技",
@@ -88,17 +781,6 @@ const jsonData = [
     "content": "外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。"
   },
   {
-    "id": "科技-The Verge-https://www.theverge.com/tech/1042700/change-these-tv-settings",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "Here’s how to make that new Black Friday TV look its best",
-    "link": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-    "pub_date": "2026-11-28 21:00:00",
-    "author": "John Higgins",
-    "description": "TVs can be a lot of money. Make them look their best. It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it…",
-    "content": "TVs can be a lot of money. Make them look their best. It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… o…"
-  },
-  {
     "id": "科技-钛媒体-https://www.tmtpost.com/8220533.html",
     "feed_name": "钛媒体",
     "category": "科技",
@@ -108,17 +790,6 @@ const jsonData = [
     "author": "",
     "description": "美团Q3扭亏，利润修复下仍存长期增长待解问题。",
     "content": "美团Q3扭亏，利润修复下仍存长期增长待解问题。"
-  },
-  {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169338.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "田曦薇手持vivo S70系列甜美出镜！蓝厂新一代人像旗舰驾到",
-    "link": "https://news.mydrivers.com/1/1169/1169338.htm",
-    "pub_date": "2026-11-28 20:57:05",
-    "author": "",
-    "description": "",
-    "content": "快科技11月28日消息，有网友在社交平台上晒出了田曦薇的广告拍摄路透图，她手中拿的正是尚未发布的vivo S70系列。 据悉，vivo S70系列包含标准版和旗舰版两款机型，新品将于12月份正式发布，继续由田曦薇担任代言人。 如图所示，vivo S70系列采用全新的简约三摄DECO，左侧两颗镜头纵向排列，预计分别为主摄和潜望长焦，右侧则为超广角镜头，搭配直角中框设计，整体简洁耐看。 作为新一代人像旗舰，vivo S70系列此次重点在“光”上发力，进一步提升暗光人像拍摄体验。 据官方介绍，vivo S70旗舰版搭载全…"
   },
   {
     "id": "科技-钛媒体-https://www.tmtpost.com/8221264.html",
@@ -152,17 +823,6 @@ const jsonData = [
     "author": "",
     "description": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
     "content": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games."
-  },
-  {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169337.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "GTA系列很难走出美国了！R星高管透露：内部很少讨论将游戏背景设在其他国家",
-    "link": "https://news.mydrivers.com/1/1169/1169337.htm",
-    "pub_date": "2026-11-28 20:49:14",
-    "author": "",
-    "description": "",
-    "content": "快科技11月28日消息， 随着《GTA6》正式发售，外界对于《侠盗猎车手》系列下一部作品的地图设定产生了诸多讨论。不过，R星最新表态显示，该系列短期内走出美国的可能性并不大。 R星北方工作室联合负责人罗布·尼尔森（Rob Nelson）近日接受Eurogamer采访时透露， 开发团队内部很少讨论将GTA系列游戏的故事背景设定在美国以外的地区。 尼尔森表示，确定故事发生地点是R星开发GTA新作时最先进行的决策之一，因为地图设定将直接影响游戏玩法、角色塑造以及剧情设计。 在开发《GTA6》时，团队很快就确定了以美国佛罗…"
   },
   {
     "id": "科技-Wired-https://www.wired.com/story/best-black-friday-dyson-vacuum-deals-11-28-2026/",
@@ -253,61 +913,6 @@ const jsonData = [
     "content": "AI把做软件变成一种小红书社区表达。"
   },
   {
-    "id": "科技-IT 之家-https://www.ithome.com/1/034/002.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "利用 NFC 贴卡转账，虚假投资理财诈骗新套路曝光",
-    "link": "https://www.ithome.com/1/034/002.htm",
-    "pub_date": "2026-11-28 20:32:46",
-    "author": "",
-    "description": "感谢IT之家网友 不一样的体验 的线索投递！ IT之家 11 月 28 日消息，据央视新闻 11 月 28 日报道，北京市西城区一位市民在社交平台咨询炒股时被诈骗分子盯上，后被诱导以手机 NFC 贴卡方式转账，实际损失 15.8 万元。 报道称，为规避侦查、掩盖作案痕迹，诈骗分子没有使用主流聊天软件，而是诱导当事人下载一款小众阅读类 App 作为专属联络工具，并将其拉入所谓“证券内部拉升交流群”。群内不断发布虚假盈利截图、收益晒单，营造…",
-    "content": "感谢IT之家网友 不一样的体验 的线索投递！ IT之家 11 月 28 日消息，据央视新闻 11 月 28 日报道，北京市西城区一位市民在社交平台咨询炒股时被诈骗分子盯上，后被诱导以手机 NFC 贴卡方式转账， 实际损失 15.8 万元 。 报道称，为规避侦查、掩盖作案痕迹，诈骗分子没有使用主流聊天软件，而是诱导当事人下载一款 小众阅读类 App 作为专属联络工具，并将其拉入所谓“证券内部拉升交流群”。群内不断发布虚假盈利截图、收益晒单，营造全员盈利、手握内幕消息的假象。 随后，骗子发送陌生链接，诱导当事人下载名为…"
-  },
-  {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169336.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "黄仁勋又摊上事了！GTX 10系显卡挖矿旧账被翻出：英伟达拟支付19.45亿元和解",
-    "link": "https://news.mydrivers.com/1/1169/1169336.htm",
-    "pub_date": "2026-11-28 20:31:43",
-    "author": "",
-    "description": "",
-    "content": "快科技11月28日消息，据报道， 近日，英伟达已同意支付2.9亿美元（约合人民币19.45亿元），以解决2018年加密货币挖矿热潮期间GeForce游戏显卡销售收入披露引发的集体诉讼。这场持续近8年的法律纠纷终于迎来新进展。 此次诉讼主要涉及GeForce GTX 10系列显卡。当时加密货币挖矿需求爆发，大量矿工购买原本面向游戏玩家的GeForce显卡，用于加密货币挖矿。 原告指控，英伟达将矿工购买GeForce显卡产生的销售收入计入游戏业务，却未充分披露挖矿需求对游戏业务增长的贡献，并让投资者认为挖矿收入主要来自…"
-  },
-  {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169335.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "韩国女主播直播突遇意外！iPhone Duo刚展开就爆屏：当场被吓到",
-    "link": "https://news.mydrivers.com/1/1169/1169335.htm",
-    "pub_date": "2026-11-28 20:30:30",
-    "author": "",
-    "description": "",
-    "content": "快科技11月28日消息， 据媒体报道，韩国一位女主播在直播时展开苹果折叠屏iPhone Duo，没想到内屏突然爆裂，女主播当场被吓了一跳。 这一情况与iPhone Duo首销期间出现的裂屏事件类似，手机内屏沿中央折痕开裂，并伴有亮线、漏液等现象。当时苹果承认少量设备存在内屏问题，并承诺为受影响用户提供售后换机服务。 针对这一问题，知名拆解机构iFixit曾结合CT扫描、实机拆解及苹果专利文件构建铰链3D模型，并将用户反馈的屏幕损坏位置与内部结构进行比对。 结果发现，屏幕损坏位置高度集中在右半屏中间偏下区域，恰好位于…"
-  },
-  {
-    "id": "科技-IT 之家-https://www.ithome.com/1/034/000.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "小米武汉科技园开园：雷军现身，与嘉宾一起喝小米粥",
-    "link": "https://www.ithome.com/1/034/000.htm",
-    "pub_date": "2026-11-28 20:26:02",
-    "author": "",
-    "description": "感谢IT之家网友 linlin1976 的线索投递！ IT之家 11 月 28 日消息，11 月 28 日，小米武汉科技园举行开园活动，小米创办人、董事长兼 CEO 雷军现身活动现场，和嘉宾一起举杯共饮小米粥。 据介绍，开园启动装置设有 9 条启动线，既代表目前已有九大业务板块落地小米武汉区域总部，也象征着小米扎根武汉持续成长的 9 年。 IT之家从公开信息获悉，小米武汉科技园是小米集团在武汉东湖高新区（光谷）重点建设的研发与产业园区，…",
-    "content": "感谢IT之家网友 linlin1976 的线索投递！ IT之家 11 月 28 日消息，11 月 28 日，小米武汉科技园举行开园活动，小米创办人、董事长兼 CEO 雷军现身活动现场， 和嘉宾一起举杯共饮小米粥 。 据介绍，开园启动装置设有 9 条启动线，既代表目前已有九大业务板块落地小米武汉区域总部，也象征着小米扎根武汉持续成长的 9 年。 IT之家从公开信息获悉，小米武汉科技园是小米集团在武汉东湖高新区（光谷）重点建设的研发与产业园区，目前已基本建成并投入使用，承载小米在人工智能、大数据、智能硬件及家电业务等方…"
-  },
-  {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1169/1169334.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "新规落地小米电视开机仍有广告 小米客服回应：属于互联网电视 可申请关闭",
-    "link": "https://news.mydrivers.com/1/1169/1169334.htm",
-    "pub_date": "2026-11-28 20:19:01",
-    "author": "",
-    "description": "",
-    "content": "快科技11月28日消息，近日，有三名网友分别测试了家中的小米、海信、海尔电视，开机时仍能看到广告。 对此，小米客服回应称，小米电视属于互联网电视（OTT），用户可以联系客服申请关闭开机广告。目前，小米没有通过版本更新调整开机广告系统的计划。 网友的疑问来自11月27日起施行的两部新规——《有线广播电视运营服务管理规定》和《交互式网络电视运营服务管理暂行规定》。 两部规定明确，有线电视和交互式网络电视（IPTV）运营服务应优先提供直播，实现开机看全屏直播，设置频道回看入口，并且不得播放开机广告。 此次两部新规直接约束…"
-  },
-  {
     "id": "科技-Solidot-https://www.solidot.org/story?sid=86016",
     "feed_name": "Solidot",
     "category": "科技",
@@ -350,17 +955,6 @@ const jsonData = [
     "author": "",
     "description": "Kindles are getting costlier faster than they're getting better.",
     "content": "Kindles are getting costlier faster than they're getting better."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "The 29 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
-    "link": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
-    "pub_date": "2026-11-28 20:00:04",
-    "author": "",
-    "description": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.",
-    "content": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30."
   },
   {
     "id": "科技-Wired-https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
@@ -418,28 +1012,6 @@ const jsonData = [
     "content": "A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever."
   },
   {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8221485.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
-    "link": "https://www.tmtpost.com/8221485.html",
-    "pub_date": "2026-11-28 18:37:58",
-    "author": "",
-    "description": "（11月23日~11月28日）黄仁勋将于12月3日出席美国国会参议院听证会；马斯克称SpaceX AI已落后对手，出租算力比自研更划算；月之暗面宣布Kimi科研支持计划开放申请",
-    "content": "（11月23日~11月28日）黄仁勋将于12月3日出席美国国会参议院听证会；马斯克称SpaceX AI已落后对手，出租算力比自研更划算；月之暗面宣布Kimi科研支持计划开放申请"
-  },
-  {
-    "id": "科技-IT 之家-https://www.ithome.com/1/033/979.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起",
-    "link": "https://www.ithome.com/1/033/979.htm",
-    "pub_date": "2026-11-28 18:36:26",
-    "author": "",
-    "description": "IT之家 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD观测 今日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。 作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起。该机型首销期（首销日 + 后三天）销量接近 2…",
-    "content": "IT之家 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD观测 今日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台 。 作为参考，苹果在 2026 年秋季发布会上 发布了旗下首款折叠屏手机 iPhone Duo ，10 月 23 日正式发售，国行定价 15,999 元起。 该机型首销期（首销日 + 后三天）销量接近 20 万台 。 IT之家注： iPhone Duo 采用可折叠设计，配备…"
-  },
-  {
     "id": "科技-Wired-https://www.wired.com/story/best-black-friday-deals-under-100-11-28-2026/",
     "feed_name": "Wired",
     "category": "科技",
@@ -495,17 +1067,6 @@ const jsonData = [
     "content": "Whether you’re shopping for a new Kindle or looking to break free from Amazon’s ecosystem, Black Friday is one of the best times to shop for a new e-reader."
   },
   {
-    "id": "科技-Wired-https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-    "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-    "pub_date": "2026-11-28 17:08:13",
-    "author": "",
-    "description": "It's time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-    "content": "It's time to shop the very best Black Friday deals on the very best tech gadgets we recommend."
-  },
-  {
     "id": "科技-Wired-https://www.wired.com/story/black-friday-coffee-espresso-deals-11-28-2026/",
     "feed_name": "Wired",
     "category": "科技",
@@ -559,17 +1120,6 @@ const jsonData = [
     "author": "吕嘉俭",
     "description": "史克威尔艾尼克斯（Square Enix）宣布，《勇者斗恶龙 怪物仙境4 枯木国的碧安卡与芙萝拉（Dragon Quest Monsters 4: Bianca and Flora of the Land of Withered Trees）》将于12月3日发售，登陆PlayStation 5、XBOX Series X|S、Nintendo Switch系列、以及PC平台，游戏支持简体中文界面和字幕。 if (IsMobile()) …",
     "content": "史克威尔艾尼克斯（Square Enix）宣布，《勇者斗恶龙 怪物仙境4 枯木国的碧安卡与芙萝拉（Dragon Quest Monsters 4: Bianca and Flora of the Land of Withered Trees）》将于12月3日发售，登陆PlayStation 5、XBOX Series X|S、Nintendo Switch系列、以及PC平台，游戏支持简体中文界面和字幕。 &nbsp; &nbsp; if (IsMobile()) { jQuery(\"iframe\").attr(\"w…"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8221371.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "Nvidia Halts AI Server Shipments to Four Southeast Asian Countries",
-    "link": "https://www.tmtpost.com/8221371.html",
-    "pub_date": "2026-11-28 15:51:04",
-    "author": "",
-    "description": "Nvidia has ordered partners to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia after new U.S. export rules took effect. The move aims to block Chinese firms from reaching restricted pr…",
-    "content": "Nvidia has ordered partners to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia after new U.S. export rules took effect. The move aims to block Chinese firms from reaching restricted processors through regional data centers. …"
   },
   {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502074.html",
@@ -658,6 +1208,17 @@ const jsonData = [
     "author": "",
     "description": "在柬埔寨国公省的达拉沙果，一个约 30 公顷的海湖度假区片区，把 348 幅编号地块、5 厘米分辨率的无人机正射影像、29 个地点的航拍全景和一座三维数字孪生城市，装进了同一张线上地图。本文记录这套土地信息系统为什么做、怎么做，以及它改变了什么。 一、问题：人和土地之间隔着距离 土地交易有一个老难题：人和土地之间隔着距离。达拉沙果的意向客户大多不在柬埔寨，他们了解一块地，靠的往往是几张照片、几段语音和一份 PDF。照片是哪年拍的，面积是…",
     "content": "在柬埔寨国公省的达拉沙果，一个约 30 公顷的海湖度假区片区，把 348 幅编号地块、5 厘米分辨率的无人机正射影像、29 个地点的航拍全景和一座三维数字孪生城市，装进了同一张线上地图。本文记录这套土地信息系统为什么做、怎么做，以及它改变了什么。 一、问题：人和土地之间隔着距离 土地交易有一个老难题： 人和土地之间隔着距离 。达拉沙果的意向客户大多不在柬埔寨，他们了解一块地，靠的往往是几张照片、几段语音和一份 PDF。照片是哪年拍的，面积是怎么量的，资料是不是最新版本，对方没法查证，只能选择相信，或者不相信。 20…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6502025.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "实测 GLM-5.4 ： Loop Transformer 的确有一套，“雷霆大思考”但收益明显",
+    "link": "https://www.woshipm.com/ai/6502025.html",
+    "pub_date": "2026-11-28 14:05:50",
+    "author": "",
+    "description": "GLM-5.4正式发布，智谱让28层基座模型做两轮循环计算，用门控更新、共享缓存和稀疏索引压住成本。作者拿它与Kimi K3.1同题做网页动画和Blender场景，再与GLM-5.3对比改代码效果，看多想一轮究竟换来多少交付质量。 GLM-5.4 正式发布。它最大的亮点是采用了 Loop Transformer（循环Transformer）架构，让 GLM-5 基座模型中的 28 层网络进行两轮循环计算。这相当于让模型在回答前“多想了一…",
+    "content": "GLM-5.4正式发布，智谱让28层基座模型做两轮循环计算，用门控更新、共享缓存和稀疏索引压住成本。作者拿它与Kimi K3.1同题做网页动画和Blender场景，再与GLM-5.3对比改代码效果，看多想一轮究竟换来多少交付质量。 GLM-5.4 正式发布。它最大的亮点是采用了 Loop Transformer（循环Transformer）架构，让 GLM-5 基座模型中的 28 层网络进行两轮循环计算。这相当于让模型在回答前“多想了一遍”，据智谱描述，这个操作让 750B 参数的模型，发挥出了媲美 2T～3T 级…"
   },
   {
     "id": "科技-Wired-https://www.wired.com/story/top-walmart-promo-codes/",
@@ -779,17 +1340,6 @@ const jsonData = [
     "author": "",
     "description": "竞品监控总是半途而废？作者用 Workbuddy 和卖家精灵 MCP 打造了一套 7x24 小时自动化监控方案，双路分工解决反爬与数据延时难题，还能自动推送报告到飞书/企微。手把手教你从零跑通，让运营双手离开键盘。 之前分享过找亚马逊竞品的五步法，帮助很多卖家朋友精准狙击到竞品，那接下来要做的就是长期监控！ 于是我又开发了一个「亚马逊竞品全域监控Skill」，可以帮大家实现7*24小时自动化跟踪竞品在站内+站外的情况。 今天用【Work…",
     "content": "竞品监控总是半途而废？作者用 Workbuddy 和卖家精灵 MCP 打造了一套 7x24 小时自动化监控方案，双路分工解决反爬与数据延时难题，还能自动推送报告到飞书/企微。手把手教你从零跑通，让运营双手离开键盘。 之前分享过找亚马逊竞品的五步法，帮助很多卖家朋友精准狙击到竞品，那接下来要做的就是长期监控！ 于是我又开发了一个「亚马逊竞品全域监控Skill」，可以帮大家实现7*24小时自动化跟踪竞品在站内+站外的情况。 今天用【Workbuddy+卖家精灵 MCP】，给大家演示怎么给竞品 ASIN 挂上定时任务，完…"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8221323.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "蔚来开始用AI改造自己，这笔经济账怎么算？",
-    "link": "https://www.tmtpost.com/8221323.html",
-    "pub_date": "2026-11-28 13:26:50",
-    "author": "",
-    "description": "建成AI Native原生组织，将是下一阶段行业竞争、产业变革的核心关键。",
-    "content": "建成AI Native原生组织，将是下一阶段行业竞争、产业变革的核心关键。"
   },
   {
     "id": "科技-果壳网 / 科学人-https://www.guokr.com/article/470814/",
@@ -935,39 +1485,6 @@ const jsonData = [
     "content": "据TechRadar 报道 ，近日IT运维管理软件供应商ManageEngine的技术主管Vimal Raj发文称，企业采购AI工具的速度已经超过了自身的成本管理能力。不同AI服务有各自的账单、计费模式与使用量统计，这些数据往往独立于企业现有的软件管理系统。Vimal Raj建议将原生集成能力纳入AI工具的采购标准，让企业能够持续掌握订阅费用、资源消耗与员工使用情况，而不是等到续费时才重新评估投入。 AI服务的收费方式主要包括按使用量计费、按用户订阅，以及两者结合的混合计费模式。其中按使用量计费的成本还会随模型选择…"
   },
   {
-    "id": "科技-The Verge-https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-    "link": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "pub_date": "2026-11-28 11:30:00",
-    "author": "Sheena Vasani",
-    "description": "The M5-powered MacBook Air is $300 off in both size configurations for Black Friday. | Photo: Antonio G. Di Benedetto / The Verge If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 i…",
-    "content": "The M5-powered MacBook Air is $300 off in both size configurations for Black Friday. | Photo: Antonio G. Di Benedetto / The Verge If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June , you’re in luck. The 13-inch M5 …"
-  },
-  {
-    "id": "科技-The Verge-https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "The absolute best Black Friday deals you can still get",
-    "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "pub_date": "2026-11-28 11:28:32",
-    "author": "Cameron Faulkner",
-    "description": "Editor’s note: It’s no longer Black Friday, but given how many great deals are still happening, the shopping holiday didn’t really go away overnight. Still, we’ve focused our attention to a new post, and this one will no…",
-    "content": "Editor’s note: It’s no longer Black Friday, but given how many great deals are still happening, the shopping holiday didn’t really go away overnight. Still, we’ve focused our attention to a new post , and this one will no longer be updated. Black Friday is nea…"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8221273.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "AI服务器卖爆了，但卖服务器的不赚钱了：股价跌一半，市场在清算什么",
-    "link": "https://www.tmtpost.com/8221273.html",
-    "pub_date": "2026-11-28 11:17:25",
-    "author": "",
-    "description": "一场还没有完全出现在报表里的利润挤压。",
-    "content": "一场还没有完全出现在报表里的利润挤压。"
-  },
-  {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6501916.html",
     "feed_name": "人人都是产品经理",
     "category": "科技",
@@ -1056,17 +1573,6 @@ const jsonData = [
     "content": "美国加州一场为期四周的实验里，239 位居民各带一个 Agent 进场。它们替主人查日历、做匹配，累计烧掉 175 亿 Token，找到 9688 组潜在联系，还自己起草了一份社区章程，促成 147 次见面。 今年6月，美国加州一个临时社区里，两个原本素不相识的居民第一次碰面。其中一个人主动走到另一个人面前，开口说了一句：“嘿，我的Hermes告诉我应该来找你聊聊。” 这里的Hermes，是这位居民给自己的Agent起的名字。因为主人最近需要设计方面的帮助，它便在社区里寻找合适的人选，发现另一位居民正好擅长设计，于…"
   },
   {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8221005.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "《复联5》要来救市了",
-    "link": "https://www.tmtpost.com/8221005.html",
-    "pub_date": "2026-11-28 11:03:00",
-    "author": "",
-    "description": "《复仇者联盟》依然是最强IP。",
-    "content": "《复仇者联盟》依然是最强IP。"
-  },
-  {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6501771.html",
     "feed_name": "人人都是产品经理",
     "category": "科技",
@@ -1098,17 +1604,6 @@ const jsonData = [
     "author": "",
     "description": "谷歌宣布对其开创性著作《Site Reliability Engineering: How Google Runs Production Systems》（网站可靠性工程：谷歌如何运行生产系统）进行了彻底重写，推出了第二版，距该书首版问世已有十年。本书更新了网站可靠性工程（SRE）的理念，覆盖现代云架构、平台工程和 AI 工作负载，同时保留了将软件工程技术应用于运维工作的原始核心理念。 新版本由谷歌 SRE 项目经理 Betsy Bey…",
     "content": "谷歌宣布对其开创性著作 《Site Reliability Engineering: How Google Runs Production Systems》（网站可靠性工程：谷歌如何运行生产系统） 进行了彻底重写，推出了第二版，距该书首版问世已有十年。本书更新了网站可靠性工程（SRE）的理念，覆盖现代云架构、平台工程和 AI 工作负载，同时保留了将软件工程技术应用于运维工作的原始核心理念。 新版本由谷歌 SRE 项目经理 Betsy Beyer 和软件工程师 David Huska 联合发布。自 2016 年第一版…"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8221007.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "“争议”总经理上任176天“闪辞”，水井坊6年已换8帅",
-    "link": "https://www.tmtpost.com/8221007.html",
-    "pub_date": "2026-11-28 10:58:00",
-    "author": "",
-    "description": "“川酒六朵金花”之一的水井坊，总经理又双叒叕换了。",
-    "content": "“川酒六朵金花”之一的水井坊，总经理又双叒叕换了。"
   },
   {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/embodied/6501735.html",
@@ -1155,15 +1650,15 @@ const jsonData = [
     "content": "企业品牌定位是最重要也最容易被误解的战略决策。这篇万字长文把它拆成十三节：与产品、市场定位的区别，三类受众，四大核心要素，七种主流战略类型，以及从研究诊断到衡量修正的完整搭建流程。 企业品牌定位，是企业最重要的战略决策之一， 也是被理解得最少的一个。 它直接影响客户为什么选择你，资本如何评估你的价值，优秀人才是否愿意加入。但问题是，在很多企业内部，一旦被问及“我们究竟代表什么”， 管理团队每个人的答案都不尽相同。 更普遍的问题是，很多人将它与产品定位、市场定位、品牌定位混为一谈。 接下来的内容里，我们将全面了解关于…"
   },
   {
-    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6501654.html",
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6497082.html",
     "feed_name": "人人都是产品经理",
     "category": "科技",
-    "title": "基元律动 Egg Alpha 004 盲测：不看跑分，拉进日常项目里验验货",
-    "link": "https://www.woshipm.com/ai/6501654.html",
-    "pub_date": "2026-11-28 10:35:59",
+    "title": "AI公司是怎么炼成的？",
+    "link": "https://www.woshipm.com/ai/6497082.html",
+    "pub_date": "2026-11-28 10:40:32",
     "author": "",
-    "description": "基元律动挂出 Egg Alpha 004 盲测，页面不透露底座。作者把三件日常最容易卡壳的事丢进去：在 WorkBuddy 里调 CLI 排版、在小红书画布直出图文、单次提示词跑通 Three.js 网页。 不知道你发现没有，这半年整个大模型圈的玩法，风向全变了。 以前基本等各家开完会贴跑分柱状图，再照着榜单去测。 现在外边平台上动不动就冒出几个连名字都没有的代号。 前阵子 OpenRouter 突然挂了个 Union Alpha，之前…",
-    "content": "基元律动挂出 Egg Alpha 004 盲测，页面不透露底座。作者把三件日常最容易卡壳的事丢进去：在 WorkBuddy 里调 CLI 排版、在小红书画布直出图文、单次提示词跑通 Three.js 网页。 不知道你发现没有，这半年整个大模型圈的玩法，风向全变了。 以前基本等各家开完会贴跑分柱状图，再照着榜单去测。 现在外边平台上动不动就冒出几个连名字都没有的代号。 前阵子 OpenRouter 突然挂了个 Union Alpha，之前还有个 Ox Alpha，页面上一个字介绍都没有，跑完几十亿 Token。群里和…"
+    "description": "腾讯三季度资本开支飙升至814亿元，创中国互联网单季纪录，全年预计2480亿元，直逼全球顶尖晶圆厂。这并非被动应战，而是以短期利润换取AI时代算力入口的主动战略。本文从资本开支、战略投资、模型迭代与产品数据闭环四个维度，拆解腾讯如何将AI视为生死存亡之战，并分析WorkBuddy等产品的爆发式增长逻辑。 2026年11月18日盘后，腾讯控股公布截至9月30日的第三季度业绩。总收入2073.36亿元，同比增长8%；毛利1159.11亿元，…",
+    "content": "腾讯三季度资本开支飙升至814亿元，创中国互联网单季纪录，全年预计2480亿元，直逼全球顶尖晶圆厂。这并非被动应战，而是以短期利润换取AI时代算力入口的主动战略。本文从资本开支、战略投资、模型迭代与产品数据闭环四个维度，拆解腾讯如何将AI视为生死存亡之战，并分析WorkBuddy等产品的爆发式增长逻辑。 2026年11月18日盘后，腾讯控股公布截至9月30日的第三季度业绩。总收入2073.36亿元，同比增长8%；毛利1159.11亿元，同比增长7%。 这里面最值得关注的一个数字是资本开支，三季度资本开支814.33…"
   },
   {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6501833.html",
@@ -1175,17 +1670,6 @@ const jsonData = [
     "author": "",
     "description": "DeepSeek 给一句“你好”标价 0.000528 元，同时收紧免费额度。这背后是智能越便宜、需求越膨胀的杰文斯悖论，以及开放模型下商业价值被产业链分流的现实。本文拆解 DeepSeek 的定价逻辑与成本账，探讨免费智能由谁买单的难题。 DeepSeek给一句“你好”标了价。 0.000528元。 11月27日，据《科创板日报》、界面新闻等媒体报道，DeepSeek安卓端App更新至2.10.0版本后，新增了对话资费查询功能。用户每…",
     "content": "DeepSeek 给一句“你好”标价 0.000528 元，同时收紧免费额度。这背后是智能越便宜、需求越膨胀的杰文斯悖论，以及开放模型下商业价值被产业链分流的现实。本文拆解 DeepSeek 的定价逻辑与成本账，探讨免费智能由谁买单的难题。 DeepSeek给一句“你好”标了价。 0.000528元。 11月27日，据《科创板日报》、界面新闻等媒体报道，DeepSeek安卓端App更新至2.10.0版本后，新增了对话资费查询功能。用户每完成一轮对话，便可以看到本次交互消耗了多少Token，以及按照API定价标准计算…"
-  },
-  {
-    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6501840.html",
-    "feed_name": "人人都是产品经理",
-    "category": "科技",
-    "title": "后AI时代，我们与软件的交互关系将如何重构？",
-    "link": "https://www.woshipm.com/ai/6501840.html",
-    "pub_date": "2026-11-28 10:28:44",
-    "author": "",
-    "description": "从十岁作文里的“电梯按钮出鸡腿”到千问接入淘宝、小微跑在微信里，作者用二十年的跨度揭示了一个趋势：人机交互正从“人适应软件”转向“软件适应人”。本文沿着互联网“轻—重—再轻”的演进轨迹，结合云相册、云游戏等已验证的云端模型，推演AI入口如何让软件退居云端、对话成为统一调度层，并冷静剖析技术、商业、信任三道现实高墙。 我四年级写作文，写了一个“按电梯按钮就能出来一个鸡腿”的设想。那是我非常纯粹的直觉——我饿了，按一下按钮，热乎的鸡腿就出来…",
-    "content": "从十岁作文里的“电梯按钮出鸡腿”到千问接入淘宝、小微跑在微信里，作者用二十年的跨度揭示了一个趋势：人机交互正从“人适应软件”转向“软件适应人”。本文沿着互联网“轻—重—再轻”的演进轨迹，结合云相册、云游戏等已验证的云端模型，推演AI入口如何让软件退居云端、对话成为统一调度层，并冷静剖析技术、商业、信任三道现实高墙。 我四年级写作文，写了一个“按电梯按钮就能出来一个鸡腿”的设想。那是我非常纯粹的直觉——我饿了，按一下按钮，热乎的鸡腿就出来了。 可当时交上去之后，老师没给评语，同学没反应，父母也没在意。一个十岁孩子极度…"
   },
   {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6501824.html",
@@ -1265,17 +1749,6 @@ const jsonData = [
     "content": "一直都有传闻称英特尔正在改变策略，计划在明年同时推出两条定位不同的CPU产品线，高端是Nova Lake系列，下面则是Raptor Lake Next，走的是平价路线。以前这都只是爆料者嘴上说、海关清单里猜的事，现在英特尔自己把它写进了官方文档，算是坐实了。 证据来自官方下载页的Bartlett Lake-S显示虚拟化驱动 v2618 版，支持列表里冒出了“Raptor Lake-S NEXT PV”的字样。这个版本11月26日发布，应该是该代号头一回出现在英特尔官方材料里。按文档说法，这款Windows零拷贝驱动…"
   },
   {
-    "id": "科技-The Verge-https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "We found 60-odd Black Friday deals we love for $100 or less",
-    "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-    "pub_date": "2026-11-28 09:30:00",
-    "author": "Sheena Vasani",
-    "description": "The translucent Beats Studio Buds Plus are down to $89.95, matching their lowest price to date. | Photo: Chris Welch / The Verge Between holiday travel, gifts, and the rising cost of just about everything, expenses can q…",
-    "content": "The translucent Beats Studio Buds Plus are down to $89.95, matching their lowest price to date. | Photo: Chris Welch / The Verge Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. …"
-  },
-  {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6501081.html",
     "feed_name": "人人都是产品经理",
     "category": "科技",
@@ -1285,479 +1758,6 @@ const jsonData = [
     "author": "",
     "description": "设计师如何用 AI 工具链从 0 到 1 搭建个人网站？本文详细拆解了从产品构思、低保真设计、视觉风格、高保真设计到代码开发、动效添加和部署上线的全流程，并分享了 Pencil、Codex、ReactBits 等工具的使用技巧，让不懂代码的设计师也能 100% 落地自己的想法。 最近更新了我的第三版个人网站。和之前的版本相比，这次我想突出个人品牌形象，增加一些有趣的互动。 这篇文章写给谁看？在传统设计工作流中，你是否遇到过这样的情况：精…",
     "content": "设计师如何用 AI 工具链从 0 到 1 搭建个人网站？本文详细拆解了从产品构思、低保真设计、视觉风格、高保真设计到代码开发、动效添加和部署上线的全流程，并分享了 Pencil、Codex、ReactBits 等工具的使用技巧，让不懂代码的设计师也能 100% 落地自己的想法。 最近更新了我的第三版个人网站。和之前的版本相比，这次我想突出个人品牌形象，增加一些有趣的互动。 这篇文章写给谁看？在传统设计工作流中，你是否遇到过这样的情况：精心设计的对齐网格和细节，上线后却被开发干掉了。有了 AI，设计师的想法就能 10…"
-  },
-  {
-    "id": "科技-极客公园-http://www.geekpark.net/news/374621",
-    "feed_name": "极客公园",
-    "category": "科技",
-    "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
-    "link": "http://www.geekpark.net/news/374621",
-    "pub_date": "2026-11-28 08:53:50",
-    "author": "",
-    "description": "OpenAI 转守为攻：反诉苹果窃密，喊话「不公平竞争」 当地时间周五（27 日），OpenAI 在美国加利福尼亚州圣何塞联邦法院对苹果提起反诉，指控苹果窃取其商业机密，并阻挠其与硬件供应商合作。 今年 7 月，苹果曾以窃取商业机密为由起诉 OpenAI。随着 OpenAI 反诉，这场官司从苹果一方起诉变成了双方互诉。 据报道，OpenAI 正准备推出一系列新的个人设备，并称这些设备有望「在苹果视为自家地盘的领域胜过苹果」。 据报道，O…",
-    "content": "OpenAI 转守为攻：反诉苹果窃密，喊话「不公平竞争」 当地时间周五（27 日），OpenAI 在美国加利福尼亚州圣何塞联邦法院对苹果提起反诉，指控苹果窃取其商业机密，并阻挠其与硬件供应商合作。 今年 7 月，苹果曾以窃取商业机密为由起诉 OpenAI。随着 OpenAI 反诉，这场官司从苹果一方起诉变成了双方互诉。 据报道，OpenAI 正准备推出一系列新的个人设备，并称这些设备有望「在苹果视为自家地盘的领域胜过苹果」。 据报道，OpenAI 在诉状中称，苹果这样做是为了「不择手段地进行不公平竞争」。OpenA…"
-  },
-  {
-    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6501487.html",
-    "feed_name": "人人都是产品经理",
-    "category": "科技",
-    "title": "调研了 81 家软件公司，43% 的老板正眼睁睁看着客户用 AI 重写自己的产品",
-    "link": "https://www.woshipm.com/ai/6501487.html",
-    "pub_date": "2026-11-28 08:26:25",
-    "author": "",
-    "description": "KeyBanc调研81家B2B软件公司，43%承认客户已用AI编程工具重写自家产品，百人以下厂商这一比例到55%。按月租软件的地基正被买方手里的智能体抽走，连MCP都嫌不够用。 你有没有想过，一家软件公司辛辛苦苦防了一整年的 AI 创业公司，最后抢走订单的却是客户自己？11 月 20 日，AI 头像生成工具 HeadshotPro 的创始人 Danny Postma 在 X 上发了一条长帖，浏览量很快突破 41 万次，被两千多人收藏。他…",
-    "content": "KeyBanc调研81家B2B软件公司，43%承认客户已用AI编程工具重写自家产品，百人以下厂商这一比例到55%。按月租软件的地基正被买方手里的智能体抽走，连MCP都嫌不够用。 你有没有想过，一家软件公司辛辛苦苦防了一整年的 AI 创业公司，最后抢走订单的却是客户自己？11 月 20 日，AI 头像生成工具 HeadshotPro 的创始人 Danny Postma 在 X 上发了一条长帖，浏览量很快突破 41 万次，被两千多人收藏。他在帖子里直接宣布，自己正在彻底退订各类托管 SaaS 平台和工具，因为现在每次只…"
-  },
-  {
-    "id": "科技-The Verge-https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-    "link": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-    "pub_date": "2026-11-28 08:02:49",
-    "author": "Sean Hollister",
-    "description": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's BYD has just announced …",
-    "content": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023 , China's BYD has just announced a flagship purple peoplemover that can …"
-  },
-  {
-    "id": "科技-InfoQ 中文-https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P",
-    "feed_name": "InfoQ 中文",
-    "category": "科技",
-    "title": "谷歌发布新一代 TPU，开发者：真正重要的不是芯片",
-    "link": "https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P",
-    "pub_date": "2026-11-28 08:00:00",
-    "author": "",
-    "description": "Google Cloud 已开源 TPU Sync。这是一个原生 C++ 库，可以在 TPU HBM、主机 DRAM、共享存储和数据中心网络之间传输 KV 缓存块与模型权重。GCP 还发布了 TPU 8tx 和 TPU 8i Max 系统。该项目主要面向两类加速器经常因等待数据而闲置的工作负载：长上下文和解耦式大语言模型服务，以及将训练器更新后的权重推送至 Rollout 采样器的强化学习循环。 在 Prefill 和 Decode 解…",
-    "content": "Google Cloud 已开源 TPU Sync 。这是一个原生 C++ 库，可以在 TPU HBM、主机 DRAM、共享存储和数据中心网络之间传输 KV 缓存块与模型权重。GCP 还发布了 TPU 8tx 和 TPU 8i Max 系统 。该项目主要面向两类加速器经常因等待数据而闲置的工作负载：长上下文和解耦式大语言模型服务，以及将训练器更新后的权重推送至 Rollout 采样器的强化学习循环。 在 Prefill 和 Decode 解耦场景中，Google 表示，Qwen3 235B 的 KV 缓存传输延迟中…"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/yeti-black-friday-sale-11-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Yeti Coolers Are up to 30% Off for Black Friday (2026)",
-    "link": "https://www.wired.com/story/yeti-black-friday-sale-11-2026/",
-    "pub_date": "2026-11-28 07:54:42",
-    "author": "",
-    "description": "Yeti’s Black Friday deals cover everything from a cooler for the tailgate to a Rambler for your desk.",
-    "content": "Yeti’s Black Friday deals cover everything from a cooler for the tailgate to a Rambler for your desk."
-  },
-  {
-    "id": "科技-The Verge-https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-    "link": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-    "pub_date": "2026-11-28 07:53:19",
-    "author": "Brad Bourque",
-    "description": "The MacBook Pro with PROLED XDR has hit a new low price just a few months after release. | Photo: Antonio G. Di Benedetto / The Verge Black Friday is entering the evening, which means one of the best times of the year to…",
-    "content": "The MacBook Pro with PROLED XDR has hit a new low price just a few months after release. | Photo: Antonio G. Di Benedetto / The Verge Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods…"
-  },
-  {
-    "id": "科技-The Verge-https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-    "link": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-    "pub_date": "2026-11-28 07:32:17",
-    "author": "Sheena Vasani",
-    "description": "The Eufy Omni C28 has dropped to a new low of $379.99 for Black Friday. | Photo: Jennifer Pattison Tuohy / The Verge Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now …",
-    "content": "The Eufy Omni C28 has dropped to a new low of $379.99 for Black Friday. | Photo: Jennifer Pattison Tuohy / The Verge Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuu…"
-  },
-  {
-    "id": "科技-The Verge-https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-    "link": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-    "pub_date": "2026-11-28 07:32:00",
-    "author": "Cameron Faulkner",
-    "description": "The fan-favorite folding design returns with the comfortable, slightly improved XM4C headphones. | Photo: John Higgins / The Verge Instead of purely looking forward with its headphone designs, Sony went back to its popul…",
-    "content": "The fan-favorite folding design returns with the comfortable, slightly improved XM4C headphones. | Photo: John Higgins / The Verge Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some impro…"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/shark-depuffi-black-friday-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Save Up to $100 on Shark Depuffi and FacialPro Glow (2026)",
-    "link": "https://www.wired.com/story/shark-depuffi-black-friday-deals-11-27-2026/",
-    "pub_date": "2026-11-28 07:27:04",
-    "author": "",
-    "description": "If you’ve been eyeing Shark’s beauty tools, consider this your sign.",
-    "content": "If you’ve been eyeing Shark’s beauty tools, consider this your sign."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/black-friday-gaming-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "The Best Black Friday Gaming Deals I’ve Found (2026)",
-    "link": "https://www.wired.com/story/black-friday-gaming-deals-11-27-2026/",
-    "pub_date": "2026-11-28 07:15:34",
-    "author": "",
-    "description": "Headsets, keyboards, and video games are all on sale. Here’s what we’ve found so far.",
-    "content": "Headsets, keyboards, and video games are all on sale. Here’s what we’ve found so far."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/shark-vacuum-black-friday-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Best Black Friday Deals on My Favorite Shark Vacuums: Up to $600 Off (2026)",
-    "link": "https://www.wired.com/story/shark-vacuum-black-friday-deals-11-27-2026/",
-    "pub_date": "2026-11-28 06:11:06",
-    "author": "",
-    "description": "Shark’s vacuums impress me again and again, and my favorite models are deeply discounted right now..",
-    "content": "Shark’s vacuums impress me again and again, and my favorite models are deeply discounted right now.."
-  },
-  {
-    "id": "科技-果壳网 / 科学人-https://www.guokr.com/article/470812/",
-    "feed_name": "果壳网 / 科学人",
-    "category": "科技",
-    "title": "学过电磁学的人都知道，不要谈异地恋啊，厉娜！",
-    "link": "https://www.guokr.com/article/470812/",
-    "pub_date": "2026-11-28 05:15:04",
-    "author": "",
-    "description": "“两情若是久长时，又岂在朝朝暮暮”，谁信啊？ 反正中科院物理所研究员曹则贤劝大家别信：“但凡你学过电磁学，你就知道这句话是多么不科学。两个电荷之间的库伦相互作用是可以被别的电荷屏蔽掉的。当一个电荷边上有很多的正电荷和负电荷，你是很容易看不见它的存在的。”还是“等闲变却故人心”更为常态。 《给知识一点时间》曹则贤对谈现场画面 一个字能对社会有影响 一个物理学家，试着用物理的思维方式“解剖”世间万物，是从咬文嚼字开始的。 曹老师说，他们那代…",
-    "content": "“两情若是久长时，又岂在朝朝暮暮”，谁信啊？ 反正中科院物理所研究员曹则贤劝大家别信：“但凡你学过电磁学，你就知道这句话是多么不科学。两个电荷之间的 库伦相互 作用是可以被别的电荷屏蔽掉的。当一个电荷边上有很多的正电荷和负电荷，你是很容易看不见它的存在的。”还是“等闲变却故人心”更为常态。 《给知识一点时间》曹则贤对谈现场画面 一个字能对社会有影响 一个物理学家，试着用物理的思维方式“解剖”世间万物，是从咬文嚼字开始的。 曹老师说，他们那代人管谈恋爱叫“求偶”。小伙子红着脸去问姑娘愿不愿意做女朋友，姑娘也一样，都是…"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/best-amazon-device-black-friday-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Best Amazon Device Black Friday Deals I’ve Found (2026): Kindles, Echo Speakers",
-    "link": "https://www.wired.com/story/best-amazon-device-black-friday-deals-11-27-2026/",
-    "pub_date": "2026-11-28 04:51:30",
-    "author": "",
-    "description": "From Kindle e-readers to Alexa-powered smart speakers, these are the Amazon device Black Friday sales you won't want to miss.",
-    "content": "From Kindle e-readers to Alexa-powered smart speakers, these are the Amazon device Black Friday sales you won't want to miss."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/best-black-friday-airpods-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Best Black Friday AirPods Deals I’ve Found (2026)",
-    "link": "https://www.wired.com/story/best-black-friday-airpods-deals-11-27-2026/",
-    "pub_date": "2026-11-28 03:51:43",
-    "author": "",
-    "description": "This is the lowest price I’ve ever seen the AirPods Pro 3 drop to, and there’s no telling when these discounts will change.",
-    "content": "This is the lowest price I’ve ever seen the AirPods Pro 3 drop to, and there’s no telling when these discounts will change."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/black-friday-deals-essentials-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Black Friday Deals on Household Essentials and Affordable Toys to Donate",
-    "link": "https://www.wired.com/story/black-friday-deals-essentials-11-27-2026/",
-    "pub_date": "2026-11-28 03:26:33",
-    "author": "",
-    "description": "We found deals on diapers, paper towels, and toys for yourself or your community this holiday season.",
-    "content": "We found deals on diapers, paper towels, and toys for yourself or your community this holiday season."
-  },
-  {
-    "id": "科技-雷峰网-https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html",
-    "feed_name": "雷峰网",
-    "category": "科技",
-    "title": "独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资",
-    "link": "https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html",
-    "pub_date": "2026-11-28 03:14:00",
-    "author": "",
-    "description": "导语：投资方包括励石、商汤国香、长石、厚雪、险峰长青、磐霖等多家机构。 “AI算力的成本中心正在从‘计算’转向‘连接’。” 雷峰网·鲸犀独家获悉，MicroLED 高速光互连芯片与光引擎研发商「闪科光联」近日完成数千万元人民币天使轮融资。 种子轮由励石创投独家投资，天使轮由商汤国香、长石资本、厚雪资本联合领投，险峰长青（K2）、磐霖资本、小苗朗程、柯熙创投等多家产业基金共同跟投。 鲸犀进一步获悉，闪科光联成立于 2026 年 9 月，创…",
-    "content": "导语：投资方包括励石、商汤国香、长石、厚雪、险峰长青、磐霖等多家机构。 “AI算力的成本中心正在从‘计算’转向‘连接’。” 雷峰网·鲸犀独家获悉，MicroLED 高速光互连芯片与光引擎研发商「闪科光联」近日完成数千万元人民币天使轮融资。 种子轮由励石创投独家投资，天使轮由商汤国香、长石资本、厚雪资本联合领投，险峰长青（K2）、磐霖资本、小苗朗程、柯熙创投等多家产业基金共同跟投。 鲸犀进一步获悉，闪科光联成立于 2026 年 9 月，创始人周秋桂博士毕业于美国弗吉尼亚大学，师从“全球 APD 之父” Joe C. …"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/black-friday-mattress-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Black Friday Mattress Deals: Get Up to 55% Off (2026)",
-    "link": "https://www.wired.com/story/black-friday-mattress-deals-11-27-2026/",
-    "pub_date": "2026-11-28 03:07:28",
-    "author": "",
-    "description": "I’ve found great deals on our favorite WIRED-tested mattresses and sleep accessories.",
-    "content": "I’ve found great deals on our favorite WIRED-tested mattresses and sleep accessories."
-  },
-  {
-    "id": "科技-雷峰网-https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html",
-    "feed_name": "雷峰网",
-    "category": "科技",
-    "title": "独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资",
-    "link": "https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html",
-    "pub_date": "2026-11-28 03:06:00",
-    "author": "",
-    "description": "导语：创始人常若飞是连续创业者，拥有 15 年连续创业经验与 3 次成功创业经历。 雷峰网(公众号：雷峰网)·鲸犀独家报道，微水清洁技术研发商「润泽智造」近期完成数百万元人民币天使轮融资，由一家市场化投资机构领投，金隼投资担任独家财务顾问。 润泽智造成立于 2025 年，旗下品牌“羽鸣 eoomii”主打的产品是一款便携式微水洗澡机。 据鲸犀了解，这款产品仅重约 4.9 千克，将清洗与烘干整合为一套“微水洗干一体”的自动化流程，聚焦于缺…",
-    "content": "导语：创始人常若飞是连续创业者，拥有 15 年连续创业经验与 3 次成功创业经历。 雷峰网 (公众号：雷峰网) ·鲸犀独家报道，微水清洁技术研发商「润泽智造」近期完成数百万元人民币天使轮融资，由一家市场化投资机构领投，金隼投资担任独家财务顾问。 润泽智造成立于 2025 年，旗下品牌“羽鸣 eoomii”主打的产品是一款便携式微水洗澡机。 据鲸犀了解，这款产品仅重约 4.9 千克，将清洗与烘干整合为一套“微水洗干一体”的自动化流程，聚焦于缺水环境下的个人清洁日用场景。 也就是说，洗澡过程中的清洁、污水回收、晾干等步…"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/currentbody-black-friday-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Best CurrentBody Black Friday Deals (2026): 20% Off LED Masks and More",
-    "link": "https://www.wired.com/story/currentbody-black-friday-deals-11-27-2026/",
-    "pub_date": "2026-11-28 01:14:52",
-    "author": "",
-    "description": "Glazed donut skin days are ahead. Save on select LED masks and devices through December 8.",
-    "content": "Glazed donut skin days are ahead. Save on select LED masks and devices through December 8."
-  },
-  {
-    "id": "科技-Ars Technica-https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-    "feed_name": "Ars Technica",
-    "category": "科技",
-    "title": "The best Black Friday deals Ars could find",
-    "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-    "pub_date": "2026-11-28 01:05:37",
-    "author": "",
-    "description": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-    "content": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?"
-  },
-  {
-    "id": "科技-爱范儿-https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign",
-    "feed_name": "爱范儿",
-    "category": "科技",
-    "title": "24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展",
-    "link": "https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign",
-    "pub_date": "2026-11-28 00:41:37",
-    "author": "",
-    "description": "新世代的宝马，依旧是「驾驶者之车」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "content": "新世代的宝马，依旧是「驾驶者之车」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/black-friday-apple-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
-    "link": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026/",
-    "pub_date": "2026-11-28 00:24:22",
-    "author": "",
-    "description": "Save on AirPods, iPads, MacBooks, and tons of accessories for Black Friday.",
-    "content": "Save on AirPods, iPads, MacBooks, and tons of accessories for Black Friday."
-  },
-  {
-    "id": "科技-Solidot-https://www.solidot.org/story?sid=86015",
-    "feed_name": "Solidot",
-    "category": "科技",
-    "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
-    "link": "https://www.solidot.org/story?sid=86015",
-    "pub_date": "2026-11-28 00:14:48",
-    "author": "",
-    "description": "Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重大突破的起点。然而受限于时间、算力与人力资源，许多值得深入探索的想法，始终未能获得应有的关注与投入。我们相信 AI…",
-    "content": "Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重大突破的起点。然而受限于时间、算力与人力资源，许多值得深入探索的想法，始终未能获得应有的关注与投入。我们相信 AI 能加速科学研究，拓展探索与发现的边界，帮助研究者突破时间、资源与研究方法的局限…"
-  },
-  {
-    "id": "科技-Solidot-https://www.solidot.org/story?sid=86014",
-    "feed_name": "Solidot",
-    "category": "科技",
-    "title": "Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上",
-    "link": "https://www.solidot.org/story?sid=86014",
-    "pub_date": "2026-11-27 23:59:17",
-    "author": "",
-    "description": "GTA 6 开发商 Rockstar 的母公司 Take-Two 与微软和索尼签署了独占协议，这款备受瞩目的大作目前只有主机版本，PC 版本发布时间未知。但在 AI 工具的帮助下 PC 玩家正以惊人的速度将 GTA 6 移植到 PC 上。Take-Two 已采取行动，试图遏制这一行为：他们通过 DMCA 通知从 GitHub 上删除了逾 3000 个相关库。但这并没有放缓 PC 版本的移植速度。移植者们已经能利用 AMD 中端显卡 90…",
-    "content": "GTA 6 开发商 Rockstar 的母公司 Take-Two 与微软和索尼签署了独占协议，这款备受瞩目的大作目前只有主机版本，PC 版本发布时间未知。但在 AI 工具的帮助下 PC 玩家正以惊人的速度将 GTA 6 移植到 PC 上。Take-Two 已采取行动，试图遏制这一行为：他们通过 DMCA 通知从 GitHub 上删除了逾 3000 个相关库。但这并没有放缓 PC 版本的移植速度。移植者们已经能利用 AMD 中端显卡 9070XT 和 FSR 超分辨率技术在 Linux 上实现稳定运行 30+ FPS…"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/best-black-friday-walking-pad-treadmill-deals-11-27-26/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Walking Pad Deals to Shop This Black Friday (2026)",
-    "link": "https://www.wired.com/story/best-black-friday-walking-pad-treadmill-deals-11-27-26/",
-    "pub_date": "2026-11-27 23:43:33",
-    "author": "",
-    "description": "Don’t let cold weather stop you from getting your steps in. These under-desk treadmills are on sale.",
-    "content": "Don’t let cold weather stop you from getting your steps in. These under-desk treadmills are on sale."
-  },
-  {
-    "id": "科技-Solidot-https://www.solidot.org/story?sid=86013",
-    "feed_name": "Solidot",
-    "category": "科技",
-    "title": "文明的历史是小麦的历史",
-    "link": "https://www.solidot.org/story?sid=86013",
-    "pub_date": "2026-11-27 23:37:23",
-    "author": "",
-    "description": "根据苏美尔神话，世界之初即无耕种也无畜牧和纺织，原神们生活窘迫，为此他们创造了谷之女神 Ashnan 和羊之神 Lahar，将他们派去帮助人类。Ashnan 和 Lahar 合作为神祇们提供了面包、酒、奶和兽皮。但众神们又争执起了谁的贡献更大。智慧之神 Enki 裁定谷之女神 Ashnan 贡献更大，理由是无谷物就没有面包和酒。推而广之，也就不会有城市，更不会有苏美尔文明。古苏美尔人的认识至今仍然正确：人类的历史是小麦的历史。人类食用小…",
-    "content": "根据苏美尔神话，世界之初即无耕种也无畜牧和纺织，原神们生活窘迫，为此他们创造了谷之女神 Ashnan 和羊之神 Lahar，将他们派去帮助人类。Ashnan 和 Lahar 合作为神祇们提供了面包、酒、奶和兽皮。但众神们又争执起了谁的贡献更大。智慧之神 Enki 裁定谷之女神 Ashnan 贡献更大，理由是无谷物就没有面包和酒。推而广之，也就不会有城市，更不会有苏美尔文明。古苏美尔人的认识至今仍然正确：人类的历史是小麦的历史。人类食用小麦的历史比城市、文字乃至车轮的出现都要久远。现存最古老的文字记录并非史诗或宗教典…"
-  },
-  {
-    "id": "科技-爱范儿-https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign",
-    "feed_name": "爱范儿",
-    "category": "科技",
-    "title": "9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展",
-    "link": "https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign",
-    "pub_date": "2026-11-27 23:29:34",
-    "author": "",
-    "description": "生活方式，可大可小。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "content": "生活方式，可大可小。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-  },
-  {
-    "id": "科技-MIT 科技评论 / 本周热榜-https://www.mittrchina.com/news/detail/17303",
-    "feed_name": "MIT 科技评论 / 本周热榜",
-    "category": "科技",
-    "title": "“一人Biotech”会冒出来吗？Agent正重塑新药研发全流程，OpenAI已率先布局",
-    "link": "https://www.mittrchina.com/news/detail/17303",
-    "pub_date": "2026-11-27 21:27:54",
-    "author": "",
-    "description": "新药研发从来不是一件容易的事，如何将 AI 嵌入漫长的药物研发流程更是一场“硬仗”。 从找到疾病靶点到药物获批，研发团队需要反复设计实验、检验安全性和疗效，还要协调生产、申报和外部合作。一个方向即使在实验室里显出希望，也可能因为患者招募、批次质量或文件准备遇阻。 今年 4 月，OpenAI 推出生命科学模型 GPT－Rosalind。10 月 20 日，公司又宣布收购药物开发平台 Orchestra Bio，计划将模型与协调药物项目的工…",
-    "content": "新药研发从来不是一件容易的事，如何将 AI 嵌入漫长的药物研发流程更是一场“硬仗”。 从找到疾病靶点到药物获批，研发团队需要反复设计实验、检验安全性和疗效，还要协调生产、申报和外部合作。一个方向即使在实验室里显出希望，也可能因为患者招募、批次质量或文件准备遇阻。 今年 4 月，OpenAI 推出生命科学模型 GPT－Rosalind。10 月 20 日，公司又宣布收购药物开发平台 Orchestra Bio，计划将模型与协调药物项目的工具结合，其布局从科学研究延伸到了研发流程。 11 月 23 日，OpenAI 的…"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/unbound-merino-black-friday-sale-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Our Favorite Merino Wool is 30% Off During the Unbound Merino Black Friday Sale (2026)",
-    "link": "https://www.wired.com/story/unbound-merino-black-friday-sale-2026/",
-    "pub_date": "2026-11-27 21:10:54",
-    "author": "",
-    "description": "WIRED’s pick for the best travel T-shirt is on sale for Black Friday. Expand your merino wardrobe with these deals. Hurry though, the sale ends tonight.",
-    "content": "WIRED’s pick for the best travel T-shirt is on sale for Black Friday. Expand your merino wardrobe with these deals. Hurry though, the sale ends tonight."
-  },
-  {
-    "id": "科技-MIT Technology Review-https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-    "feed_name": "MIT Technology Review",
-    "category": "科技",
-    "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-    "pub_date": "2026-11-27 21:00:00",
-    "author": "",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Re…",
-    "content": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world&…"
-  },
-  {
-    "id": "科技-爱范儿-https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign",
-    "feed_name": "爱范儿",
-    "category": "科技",
-    "title": "从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展",
-    "link": "https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign",
-    "pub_date": "2026-11-27 20:20:17",
-    "author": "",
-    "description": "十年前为中国造大空间，十年后用中国场景定义全球车。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "content": "十年前为中国造大空间，十年后用中国场景定义全球车。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-  },
-  {
-    "id": "科技-爱范儿-https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign",
-    "feed_name": "爱范儿",
-    "category": "科技",
-    "title": "启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
-    "link": "https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign",
-    "pub_date": "2026-11-27 20:16:32",
-    "author": "",
-    "description": "15 万级家用车车主，也在认真用高阶智驾了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "content": "15 万级家用车车主，也在认真用高阶智驾了。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-  },
-  {
-    "id": "科技-爱范儿-https://www.ifanr.com/1695926?utm_source=rss&utm_medium=rss&utm_campaign",
-    "feed_name": "爱范儿",
-    "category": "科技",
-    "title": "捷途纵横 R700 发布：华为乾崑智驾配大梁，家用硬派两手抓｜广州车展",
-    "link": "https://www.ifanr.com/1695926?utm_source=rss&utm_medium=rss&utm_campaign",
-    "pub_date": "2026-11-27 20:13:40",
-    "author": "",
-    "description": "穿西装的方盒子。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "content": "穿西装的方盒子。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-  },
-  {
-    "id": "科技-爱范儿-https://www.ifanr.com/1695915?utm_source=rss&utm_medium=rss&utm_campaign",
-    "feed_name": "爱范儿",
-    "category": "科技",
-    "title": "43.99 万元，只有一个配置，岚图泰山纯电版带来了三腔空悬｜广州车展",
-    "link": "https://www.ifanr.com/1695915?utm_source=rss&utm_medium=rss&utm_campaign",
-    "pub_date": "2026-11-27 20:11:19",
-    "author": "",
-    "description": "一个配置打天下。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "content": "一个配置打天下。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-  },
-  {
-    "id": "科技-爱范儿-https://www.ifanr.com/1695904?utm_source=rss&utm_medium=rss&utm_campaign",
-    "feed_name": "爱范儿",
-    "category": "科技",
-    "title": "限时 11.99 万元起，日产 NX7 标配宁德时代电池，还有Momenta 智驾｜广州车展",
-    "link": "https://www.ifanr.com/1695904?utm_source=rss&utm_medium=rss&utm_campaign",
-    "pub_date": "2026-11-27 20:09:14",
-    "author": "",
-    "description": "辅助驾驶上大分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "content": "辅助驾驶上大分。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-  },
-  {
-    "id": "科技-Ars Technica-https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-    "feed_name": "Ars Technica",
-    "category": "科技",
-    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-    "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-    "pub_date": "2026-11-27 20:05:01",
-    "author": "",
-    "description": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-    "content": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/best-black-friday-headphone-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "16 Best Black Friday Headphone Deals (2026): Up to 57% Off",
-    "link": "https://www.wired.com/story/best-black-friday-headphone-deals-11-27-2026/",
-    "pub_date": "2026-11-27 19:58:32",
-    "author": "",
-    "description": "Get up to 57 percent off some of my favorite headphones and earbuds from Apple, Sony, Nothing, and more.",
-    "content": "Get up to 57 percent off some of my favorite headphones and earbuds from Apple, Sony, Nothing, and more."
-  },
-  {
-    "id": "科技-InfoQ 中文-https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI",
-    "feed_name": "InfoQ 中文",
-    "category": "科技",
-    "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
-    "link": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI",
-    "pub_date": "2026-11-27 19:56:26",
-    "author": "",
-    "description": "Anthropic 正经历成立以来一个颇为微妙的时刻。 一边是创下历史纪录的 IPO，七位联合创始人按照发行安排出售股份；另一边，公司股价接连下跌，跌破发行价，开发者社区对 Claude 使用额度、产品体验及商业化策略的质疑也在不断出现。与此同时，一场关于超级智能的争论，将 Anthropic 推向了新的舆论风口。 当地时间 11 月 25 日，Anthropic CEO Dario Amodei 罕见地在 X 上发表长文，否认自己主张…",
-    "content": "Anthropic 正经历成立以来一个颇为微妙的时刻。 一边是创下历史纪录的 IPO，七位联合创始人按照发行安排出售股份；另一边，公司股价接连下跌，跌破发行价，开发者社区对 Claude 使用额度、产品体验及商业化策略的质疑也在不断出现。与此同时，一场关于超级智能的争论，将 Anthropic 推向了新的舆论风口。 当地时间 11 月 25 日，Anthropic CEO Dario Amodei 罕见地在 X 上发表长文，否认自己主张人类应该将自由意志交给 AI，并将这种说法斥为荒谬。他明确区分了两件事：让 AI…"
-  },
-  {
-    "id": "科技-Ars Technica-https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-    "feed_name": "Ars Technica",
-    "category": "科技",
-    "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-    "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
-    "pub_date": "2026-11-27 19:30:04",
-    "author": "",
-    "description": "We polled the Ars staff about their favorite pickups this year; here's the list.",
-    "content": "We polled the Ars staff about their favorite pickups this year; here's the list."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/welcome-to-the-repair-cafe-where-neighbors-fight-throw-away-culture/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Welcome to the Repair Café, Where Neighbors Fight Throwaway Culture",
-    "link": "https://www.wired.com/story/welcome-to-the-repair-cafe-where-neighbors-fight-throw-away-culture/",
-    "pub_date": "2026-11-27 19:30:00",
-    "author": "",
-    "description": "In church basements and warehouses, Americans are building cozy yet radical spaces to encourage each other to fix broken items instead of throwing them away.",
-    "content": "In church basements and warehouses, Americans are building cozy yet radical spaces to encourage each other to fix broken items instead of throwing them away."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "The 6 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
-    "link": "https://www.wired.com/story/black-friday-laptop-deals-11-27-2026/",
-    "pub_date": "2026-11-27 19:28:15",
-    "author": "",
-    "description": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
-    "content": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/best-google-pixel-black-friday-deals-11-27-2026/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "Best Black Friday Google Pixel Deals (2026): Up to $400 Off",
-    "link": "https://www.wired.com/story/best-google-pixel-black-friday-deals-11-27-2026/",
-    "pub_date": "2026-11-27 19:24:04",
-    "author": "",
-    "description": "Upgrade to the smartest Android smartphones. Google’s latest Pixel 11 phones are all on sale at their lowest prices to date for Black Friday.",
-    "content": "Upgrade to the smartest Android smartphones. Google’s latest Pixel 11 phones are all on sale at their lowest prices to date for Black Friday."
-  },
-  {
-    "id": "科技-Solidot-https://www.solidot.org/story?sid=86012",
-    "feed_name": "Solidot",
-    "category": "科技",
-    "title": "欧盟委员会称浏览器竞争是 DMA 优先事项",
-    "link": "https://www.solidot.org/story?sid=86012",
-    "pub_date": "2026-11-27 19:09:57",
-    "author": "",
-    "description": "欧盟委员会回应了 Open Web Advocacy 的公开信，认可浏览器是互联网的入口，是内容出版商触达读者的主要方式，而浏览器竞争是 DMA（Digital Markets Act）的优先事项。欧盟委员会表示，目前正就相关事宜进行磋商，确保竞争对手的浏览器能在 iPhone 和 iPad 上与 Safari 展开有效竞争。苹果公司此前被指控通过合规的要求阻止竞争对手的浏览器使用自己的引擎，违反了 DMA 相关规定。",
-    "content": "欧盟委员会回应了 Open Web Advocacy 的公开信，认可浏览器是互联网的入口，是内容出版商触达读者的主要方式，而浏览器竞争是 DMA（Digital Markets Act）的优先事项。欧盟委员会表示，目前正就相关事宜进行磋商，确保竞争对手的浏览器能在 iPhone 和 iPad 上与 Safari 展开有效竞争。苹果公司此前被指控通过合规的要求阻止竞争对手的浏览器使用自己的引擎，违反了 DMA 相关规定。"
   }
 ];
 
