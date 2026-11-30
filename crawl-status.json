@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-11-30T03:54:20.899Z",
-  "ended_at": "2026-11-30T03:54:21.152Z",
-  "duration_ms": 253,
+  "started_at": "2026-11-30T17:55:07.921Z",
+  "ended_at": "2026-11-30T17:55:08.187Z",
+  "duration_ms": 266,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -17,16 +17,22 @@
   "summary": {
     "total_sources": 62,
     "fetched_sources": 0,
-    "cache_hit_sources": 60,
-    "failed_sources": 2,
-    "circuit_open_sources": 2,
+    "cache_hit_sources": 59,
+    "failed_sources": 3,
+    "circuit_open_sources": 3,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1624,
-    "total_items_after_retention": 1411,
+    "total_items_after_dedupe": 1630,
+    "total_items_after_retention": 1418,
     "build_blocked": false
   },
   "critical_failures": [],
   "failures": [
+    {
+      "title": "超能网",
+      "url": "https://plink.anyfeeder.com/expreview",
+      "reason": "HTTP 444",
+      "skippedByCircuit": true
+    },
     {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
@@ -34,22 +40,27 @@
       "skippedByCircuit": true
     },
     {
-      "title": "十年之约",
-      "url": "https://www.foreverblog.cn/daily.xml",
-      "reason": "The operation was aborted.",
+      "title": "Seebug Paper",
+      "url": "https://paper.seebug.org/rss/",
+      "reason": "HTTP 504",
       "skippedByCircuit": true
     }
   ],
   "circuit_open": [
+    {
+      "title": "超能网",
+      "url": "https://plink.anyfeeder.com/expreview",
+      "reason": "HTTP 444"
+    },
     {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
       "reason": "Invalid character in entity name\nLine: 6\nColumn: 83\nChar: ="
     },
     {
-      "title": "十年之约",
-      "url": "https://www.foreverblog.cn/daily.xml",
-      "reason": "The operation was aborted."
+      "title": "Seebug Paper",
+      "url": "https://paper.seebug.org/rss/",
+      "reason": "HTTP 504"
     }
   ]
 }
