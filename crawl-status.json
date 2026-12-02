@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-02T00:47:33.939Z",
-  "ended_at": "2026-12-02T00:47:34.131Z",
-  "duration_ms": 192,
+  "started_at": "2026-12-02T17:58:55.688Z",
+  "ended_at": "2026-12-02T17:58:55.905Z",
+  "duration_ms": 217,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -17,16 +17,22 @@
   "summary": {
     "total_sources": 62,
     "fetched_sources": 0,
-    "cache_hit_sources": 58,
-    "failed_sources": 4,
-    "circuit_open_sources": 4,
+    "cache_hit_sources": 59,
+    "failed_sources": 3,
+    "circuit_open_sources": 3,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1632,
-    "total_items_after_retention": 1429,
+    "total_items_after_dedupe": 1537,
+    "total_items_after_retention": 1451,
     "build_blocked": false
   },
   "critical_failures": [],
   "failures": [
+    {
+      "title": "HelloGitHub 月刊",
+      "url": "http://hellogithub.com/rss",
+      "reason": "The operation was aborted.",
+      "skippedByCircuit": true
+    },
     {
       "title": "超能网",
       "url": "https://plink.anyfeeder.com/expreview",
@@ -34,44 +40,27 @@
       "skippedByCircuit": true
     },
     {
-      "title": "Epic Game",
-      "url": "https://www.epicbundle.com/feed/",
-      "reason": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >",
-      "skippedByCircuit": true
-    },
-    {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
       "reason": "Invalid character in entity name\nLine: 6\nColumn: 83\nChar: =",
       "skippedByCircuit": true
-    },
-    {
-      "title": "Seebug Paper",
-      "url": "https://paper.seebug.org/rss/",
-      "reason": "The operation was aborted.",
-      "skippedByCircuit": true
     }
   ],
   "circuit_open": [
+    {
+      "title": "HelloGitHub 月刊",
+      "url": "http://hellogithub.com/rss",
+      "reason": "The operation was aborted."
+    },
     {
       "title": "超能网",
       "url": "https://plink.anyfeeder.com/expreview",
       "reason": "HTTP 444"
     },
     {
-      "title": "Epic Game",
-      "url": "https://www.epicbundle.com/feed/",
-      "reason": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >"
-    },
-    {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
       "reason": "Invalid character in entity name\nLine: 6\nColumn: 83\nChar: ="
-    },
-    {
-      "title": "Seebug Paper",
-      "url": "https://paper.seebug.org/rss/",
-      "reason": "The operation was aborted."
     }
   ]
 }
