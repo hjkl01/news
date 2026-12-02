@@ -1,12 +1,484 @@
 const jsonData = [
   {
-    "id": "技术-Lobsters-https://history-of-webhosting.exe.xyz/",
+    "id": "技术-Hacker News-https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
+    "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+    "pub_date": "2026-12-03 01:24:35",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Gemini 4 Live and Gemini 4 Live Translate",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "pub_date": "2026-12-03 01:13:01",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://mropert.github.io/2026/11/24/filesystem_traps/",
     "feed_name": "Lobsters",
     "category": "技术",
-    "title": "The History of Hosting — an archival history of web hosting",
-    "link": "https://history-of-webhosting.exe.xyz/",
-    "pub_date": "2026-12-02 08:03:45",
-    "author": "history-of-webhosting.exe.xyz via andyc",
+    "title": "4 filesystem performance traps in the standard library",
+    "link": "https://mropert.github.io/2026/11/24/filesystem_traps/",
+    "pub_date": "2026-12-03 01:12:43",
+    "author": "mropert.github.io via abnercoimbre",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+    "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+    "pub_date": "2026-12-03 00:47:26",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+    "link": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "pub_date": "2026-12-03 00:35:22",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+    "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "pub_date": "2026-12-03 00:29:47",
+    "author": "nsa.gov via boramalper",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+    "link": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+    "pub_date": "2026-12-03 00:23:29",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://dotat.at/@/2026-12-02-approx-count.html",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "counting large numbers of events in small floating point registers",
+    "link": "https://dotat.at/@/2026-12-02-approx-count.html",
+    "pub_date": "2026-12-03 00:21:15",
+    "author": "dotat.at by fanf",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "pub_date": "2026-12-03 00:20:23",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://anil.recoil.org/notes/ai-prepping",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "AI 'Prepping' for the Medium Term",
+    "link": "https://anil.recoil.org/notes/ai-prepping",
+    "pub_date": "2026-12-03 00:04:33",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167174/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "圣寿寺：偷个大足不要钱的晚秋",
+    "link": "https://www.foreverblog.cn/daily/read/61/167174/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：大足石刻作者去过多次，这回上山走的不是售票那道门。山门侧首另开一扇窄门，原是留给香客的，作者和小伙伴混在几位本地老太太身后也就混进去了。寺里的银杏叶已经掉光，红墙顺着山势一直蜿蜒到山坳里。 原文：“檐角一重接着一重，我仰头数了数，也没数清有几重，横竖是比一重多，比九重少。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html",
+    "content": "编辑推荐：大足石刻作者去过多次，这回上山走的不是售票那道门。山门侧首另开一扇窄门，原是留给香客的，作者和小伙伴混在几位本地老太太身后也就混进去了。寺里的银杏叶已经掉光，红墙顺着山势一直蜿蜒到山坳里。 原文：“檐角一重接着一重，我仰头数了数，也没数清有几重，横竖是比一重多，比九重少。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167046/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "仿佛看到了不远的未来",
+    "link": "https://www.foreverblog.cn/daily/read/61/167046/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：作者和朋友吃饭，饭后打车回家。开始没搭话，司机一个人边开车边唉声叹气；搭上话后说毛的300块，纯的百把块，路上跑的车70%也是跑滴滴的。说到激动处，司机握方向盘的手有点抖，连着两个路口都要作者提醒才变道，作者紧了紧安全带，不再搭话。 原文：“不由地生出一种，我命由他不由我的感觉。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html",
+    "content": "编辑推荐：作者和朋友吃饭，饭后打车回家。开始没搭话，司机一个人边开车边唉声叹气；搭上话后说毛的300块，纯的百把块，路上跑的车70%也是跑滴滴的。说到激动处，司机握方向盘的手有点抖，连着两个路口都要作者提醒才变道，作者紧了紧安全带，不再搭话。 原文：“不由地生出一种，我命由他不由我的感觉。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167190/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "算不出明天",
+    "link": "https://www.foreverblog.cn/daily/read/61/167190/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：傍晚时分，李野高高兴兴提着一包钱跑回来，第一件事不是问师傅病情，而是独自炫耀起来：「师傅快看，快看我是李半仙，嘿嘿。」 原文：“李野咬紧牙，穿上了师傅的道袍。那道袍也不知多久没洗，一股子师傅味。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html",
+    "content": "编辑推荐：傍晚时分，李野高高兴兴提着一包钱跑回来，第一件事不是问师傅病情，而是独自炫耀起来：「师傅快看，快看我是李半仙，嘿嘿。」 原文：“李野咬紧牙，穿上了师傅的道袍。那道袍也不知多久没洗，一股子师傅味。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167053/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "手机砸在脸上",
+    "link": "https://www.foreverblog.cn/daily/read/61/167053/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：半夜，作者被手机砸到脸。随后捏出一只歪杯子，想起从前敲代码的日子。亲手做出来的东西让作者觉得比 AI 生成的踏实，还惦记着改天动一动木工。 原文：“夜里十一点四十，手机砸在脸上，正砸鼻梁。不疼” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html",
+    "content": "编辑推荐：半夜，作者被手机砸到脸。随后捏出一只歪杯子，想起从前敲代码的日子。亲手做出来的东西让作者觉得比 AI 生成的踏实，还惦记着改天动一动木工。 原文：“夜里十一点四十，手机砸在脸上，正砸鼻梁。不疼” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167044/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "自己作，伤钱包",
+    "link": "https://www.foreverblog.cn/daily/read/61/167044/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：作者总觉得自己的A3远光照得不够远，上网搜了调车灯高度的办法，拿工具去车库凭感觉把车灯整体调高，近光也跟着升了。开了一年半，11月底去车检，工作人员说有一个项目不合格。 原文：“今年11月底去车检时被告知车一切都好，就是近光太高会晃前车，本次检车不通过” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html",
+    "content": "编辑推荐：作者总觉得自己的A3远光照得不够远，上网搜了调车灯高度的办法，拿工具去车库凭感觉把车灯整体调高，近光也跟着升了。开了一年半，11月底去车检，工作人员说有一个项目不合格。 原文：“今年11月底去车检时被告知车一切都好，就是近光太高会晃前车，本次检车不通过” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167050/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "亲子 || 育儿杂记21",
+    "link": "https://www.foreverblog.cn/daily/read/61/167050/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：快两岁的女儿见大人吃香辣味牛肉粒，也要了一粒。孩子妈妈买的香辣味牛肉粒本不是给女儿准备的，作者递过去，以为女儿吃到辣就不会再吃。 原文：“结果一吃还吃上瘾了，连吃三粒。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html",
+    "content": "编辑推荐：快两岁的女儿见大人吃香辣味牛肉粒，也要了一粒。孩子妈妈买的香辣味牛肉粒本不是给女儿准备的，作者递过去，以为女儿吃到辣就不会再吃。 原文：“结果一吃还吃上瘾了，连吃三粒。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167206/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "生日快乐",
+    "link": "https://www.foreverblog.cn/daily/read/61/167206/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：标题不是在祝谁生日快乐。作者在电梯里碰到一个小女孩，小女孩在电梯里挨个向同乘的人们介绍，一个接一个地说。 原文：“看到一个小女孩戴着一个生日快乐的皇冠。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html",
+    "content": "编辑推荐：标题不是在祝谁生日快乐。作者在电梯里碰到一个小女孩，小女孩在电梯里挨个向同乘的人们介绍，一个接一个地说。 原文：“看到一个小女孩戴着一个生日快乐的皇冠。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167158/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "Claude Duet 上手体验：脑子好使，手脚被捆着",
+    "link": "https://www.foreverblog.cn/daily/read/61/167158/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：作者平时管着几台服务器，最近日常动手的活基本都交给 Meta 的 Muse。Duet 说自己云端也有电脑，作者便让它上服务器帮忙，试下来，不行。问原因时，Duet 在自己沙盒里试了一圈，说所有出网流量都要过一个只放行允许网站的代理。 原文：“SSH 出不去，我能理解。连我自己的公开网站都打不开，这就有点过了。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.…",
+    "content": "编辑推荐：作者平时管着几台服务器，最近日常动手的活基本都交给 Meta 的 Muse。Duet 说自己云端也有电脑，作者便让它上服务器帮忙，试下来，不行。问原因时，Duet 在自己沙盒里试了一圈，说所有出网流量都要过一个只放行允许网站的代理。 原文：“SSH 出不去，我能理解。连我自己的公开网站都打不开，这就有点过了。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167202/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "表达式入门：{{ }} 里能写什么，怎么取上一个节点的字段",
+    "link": "https://www.foreverblog.cn/daily/read/61/167202/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：在 n8n 2.43.7 上，作者搭了个三节点工作流，把 {{ }} 里能写的写法挨个试了一遍，连报错原文都抓了下来；想取上一个节点的「客户名」，方括号写法比点号更稳。 原文：“整格只有一个表达式，值原样保留类型；同一格里既有文字又有花括号，整格变成字符串拼接。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html",
+    "content": "编辑推荐：在 n8n 2.43.7 上，作者搭了个三节点工作流，把 {{ }} 里能写的写法挨个试了一遍，连报错原文都抓了下来；想取上一个节点的「客户名」，方括号写法比点号更稳。 原文：“整格只有一个表达式，值原样保留类型；同一格里既有文字又有花括号，整格变成字符串拼接。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167225/rss",
+    "feed_name": "十年之约",
+    "category": "技术",
+    "title": "博客加速实践：全链路缓存与 CDN 智能刷新",
+    "link": "https://www.foreverblog.cn/daily/read/61/167225/rss",
+    "pub_date": "2026-12-03 00:00:34",
+    "author": "",
+    "description": "编辑推荐：按文件名是否带内容哈希，作者把博客资源分了三层配缓存，带哈希的 CSS 和 JS 直接给一年，页面 HTML 浏览器缓存 60 秒、腾讯云边缘 24 小时。正文里的响应式 AVIF、WebP 原来文件名不带哈希，这次也把内容哈希拼了进去。 原文：“国内线路访问会回源走海外节点，跨国回源一次就是七八百毫秒” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.htm…",
+    "content": "编辑推荐：按文件名是否带内容哈希，作者把博客资源分了三层配缓存，带哈希的 CSS 和 JS 直接给一年，页面 HTML 浏览器缓存 60 秒、腾讯云边缘 24 小时。正文里的响应式 AVIF、WebP 原来文件名不带哈希，这次也把内容哈希拼了进去。 原文：“国内线路访问会回源走海外节点，跨国回源一次就是七八百毫秒” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-03.html"
+  },
+  {
+    "id": "技术-Hacker News-https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+    "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "pub_date": "2026-12-02 23:52:27",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+    "link": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+    "pub_date": "2026-12-02 23:51:19",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Implementing 128-bit atomics in Cranelift",
+    "link": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+    "pub_date": "2026-12-02 23:30:00",
+    "author": "trifectatech.org via folkertdev",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "pub_date": "2026-12-02 22:48:05",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://eugenrochko.com/robots",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Objections to \"AI\"",
+    "link": "https://eugenrochko.com/robots",
+    "pub_date": "2026-12-02 22:34:39",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+    "link": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+    "pub_date": "2026-12-02 21:30:34",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Continuwuity v26.11.0",
+    "link": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+    "pub_date": "2026-12-02 21:26:41",
+    "author": "forgejo.ellis.link by JadedBlueEyes",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Don't Trust People Who Talk Like This",
+    "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+    "pub_date": "2026-12-02 20:37:23",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+    "link": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "pub_date": "2026-12-02 20:00:58",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "The Bitter Lesson Ate Your AI Factory",
+    "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "pub_date": "2026-12-02 19:52:13",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://www.joshwcomeau.com/css/bevel-corners/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Creating Beveled Corners with “corner-shape”",
+    "link": "https://www.joshwcomeau.com/css/bevel-corners/",
+    "pub_date": "2026-12-02 18:35:55",
+    "author": "joshwcomeau.com via pralkarz",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://www.datagubbe.se/keycurcab/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "The Cabinet of Keyboard Curiosities",
+    "link": "https://www.datagubbe.se/keycurcab/",
+    "pub_date": "2026-12-02 17:04:44",
+    "author": "datagubbe.se via kryptiskt",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Seebug Paper-https://paper.seebug.org/3540",
+    "feed_name": "Seebug Paper",
+    "category": "技术",
+    "title": "面向 LLM 智能体抵御间接提示注入的内核层运行时防御",
+    "link": "https://paper.seebug.org/3540",
+    "pub_date": "2026-12-02 16:57:44",
+    "author": "",
+    "description": "作者：Aravinda Kashyap, Basavesh Ammanaghatta Shivakumar, Danfeng (Daphne) Yao, Peng Gao 原文链接：https://arxiv.org/pdf/2611.36530v1 摘要 大语言模型（LLM）智能体正越来越多地被部署用于编排复杂工作流，自主调用与文件系统、网络服务和执行环境交互的工具。这种自主性使智能体暴露于间接...",
+    "content": "作者：Aravinda Kashyap, Basavesh Ammanaghatta Shivakumar, Danfeng (Daphne) Yao, Peng Gao 原文链接：https://arxiv.org/pdf/2611.36530v1 摘要 大语言模型（LLM）智能体正越来越多地被部署用于编排复杂工作流，自主调用与文件系统、网络服务和执行环境交互的工具。这种自主性使智能体暴露于间接..."
+  },
+  {
+    "id": "技术-Hacker News-https://deepmind.google/models/gemma/cellgemma/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "link": "https://deepmind.google/models/gemma/cellgemma/",
+    "pub_date": "2026-12-02 16:41:23",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Take care redacting WebP images",
+    "link": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+    "pub_date": "2026-12-02 15:16:08",
+    "author": "octet-stream.net by thombles",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://sourceware.org/pipermail/gdb/2026-December/052392.html",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "DDD-3.5.0 - Debugger GUI released",
+    "link": "https://sourceware.org/pipermail/gdb/2026-December/052392.html",
+    "pub_date": "2026-12-02 14:17:15",
+    "author": "sourceware.org via epilys",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://shokado.org/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Shokado GPU Compiler Infrastructure",
+    "link": "https://shokado.org/",
+    "pub_date": "2026-12-02 13:03:47",
+    "author": "shokado.org via MaskRay",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "TinyGo 0.45.0",
+    "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+    "pub_date": "2026-12-02 11:49:59",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://harelang.org/blog/2026-12-01-hare-0.26.3-released/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Hare 0.26.3 released",
+    "link": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released/",
+    "pub_date": "2026-12-02 11:05:05",
+    "author": "harelang.org via seb",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://openmono.com/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "OpenMono: The open-source mono font",
+    "link": "https://openmono.com/",
+    "pub_date": "2026-12-02 10:50:06",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-安全客-https://www.anquanke.com/post/id/316609",
+    "feed_name": "安全客",
+    "category": "技术",
+    "title": "AI黑客11分钟打穿服务器，全程没人按过一次回车",
+    "pub_date": "2026-12-02 10:22:04",
+    "author": " 安全客",
+    "description": "",
+    "content": ""
+  },
+  {
+    "id": "技术-Lobsters-https://itch.io/jam/nesdev-compo-2026",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "NESDev Compo '26",
+    "link": "https://itch.io/jam/nesdev-compo-2026",
+    "pub_date": "2026-12-02 10:15:26",
+    "author": "itch.io via JordiGH",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "pub_date": "2026-12-02 09:56:11",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://xetera.dev/article/finding-your-isp-routers-credentials",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Finding your ISP router's credentials",
+    "link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+    "pub_date": "2026-12-02 08:08:29",
+    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -22,28 +494,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://langium.org/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Langium is an open source language engineering tool with first-class support for the Language Server Protocol",
-    "link": "https://langium.org/",
-    "pub_date": "2026-12-02 07:47:55",
-    "author": "langium.org via vladislavp",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://kirancodes.me/posts/log-fizzbuzz-frontier.html",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "FizzBuzz at the Frontier: Humans Need Not Apply",
-    "link": "https://kirancodes.me/posts/log-fizzbuzz-frontier.html",
-    "pub_date": "2026-12-02 07:44:11",
-    "author": "kirancodes.me by kirancodes",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://laravel.com/blog/introducing-laravel-for-rust",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -55,78 +505,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Warren Buffett has died",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "pub_date": "2026-12-02 07:04:12",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://sharamp.com/personal/moat/",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "The Moat Is Sinking",
     "link": "https://sharamp.com/personal/moat/",
     "pub_date": "2026-12-02 06:15:36",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://caveman.so/news/introducing-caveling-2-mini",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-    "link": "https://caveman.so/news/introducing-caveling-2-mini",
-    "pub_date": "2026-12-02 05:20:01",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://github.com/Zaneham/jovial-compiler",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Jovial J73 Compiler",
-    "link": "https://github.com/Zaneham/jovial-compiler",
-    "pub_date": "2026-12-02 05:15:48",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.sltrib.com/annual-report-2026/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "The cost of a story, and how it’s gone since we removed the paywall",
-    "link": "https://www.sltrib.com/annual-report-2026/",
-    "pub_date": "2026-12-02 05:14:21",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "GTA 6 and the weaponization of copyright",
-    "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-    "pub_date": "2026-12-02 05:01:18",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Unnatural Maths",
-    "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-    "pub_date": "2026-12-02 05:00:51",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -150,17 +534,6 @@ const jsonData = [
     "link": "https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc",
     "pub_date": "2026-12-02 04:31:42",
     "author": "youtube.com via abareplace",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://spectrum.ieee.org/sram-memory-z2ram",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-    "link": "https://spectrum.ieee.org/sram-memory-z2ram",
-    "pub_date": "2026-12-02 04:30:45",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -209,17 +582,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://ducklabs.com/news/2026/12/01/duckdb-scales",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
-    "link": "https://ducklabs.com/news/2026/12/01/duckdb-scales",
-    "pub_date": "2026-12-02 01:50:44",
-    "author": "ducklabs.com via eatonphil",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://astral.sh/blog/ty-1.0",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -227,17 +589,6 @@ const jsonData = [
     "link": "https://astral.sh/blog/ty-1.0",
     "pub_date": "2026-12-02 01:11:20",
     "author": "astral.sh via bezdomni",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Michael Caine has died",
-    "link": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-    "pub_date": "2026-12-02 01:09:12",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -271,17 +622,6 @@ const jsonData = [
     "link": "https://entropicthoughts.com/killed-any-mutants-recently",
     "pub_date": "2026-12-02 00:41:19",
     "author": "entropicthoughts.com by kqr",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-    "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-    "pub_date": "2026-12-02 00:27:59",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -418,17 +758,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://www.microcontroland.org/en/projet.html",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "The Microcontrôland project",
-    "link": "https://www.microcontroland.org/en/projet.html",
-    "pub_date": "2026-12-01 23:15:00",
-    "author": "microcontroland.org via eduard",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://age-encryption.org/pq-warning",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -447,28 +776,6 @@ const jsonData = [
     "link": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
     "pub_date": "2026-12-01 22:34:46",
     "author": "timhutton.github.io via fanf",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://hugo0.com/micromorts",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-    "link": "https://hugo0.com/micromorts",
-    "pub_date": "2026-12-01 22:13:59",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "The invention of the supermarket",
-    "link": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-    "pub_date": "2026-12-01 22:08:49",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -495,28 +802,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.bagginsend.net/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Baggins End",
-    "link": "https://www.bagginsend.net/",
-    "pub_date": "2026-12-01 19:48:09",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://adam.ci/train/goals-do-not-work/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Goals don't work. Rely on your values",
-    "link": "https://adam.ci/train/goals-do-not-work/",
-    "pub_date": "2026-12-01 19:00:09",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-安全客-https://www.anquanke.com/post/id/316601",
     "feed_name": "安全客",
     "category": "技术",
@@ -525,17 +810,6 @@ const jsonData = [
     "author": " 科技云报到",
     "description": "",
     "content": ""
-  },
-  {
-    "id": "技术-Hacker News-https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "C++ needs to catch up",
-    "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-    "pub_date": "2026-12-01 16:18:00",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-安全客-https://www.anquanke.com/post/id/316563",
@@ -558,59 +832,15 @@ const jsonData = [
     "content": ""
   },
   {
-    "id": "技术-Hacker News-https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-    "feed_name": "Hacker News",
+    "id": "技术-Seebug Paper-https://paper.seebug.org/3539",
+    "feed_name": "Seebug Paper",
     "category": "技术",
-    "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
-    "link": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-    "pub_date": "2026-12-01 10:45:29",
+    "title": "通过沉浸式训练构建不成熟组织抵御网络危机的韧性",
+    "link": "https://paper.seebug.org/3539",
+    "pub_date": "2026-12-01 15:54:36",
     "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Advent of Proof 2026 Edition",
-    "link": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
-    "pub_date": "2026-12-01 06:07:15",
-    "author": "typesig.pl via lorenzleutgeb",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://scottaaronson.blog/?p=10405",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Now It Can Be Told",
-    "link": "https://scottaaronson.blog/?p=10405",
-    "pub_date": "2026-12-01 04:51:01",
-    "author": "scottaaronson.blog via aphaelion",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://orlp.net/blog/utf8-dfa/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "A Better UTF-8 Automaton",
-    "link": "https://orlp.net/blog/utf8-dfa/",
-    "pub_date": "2026-12-01 00:55:17",
-    "author": "orlp.net via eatonphil",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://www.cs.cmu.edu/learn/index",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
-    "link": "https://www.cs.cmu.edu/learn/index",
-    "pub_date": "2026-12-01 00:40:55",
-    "author": "cs.cmu.edu via asteroid",
-    "description": "Comments",
-    "content": "Comments"
+    "description": "作者：Marc Parenthoën, José Manuel Castillo, Nicolas Louveton, Alexandre Wets, Corentin Tuot, Hadrien Bourgogne, Clément Judek, Selim Miled 原文链接：https://arxiv.org/pdf/2611.37487 摘要 RéSISTeCC 演练协议是历时三年、横跨...",
+    "content": "作者：Marc Parenthoën, José Manuel Castillo, Nicolas Louveton, Alexandre Wets, Corentin Tuot, Hadrien Bourgogne, Clément Judek, Selim Miled 原文链接：https://arxiv.org/pdf/2611.37487 摘要 RéSISTeCC 演练协议是历时三年、横跨..."
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/59/166861/rss",
@@ -723,28 +953,6 @@ const jsonData = [
     "content": "编辑推荐：作者在自家 HomeLab 里发现网页首屏变慢，先排除了 N6000 宿主机、iKuai 主路由和无线 AP 的瓶颈，再顺着数据包路径查到透明网关的回程包抄近路直返终端，造成大量 TX 丢包。 原文：“iKuai wan2 累计 上传 2.95 GB，下载仅 9.64 MB（上下行 306:1 极端不对称）” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-01.html"
   },
   {
-    "id": "技术-Lobsters-https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-    "link": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-    "pub_date": "2026-11-30 23:52:24",
-    "author": "cdn77.com via untitaker",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://healeycodes.com/the-math-behind-counter-strike-surfing",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "The Math Behind Counter-Strike Surfing",
-    "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-    "pub_date": "2026-11-30 21:58:44",
-    "author": "healeycodes.com via ettolrach",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://rtfeldman.com/roc-0.1.0",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -763,17 +971,6 @@ const jsonData = [
     "link": "https://adventofcode.com/",
     "pub_date": "2026-11-30 19:52:50",
     "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://adventofcode.com/2026/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Advent of Code 2026",
-    "link": "https://adventofcode.com/2026/",
-    "pub_date": "2026-11-30 18:16:45",
-    "author": "adventofcode.com via makishimu",
     "description": "Comments",
     "content": "Comments"
   },
@@ -798,34 +995,12 @@ const jsonData = [
     "content": ""
   },
   {
-    "id": "技术-Hacker News-https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+    "id": "技术-Hacker News-https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-    "pub_date": "2026-11-30 12:25:25",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-    "link": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-    "pub_date": "2026-11-30 08:21:05",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "The cost of misdiagnosing a performance problem",
-    "link": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
-    "pub_date": "2026-11-30 01:43:20",
+    "title": "Paprika Powers This Village in Serbia",
+    "link": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+    "pub_date": "2026-11-30 01:26:28",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -939,28 +1114,6 @@ const jsonData = [
     "author": "",
     "description": "编辑推荐：作者的中兴 MU300 是台双系统设备，平时多停在安卓那边，蓝牙只连过耳机音箱。作者想让它冒充键盘、鼠标、手柄，去遥控电脑、平板和电视盒子，可这版固件把这项功能关了，打开后一重启又没了，最后写成每次开机自动打开的模块。 原文：“主机配对一次，五种身份同时在线，网页上切模式只是换发哪种报告，一个都不用重连。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-30.ht…",
     "content": "编辑推荐：作者的中兴 MU300 是台双系统设备，平时多停在安卓那边，蓝牙只连过耳机音箱。作者想让它冒充键盘、鼠标、手柄，去遥控电脑、平板和电视盒子，可这版固件把这项功能关了，打开后一重启又没了，最后写成每次开机自动打开的模块。 原文：“主机配对一次，五种身份同时在线，网页上切模式只是换发哪种报告，一个都不用重连。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-30.html"
-  },
-  {
-    "id": "技术-Hacker News-https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "TCP/IP over the air with LinHT",
-    "link": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-    "pub_date": "2026-11-29 20:59:16",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-    "pub_date": "2026-11-29 04:26:46",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/57/166281/rss",
@@ -1203,17 +1356,6 @@ const jsonData = [
     "content": ""
   },
   {
-    "id": "技术-HelloGitHub 月刊-https://hellogithub.com/periodical/volume/128",
-    "feed_name": "HelloGitHub 月刊",
-    "category": "技术",
-    "title": "HelloGitHub 第 128 期",
-    "link": "https://hellogithub.com/periodical/volume/128",
-    "pub_date": "2026-11-27 08:11:37",
-    "author": "",
-    "description": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (1)，Go 项目 (5)，JavaScript 项目 (5)，Python 项目 (4)，Rust 项目 (4)，Skills (6)，Swift 项目 (3)，人工智能 (3)，其它 (6)",
-    "content": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (1)，Go 项目 (5)，JavaScript 项目 (5)，Python 项目 (4)，Rust 项目 (4)，Skills (6)，Swift 项目 (3)，人工智能 (3)，其它 (6)"
-  },
-  {
     "id": "技术-阮一峰的网络日志-http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
     "feed_name": "阮一峰的网络日志",
     "category": "技术",
@@ -1324,114 +1466,26 @@ const jsonData = [
     "content": "编辑推荐：作者做 GEO，是想让 AI 回答问题时引用自己的内容。头一步是自己的网站：多数 AI 爬虫不跑脚本，正文得直接写进网页源码，用 curl 抓首页、能搜到自己的名字才算过关；知乎、头条上只发摘要，末尾链回官网原文。 原文：“整段同步看着省事，实际上是把同一份内容稀释了六次，还容易触发搬运判定。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-27.html"
   },
   {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165085/rss",
-    "feed_name": "十年之约",
+    "id": "技术-Seebug Paper-https://paper.seebug.org/3538",
+    "feed_name": "Seebug Paper",
     "category": "技术",
-    "title": "北碚桃垭村",
-    "link": "https://www.foreverblog.cn/daily/read/54/165085/rss",
-    "pub_date": "2026-11-26 00:00:36",
+    "title": "PseuDRAGON：面向封闭网络金融数据假名化的知识引导本地大语言模型",
+    "link": "https://paper.seebug.org/3538",
+    "pub_date": "2026-11-26 16:22:51",
     "author": "",
-    "description": "编辑推荐：作者改完半天论文，周末趁好天气去北碚桃垭村。车停路边，只见银杏树尖上几片黄叶，山里节气比城里走得急，树已集体入冬。村口阳光把树影拉长投在土墙上，两个画家对着老树写生。 原文：“坐在门口的婆婆和爷爷在聊天，婆婆说她可是这个村里的老辈子，我们叫‘爷爷’的那位，是她的侄儿。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html",
-    "content": "编辑推荐：作者改完半天论文，周末趁好天气去北碚桃垭村。车停路边，只见银杏树尖上几片黄叶，山里节气比城里走得急，树已集体入冬。村口阳光把树影拉长投在土墙上，两个画家对着老树写生。 原文：“坐在门口的婆婆和爷爷在聊天，婆婆说她可是这个村里的老辈子，我们叫‘爷爷’的那位，是她的侄儿。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
+    "description": "作者：Gwangui Hong, Seonho An, Seonkyu Lim, KyungTae Lim, Min-Soo Kim 原文链接：https://arxiv.org/pdf/2611.30353v1 摘要 在封闭网络中对金融数据进行假名化处理的工作人员必须解读缩写的列名、识别个人信息，并选择处理方法。本地语言模型可以提供辅助，但可能对同一输入给出不同的标注。PseuDRAGON 将已...",
+    "content": "作者：Gwangui Hong, Seonho An, Seonkyu Lim, KyungTae Lim, Min-Soo Kim 原文链接：https://arxiv.org/pdf/2611.30353v1 摘要 在封闭网络中对金融数据进行假名化处理的工作人员必须解读缩写的列名、识别个人信息，并选择处理方法。本地语言模型可以提供辅助，但可能对同一输入给出不同的标注。PseuDRAGON 将已..."
   },
   {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165080/rss",
-    "feed_name": "十年之约",
+    "id": "技术-Seebug Paper-https://paper.seebug.org/3537",
+    "feed_name": "Seebug Paper",
     "category": "技术",
-    "title": "不在意脸面的同村人",
-    "link": "https://www.foreverblog.cn/daily/read/54/165080/rss",
-    "pub_date": "2026-11-26 00:00:36",
+    "title": "MirrorGuard：防御 LiDAR 感知免受被动镜面攻击",
+    "link": "https://paper.seebug.org/3537",
+    "pub_date": "2026-11-25 16:32:02",
     "author": "",
-    "description": "编辑推荐：老家屋顶要装彩钢瓦，父亲想让村里人来做。一问价，对方每平米比给同村别人多报十块，第二次再问又含糊其辞，作者让父亲别再找这个人。父亲又说起堂姐装修找村里小工，管饭给钱，干活的却磨洋工。 原文：“他们依仗的就是你不好意思计较，论起来不是叔叔就是伯伯，做好做坏你都不好拉下脸来理论。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html",
-    "content": "编辑推荐：老家屋顶要装彩钢瓦，父亲想让村里人来做。一问价，对方每平米比给同村别人多报十块，第二次再问又含糊其辞，作者让父亲别再找这个人。父亲又说起堂姐装修找村里小工，管饭给钱，干活的却磨洋工。 原文：“他们依仗的就是你不好意思计较，论起来不是叔叔就是伯伯，做好做坏你都不好拉下脸来理论。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
-  },
-  {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165081/rss",
-    "feed_name": "十年之约",
-    "category": "技术",
-    "title": "被始祖鸟导购用 0.8 秒尽调之后，我懂了一楼",
-    "link": "https://www.foreverblog.cn/daily/read/54/165081/rss",
-    "pub_date": "2026-11-26 00:00:36",
-    "author": "",
-    "description": "编辑推荐：作者在重庆连逛几家商场，发现一楼香水黄金柜台换成了始祖鸟等冲锋衣，三十来岁、推着娃的夫妻直奔鸟店，只问码不问价。作者也推门进去，随手翻了下吊牌，大几千起步；穿得不算邋遢，导购还是抬眼扫了作者一下。 原文：“从鞋，到领口，到手腕上的表带，0.8 秒，完成尽调。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html",
-    "content": "编辑推荐：作者在重庆连逛几家商场，发现一楼香水黄金柜台换成了始祖鸟等冲锋衣，三十来岁、推着娃的夫妻直奔鸟店，只问码不问价。作者也推门进去，随手翻了下吊牌，大几千起步；穿得不算邋遢，导购还是抬眼扫了作者一下。 原文：“从鞋，到领口，到手腕上的表带，0.8 秒，完成尽调。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
-  },
-  {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165034/rss",
-    "feed_name": "十年之约",
-    "category": "技术",
-    "title": "连赢 12 天后一把亏光：Al Brooks 交易室社区的一场真实复盘",
-    "link": "https://www.foreverblog.cn/daily/read/54/165034/rss",
-    "pub_date": "2026-11-26 00:00:36",
-    "author": "",
-    "description": "编辑推荐：群友TradingRage连赢12个交易日后把仓位从4手加到10手，开盘连损三单，又用15手报复性反手，一天亏光两周利润。作者整理了Al Brooks交易室Discord群里多位老手的分析。 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html",
-    "content": "编辑推荐：群友TradingRage连赢12个交易日后把仓位从4手加到10手，开盘连损三单，又用15手报复性反手，一天亏光两周利润。作者整理了Al Brooks交易室Discord群里多位老手的分析。 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
-  },
-  {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165038/rss",
-    "feed_name": "十年之约",
-    "category": "技术",
-    "title": "差五公里一千，和又换了一遍的博客",
-    "link": "https://www.foreverblog.cn/daily/read/54/165038/rss",
-    "pub_date": "2026-11-26 00:00:36",
-    "author": "",
-    "description": "编辑推荐：早上沿贾鲁河骑了34.3公里，回来同步码表，户外骑行累计994.62公里，离一千公里只差5.38公里。这两天又把博客主题从米黄纸底、左侧274像素竖排栏的线装书风换成白底墨绿的杂志风，补了栏目头图规矩，引用块也改成暖橙色大引号。 原文：“不过骑车时没盯着总数看，等到了家、车擦干净放好才发现，自然不会为凑整数再推车下楼。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-1…",
-    "content": "编辑推荐：早上沿贾鲁河骑了34.3公里，回来同步码表，户外骑行累计994.62公里，离一千公里只差5.38公里。这两天又把博客主题从米黄纸底、左侧274像素竖排栏的线装书风换成白底墨绿的杂志风，补了栏目头图规矩，引用块也改成暖橙色大引号。 原文：“不过骑车时没盯着总数看，等到了家、车擦干净放好才发现，自然不会为凑整数再推车下楼。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
-  },
-  {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165147/rss",
-    "feed_name": "十年之约",
-    "category": "技术",
-    "title": "消失的报纸",
-    "link": "https://www.foreverblog.cn/daily/read/54/165147/rss",
-    "pub_date": "2026-11-26 00:00:36",
-    "author": "",
-    "description": "编辑推荐：作者早上洗头时想起，小学在大队部帮忙，每周要把新收到的报纸展开钉在木框上，挂到报刊架供大家翻；那时爸爸每天下班买日报晚报，每周还买一份视听导报，上面有一周的电视节目预报和电视剧剧情。 原文：“现在的小孩子大概一面在卷‘手抄报’一面已经不知报纸为何物了吧。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html",
-    "content": "编辑推荐：作者早上洗头时想起，小学在大队部帮忙，每周要把新收到的报纸展开钉在木框上，挂到报刊架供大家翻；那时爸爸每天下班买日报晚报，每周还买一份视听导报，上面有一周的电视节目预报和电视剧剧情。 原文：“现在的小孩子大概一面在卷‘手抄报’一面已经不知报纸为何物了吧。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
-  },
-  {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165117/rss",
-    "feed_name": "十年之约",
-    "category": "技术",
-    "title": "一叶知味｜（九）卡文迪什，究竟是烟叶还是加工工艺？",
-    "link": "https://www.foreverblog.cn/daily/read/54/165117/rss",
-    "pub_date": "2026-11-26 00:00:36",
-    "author": "",
-    "description": "编辑推荐：作者在烟斗烟草系列第九篇里专讲卡文迪什：配方里它常和弗吉尼亚（V）、白肋写在一起，像三种烟叶，实际指的是一种加工，常见做法是回潮、蒸汽加热、压制再熟化。说到黑卡，作者最喜欢陈年的 PS403，以 V 和 P 为主体，圆币中间嵌着一点黑卡。 原文：“圆币中间那一点黑卡，既没有抢去V的甜味，也没有盖住P的辛香，反倒让整体显得柔和不少” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2…",
-    "content": "编辑推荐：作者在烟斗烟草系列第九篇里专讲卡文迪什：配方里它常和弗吉尼亚（V）、白肋写在一起，像三种烟叶，实际指的是一种加工，常见做法是回潮、蒸汽加热、压制再熟化。说到黑卡，作者最喜欢陈年的 PS403，以 V 和 P 为主体，圆币中间嵌着一点黑卡。 原文：“圆币中间那一点黑卡，既没有抢去V的甜味，也没有盖住P的辛香，反倒让整体显得柔和不少” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
-  },
-  {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165087/rss",
-    "feed_name": "十年之约",
-    "category": "技术",
-    "title": "抓包看 SSH 登录，38 个包里三次握手只占前三个，剩下的多半加了密",
-    "link": "https://www.foreverblog.cn/daily/read/54/165087/rss",
-    "pub_date": "2026-11-26 00:00:36",
-    "author": "",
-    "description": "编辑推荐：这次抓包是从 Windows 登录 Debian 服务器，中间隔着二层交换机，共 38 个包。前三个是三次握手，第十二个包往后都是密文，四次挥手一个没抓到。原作者逐包核对窗口字段和 1446 字节这些数字。 原文：“判断一条连接出了什么事，只认抓包里出现过的包，没出现的包不能假设它发生过。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html",
-    "content": "编辑推荐：这次抓包是从 Windows 登录 Debian 服务器，中间隔着二层交换机，共 38 个包。前三个是三次握手，第十二个包往后都是密文，四次挥手一个没抓到。原作者逐包核对窗口字段和 1446 字节这些数字。 原文：“判断一条连接出了什么事，只认抓包里出现过的包，没出现的包不能假设它发生过。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
-  },
-  {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165106/rss",
-    "feed_name": "十年之约",
-    "category": "技术",
-    "title": "迟到十年的钥匙",
-    "link": "https://www.foreverblog.cn/daily/read/54/165106/rss",
-    "pub_date": "2026-11-26 00:00:36",
-    "author": "",
-    "description": "编辑推荐：作者这几晚靠 AI 补上 Java 的短板，跑通 blogtalk.org 的打包，给朋友各配好一个 Hermes 智能体，以前这些够卡好几个月。作者想起十年前、二十四岁时没做成的那些站，多半败给了一个人扛不动的杂活。 原文：“如果 AI 早出来十年，我的人生轨迹会不会完全不一样？” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html",
-    "content": "编辑推荐：作者这几晚靠 AI 补上 Java 的短板，跑通 blogtalk.org 的打包，给朋友各配好一个 Hermes 智能体，以前这些够卡好几个月。作者想起十年前、二十四岁时没做成的那些站，多半败给了一个人扛不动的杂活。 原文：“如果 AI 早出来十年，我的人生轨迹会不会完全不一样？” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
-  },
-  {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/54/165141/rss",
-    "feed_name": "十年之约",
-    "category": "技术",
-    "title": "当漫画可以动起来，谁还会看漫画？",
-    "link": "https://www.foreverblog.cn/daily/read/54/165141/rss",
-    "pub_date": "2026-11-26 00:00:36",
-    "author": "",
-    "description": "编辑推荐：作者想用 AI 画漫画，琢磨到分格时想到，画面既然能直接动起来，就不必再画成一格一格的。作者其实已经在微信视频号上做一部十秒左右一集的动画《新厨神阿亮》。 原文：“每一集只有十秒左右。阿亮提出一个疑问，老莫动手做给他看，最后把结果呈现出来。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html",
-    "content": "编辑推荐：作者想用 AI 画漫画，琢磨到分格时想到，画面既然能直接动起来，就不必再画成一格一格的。作者其实已经在微信视频号上做一部十秒左右一集的动画《新厨神阿亮》。 原文：“每一集只有十秒左右。阿亮提出一个疑问，老莫动手做给他看，最后把结果呈现出来。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-11-26.html"
+    "description": "作者：Aymen Bouferroum, Ildi Alla, Selma Yahia, Vincent Lenders, Valeria Loscri 原文链接：https://arxiv.org/pdf/2611.30292 摘要 基于镜面的 LiDAR 攻击会被动地改变车载 LiDAR 光束的传播方向，从而在车辆感知中制造幻影目标。近期工作已表明，此类攻击可能导致车辆在空无一物之处为幻影而制...",
+    "content": "作者：Aymen Bouferroum, Ildi Alla, Selma Yahia, Vincent Lenders, Valeria Loscri 原文链接：https://arxiv.org/pdf/2611.30292 摘要 基于镜面的 LiDAR 攻击会被动地改变车载 LiDAR 光束的传播方向，从而在车辆感知中制造幻影目标。近期工作已表明，此类攻击可能导致车辆在空无一物之处为幻影而制..."
   },
   {
     "id": "技术-安全客-https://www.anquanke.com/post/id/316541",
@@ -1442,17 +1496,6 @@ const jsonData = [
     "author": " 安全客",
     "description": "",
     "content": ""
-  },
-  {
-    "id": "技术-Hacker News-https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "How Neo4j built a graph database in 20 years and 10 weeks",
-    "link": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-    "pub_date": "2026-11-23 21:51:37",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-安全客-https://www.anquanke.com/post/id/316523",
@@ -1481,47 +1524,6 @@ const jsonData = [
     "title": "全球第九的超算被黑，丢的是 4224 把 SSH 私钥",
     "pub_date": "2026-11-23 09:29:02",
     "author": " 安全客",
-    "description": "",
-    "content": ""
-  },
-  {
-    "id": "技术-安全客-https://www.anquanke.com/post/id/316528",
-    "feed_name": "安全客",
-    "category": "技术",
-    "title": "内核全版本中招，AI帮着补上了利用链",
-    "pub_date": "2026-11-20 17:42:20",
-    "author": " 安全客",
-    "description": "",
-    "content": ""
-  },
-  {
-    "id": "技术-安全客-https://www.anquanke.com/post/id/316525",
-    "feed_name": "安全客",
-    "category": "技术",
-    "title": "谷歌给出倒计时：半年内，AI 会自己找洞、自己打进来",
-    "pub_date": "2026-11-20 17:37:36",
-    "author": " 安全客",
-    "description": "",
-    "content": ""
-  },
-  {
-    "id": "技术-阮一峰的网络日志-http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
-    "feed_name": "阮一峰的网络日志",
-    "category": "技术",
-    "title": "科技爱好者周刊（第 420 期）：最分心的一年",
-    "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
-    "pub_date": "2026-11-20 08:07:30",
-    "author": "阮一峰",
-    "description": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 新建成的上海道教学院，由清华大学建筑设计研究院设计。（via） 最分心的一年 法国开发者亚历杭德罗·奥（Alejandro AO），是世界最大的大模型社区 Hugging Face 的布道师。 他做了很多视频，向初学者科普 AI 知识，都放在他的 Youtub…",
-    "content": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 新建成的上海道教学院，由清华大学建筑设计研究院设计。（ via ） 最分心的一年 法国开发者 亚历杭德罗·奥 （Alejandro AO），是世界最大的大模型社区 Hugging Face 的布道师。 他做了很多视频，向初学者科普 AI 知识，都放在他的 Youtube 频道 。 他的内容以实操为主，也会涉及一些原理，容易…"
-  },
-  {
-    "id": "技术-安全客-https://www.anquanke.com/post/id/316506",
-    "feed_name": "安全客",
-    "category": "技术",
-    "title": "Agent开始调用模型、工具和API，谁来管住AI交互流量？",
-    "pub_date": "2026-11-18 14:59:11",
-    "author": " 科技云报到",
     "description": "",
     "content": ""
   }
