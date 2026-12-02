@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-01T11:26:17.388Z",
-  "ended_at": "2026-12-01T11:26:17.644Z",
-  "duration_ms": 256,
+  "started_at": "2026-12-02T00:47:33.939Z",
+  "ended_at": "2026-12-02T00:47:34.131Z",
+  "duration_ms": 192,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -17,12 +17,12 @@
   "summary": {
     "total_sources": 62,
     "fetched_sources": 0,
-    "cache_hit_sources": 60,
-    "failed_sources": 2,
-    "circuit_open_sources": 2,
+    "cache_hit_sources": 58,
+    "failed_sources": 4,
+    "circuit_open_sources": 4,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1642,
-    "total_items_after_retention": 1430,
+    "total_items_after_dedupe": 1632,
+    "total_items_after_retention": 1429,
     "build_blocked": false
   },
   "critical_failures": [],
@@ -34,9 +34,21 @@
       "skippedByCircuit": true
     },
     {
+      "title": "Epic Game",
+      "url": "https://www.epicbundle.com/feed/",
+      "reason": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >",
+      "skippedByCircuit": true
+    },
+    {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
       "reason": "Invalid character in entity name\nLine: 6\nColumn: 83\nChar: =",
+      "skippedByCircuit": true
+    },
+    {
+      "title": "Seebug Paper",
+      "url": "https://paper.seebug.org/rss/",
+      "reason": "The operation was aborted.",
       "skippedByCircuit": true
     }
   ],
@@ -47,9 +59,19 @@
       "reason": "HTTP 444"
     },
     {
+      "title": "Epic Game",
+      "url": "https://www.epicbundle.com/feed/",
+      "reason": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >"
+    },
+    {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
       "reason": "Invalid character in entity name\nLine: 6\nColumn: 83\nChar: ="
+    },
+    {
+      "title": "Seebug Paper",
+      "url": "https://paper.seebug.org/rss/",
+      "reason": "The operation was aborted."
     }
   ]
 }
