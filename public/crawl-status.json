@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-02T17:58:55.688Z",
-  "ended_at": "2026-12-02T17:58:55.905Z",
-  "duration_ms": 217,
+  "started_at": "2026-12-03T05:57:43.180Z",
+  "ended_at": "2026-12-03T05:57:43.392Z",
+  "duration_ms": 212,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -17,22 +17,16 @@
   "summary": {
     "total_sources": 62,
     "fetched_sources": 0,
-    "cache_hit_sources": 59,
-    "failed_sources": 3,
-    "circuit_open_sources": 3,
+    "cache_hit_sources": 60,
+    "failed_sources": 2,
+    "circuit_open_sources": 2,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1537,
-    "total_items_after_retention": 1451,
+    "total_items_after_dedupe": 1650,
+    "total_items_after_retention": 1437,
     "build_blocked": false
   },
   "critical_failures": [],
   "failures": [
-    {
-      "title": "HelloGitHub 月刊",
-      "url": "http://hellogithub.com/rss",
-      "reason": "The operation was aborted.",
-      "skippedByCircuit": true
-    },
     {
       "title": "超能网",
       "url": "https://plink.anyfeeder.com/expreview",
@@ -47,11 +41,6 @@
     }
   ],
   "circuit_open": [
-    {
-      "title": "HelloGitHub 月刊",
-      "url": "http://hellogithub.com/rss",
-      "reason": "The operation was aborted."
-    },
     {
       "title": "超能网",
       "url": "https://plink.anyfeeder.com/expreview",
