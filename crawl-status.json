@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-03T21:56:50.851Z",
-  "ended_at": "2026-12-03T21:56:51.102Z",
-  "duration_ms": 251,
+  "started_at": "2026-12-04T06:39:42.739Z",
+  "ended_at": "2026-12-04T06:39:42.994Z",
+  "duration_ms": 255,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -17,16 +17,22 @@
   "summary": {
     "total_sources": 62,
     "fetched_sources": 0,
-    "cache_hit_sources": 60,
-    "failed_sources": 2,
-    "circuit_open_sources": 2,
+    "cache_hit_sources": 59,
+    "failed_sources": 3,
+    "circuit_open_sources": 3,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1666,
-    "total_items_after_retention": 1450,
+    "total_items_after_dedupe": 1638,
+    "total_items_after_retention": 1426,
     "build_blocked": false
   },
   "critical_failures": [],
   "failures": [
+    {
+      "title": "极客公园",
+      "url": "https://www.geekpark.net/rss",
+      "reason": "The operation was aborted.",
+      "skippedByCircuit": true
+    },
     {
       "title": "超能网",
       "url": "https://plink.anyfeeder.com/expreview",
@@ -41,6 +47,11 @@
     }
   ],
   "circuit_open": [
+    {
+      "title": "极客公园",
+      "url": "https://www.geekpark.net/rss",
+      "reason": "The operation was aborted."
+    },
     {
       "title": "超能网",
       "url": "https://plink.anyfeeder.com/expreview",
