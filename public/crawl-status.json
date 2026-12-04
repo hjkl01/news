@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-04T06:39:42.739Z",
-  "ended_at": "2026-12-04T06:39:42.994Z",
-  "duration_ms": 255,
+  "started_at": "2026-12-04T11:24:54.930Z",
+  "ended_at": "2026-12-04T11:24:55.175Z",
+  "duration_ms": 245,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -17,12 +17,12 @@
   "summary": {
     "total_sources": 62,
     "fetched_sources": 0,
-    "cache_hit_sources": 59,
-    "failed_sources": 3,
-    "circuit_open_sources": 3,
+    "cache_hit_sources": 58,
+    "failed_sources": 4,
+    "circuit_open_sources": 4,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1638,
-    "total_items_after_retention": 1426,
+    "total_items_after_dedupe": 1614,
+    "total_items_after_retention": 1403,
     "build_blocked": false
   },
   "critical_failures": [],
@@ -44,6 +44,12 @@
       "url": "https://www.jiqizhixin.com/rss",
       "reason": "Invalid character in entity name\nLine: 6\nColumn: 83\nChar: =",
       "skippedByCircuit": true
+    },
+    {
+      "title": "Seebug Paper",
+      "url": "https://paper.seebug.org/rss/",
+      "reason": "The operation was aborted.",
+      "skippedByCircuit": true
     }
   ],
   "circuit_open": [
@@ -61,6 +67,11 @@
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
       "reason": "Invalid character in entity name\nLine: 6\nColumn: 83\nChar: ="
+    },
+    {
+      "title": "Seebug Paper",
+      "url": "https://paper.seebug.org/rss/",
+      "reason": "The operation was aborted."
     }
   ]
 }
