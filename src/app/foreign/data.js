@@ -1,5 +1,203 @@
 const jsonData = [
   {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 22:54:37",
+    "author": "",
+    "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+    "content": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+    "pub_date": "2026-12-05 22:22:41",
+    "author": "",
+    "description": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
+    "content": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+    "pub_date": "2026-12-05 20:39:58",
+    "author": "",
+    "description": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
+    "content": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 20:28:39",
+    "author": "",
+    "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "content": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 20:07:15",
+    "author": "",
+    "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+    "content": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+    "pub_date": "2026-12-05 20:00:00",
+    "author": "",
+    "description": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+    "content": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 18:59:40",
+    "author": "",
+    "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+    "content": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+    "pub_date": "2026-12-05 18:43:08",
+    "author": "",
+    "description": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hosta…",
+    "content": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 18:04:08",
+    "author": "",
+    "description": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+    "content": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+    "pub_date": "2026-12-05 18:02:00",
+    "author": "",
+    "description": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
+    "content": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "For some patients, psychedelic treatment brings new troubles",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+    "pub_date": "2026-12-05 18:00:00",
+    "author": "",
+    "description": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+    "content": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+    "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+    "pub_date": "2026-12-05 18:00:00",
+    "author": "",
+    "description": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+    "content": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+    "pub_date": "2026-12-05 18:00:00",
+    "author": "",
+    "description": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at s…",
+    "content": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+    "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 16:54:40",
+    "author": "",
+    "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+    "content": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Meet the face behind a viral AI chatbot",
+    "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 14:56:25",
+    "author": "",
+    "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+    "content": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Highway tunnel fire in China kills 26, state media reports",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 14:05:38",
+    "author": "",
+    "description": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+    "content": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+    "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 14:02:51",
+    "author": "",
+    "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+    "content": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+    "pub_date": "2026-12-05 13:33:26",
+    "author": "",
+    "description": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House pr…",
+    "content": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary."
+  },
+  {
     "id": "国外-NPR News-https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
     "feed_name": "NPR News",
     "category": "国外",
@@ -22,6 +220,17 @@ const jsonData = [
     "content": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
   },
   {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 11:44:06",
+    "author": "",
+    "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+    "content": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -33,15 +242,37 @@ const jsonData = [
     "content": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-05 10:00:24",
+    "title": "The biggest revelations of Jensen Huang's week in Washington",
+    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 10:08:26",
     "author": "",
-    "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-    "content": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution."
+    "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+    "content": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+    "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 09:42:21",
+    "author": "",
+    "description": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+    "content": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 09:32:28",
+    "author": "",
+    "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+    "content": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
@@ -55,6 +286,28 @@ const jsonData = [
     "content": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
   },
   {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+    "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 08:11:33",
+    "author": "",
+    "description": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+    "content": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Why are Cubans scavenging for goods on a beach?",
+    "link": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 07:00:13",
+    "author": "",
+    "description": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+    "content": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding."
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -64,39 +317,6 @@ const jsonData = [
     "author": "",
     "description": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
     "content": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-05 05:32:30",
-    "author": "",
-    "description": "There has been a backlash against extending the TV licence to cover streaming services.",
-    "content": "There has been a backlash against extending the TV licence to cover streaming services."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-05 05:14:42",
-    "author": "",
-    "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-    "content": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Federal court allows Kennedy Center's main building to close for renovations",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-    "pub_date": "2026-12-05 04:55:52",
-    "author": "",
-    "description": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
-    "content": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\""
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
@@ -119,28 +339,6 @@ const jsonData = [
     "author": "",
     "description": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
     "content": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-    "pub_date": "2026-12-05 03:43:17",
-    "author": "",
-    "description": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
-    "content": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-    "pub_date": "2026-12-05 03:33:51",
-    "author": "",
-    "description": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
-    "content": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
@@ -176,48 +374,15 @@ const jsonData = [
     "content": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-    "pub_date": "2026-12-05 01:45:22",
-    "author": "",
-    "description": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-    "content": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-    "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-    "pub_date": "2026-12-05 01:42:40",
-    "author": "",
-    "description": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
-    "content": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-05 00:52:39",
+    "title": "Chris Hemsworth charged at by man at Avengers event",
+    "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-05 01:17:58",
     "author": "",
-    "description": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-    "content": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-    "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-    "pub_date": "2026-12-05 00:21:45",
-    "author": "",
-    "description": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
-    "content": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson."
+    "description": "Australian police have charged a 27-year-old with causing public nuisance.",
+    "content": "Australian police have charged a 27-year-old with causing public nuisance."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
@@ -231,61 +396,6 @@ const jsonData = [
     "content": "Police say at least 62 people were killed and more than 50 of them were civilians."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Remembering Oscar-winning actor Michael Caine",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
-    "pub_date": "2026-12-04 23:33:28",
-    "author": "",
-    "description": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010.",
-    "content": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 22:59:42",
-    "author": "",
-    "description": "Economists had expected the economy to add 90,000 in the month.",
-    "content": "Economists had expected the economy to add 90,000 in the month."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-    "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 22:55:25",
-    "author": "",
-    "description": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-    "content": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-    "link": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 22:52:51",
-    "author": "",
-    "description": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-    "content": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
-    "pub_date": "2026-12-04 22:25:02",
-    "author": "",
-    "description": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
-    "content": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -297,50 +407,6 @@ const jsonData = [
     "content": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Remains of another 21 infants found at former mother-and-baby home",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 21:37:02",
-    "author": "",
-    "description": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-    "content": "A total of 130 children's bodies have now been found since the operation started in July 2025."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Wall Street to launch all-night share trading",
-    "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 21:26:00",
-    "author": "",
-    "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-    "content": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "How confidence hurts you (in sports betting)",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-    "pub_date": "2026-12-04 20:00:00",
-    "author": "",
-    "description": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
-    "content": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Young Africans increasingly keen to study and work in China, report shows",
-    "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 17:59:28",
-    "author": "",
-    "description": "Economic and educational opportunities remain key drivers of migration in several African countries.",
-    "content": "Economic and educational opportunities remain key drivers of migration in several African countries."
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/opinion/20261204/jensen-huang-nvidia-testimony-hearing/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -350,17 +416,6 @@ const jsonData = [
     "author": "",
     "description": "STEPHEN WITT2026年12月4日 Photo Illustration by Damon Winter/The New York Times The king of A.I. clashed with the Senate on Thursday. For most of his three hours under questioning, Jensen Huang, the recently restored C.E.O.…",
     "content": "STEPHEN WITT 2026年12月4日 Photo Illustration by Damon Winter/The New York Times The king of A.I. clashed with the Senate on Thursday. For most of his three hours under questioning, Jensen Huang, the recently restored C.E.O. of Nvidia, faced down accusations of b…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-    "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 13:10:30",
-    "author": "",
-    "description": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-    "content": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/opinion/20261204/nvidia-spy-scandal-china/dual",
@@ -418,28 +473,6 @@ const jsonData = [
     "content": "MAGGIE HABERMAN, JONATHAN SWAN, ANA SWANSON 2026年12月4日 黄仁勋于周四在参议院银行委员会作证。 Alex Kent/The New York Times When President Trump persuaded Nvidia’s board to reinstate Jensen Huang as chief executive, he made a series of statements that amounted to an edict: Mr. Hua…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Number of billionaires hits record high, banking giant says",
-    "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 09:51:56",
-    "author": "",
-    "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-    "content": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Carney abandons 2030 climate target as his major projects bill advances",
-    "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 09:41:18",
-    "author": "",
-    "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-    "content": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/china/20261125/nvidia-alice-huang-china/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -462,83 +495,6 @@ const jsonData = [
     "content": "TRIPP MICKLE 2026年12月4日 黄仁勋受特朗普总统邀请，参加其5月与中国领导人习近平的峰会。 Kenny Holston/The New York Times Satya Nadella had a problem. 萨蒂亚·纳德拉遇到了一个难题。 Late last year, his company was in desperate need of computing capacity for artificial intelligence as demand from customers so…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "New York City to ban fast e-bikes after fatal crashes",
-    "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 08:19:25",
-    "author": "",
-    "description": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
-    "content": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-    "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 06:59:13",
-    "author": "",
-    "description": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-    "content": "A claim that women's names had been banned in hospitals in a northern province recently went viral."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "What we learned from Jensen Huang's tense Senate hearing",
-    "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 06:57:43",
-    "author": "",
-    "description": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-    "content": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 06:21:29",
-    "author": "",
-    "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-    "content": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 03:10:57",
-    "author": "",
-    "description": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-    "content": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "China seeks to regulate relationships between humans and robots",
-    "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 02:53:03",
-    "author": "",
-    "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-    "content": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 02:48:17",
-    "author": "",
-    "description": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-    "content": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -548,28 +504,6 @@ const jsonData = [
     "author": "",
     "description": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
     "content": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "What we know about the Senegal migrant boat tragedy",
-    "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 00:26:47",
-    "author": "",
-    "description": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
-    "content": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Race to form new Israeli governing coalition hit by ultimatum",
-    "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-03 21:51:18",
-    "author": "",
-    "description": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-    "content": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/culture/20261203/10-best-books-2026/dual",
@@ -592,39 +526,6 @@ const jsonData = [
     "author": "",
     "description": "傅才德, DAVID YAFFE-BELLANY2026年12月3日在2023年与美国政府达成的和解协议中，币安承诺与美国官员密切合作，以根除金融犯罪。 Darrin Zammit Lupi/Reuters In early June, Tim Molcsan-Spidel, an internal investigator at the cryptocurrency exchange Binance, started work on …",
     "content": "傅才德, DAVID YAFFE-BELLANY 2026年12月3日 在2023年与美国政府达成的和解协议中，币安承诺与美国官员密切合作，以根除金融犯罪。 Darrin Zammit Lupi/Reuters In early June, Tim Molcsan-Spidel, an internal investigator at the cryptocurrency exchange Binance, started work on a new assignment. He was scrutinizing …"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Afghans face deportation from US despite fears for their safety",
-    "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-03 11:32:31",
-    "author": "",
-    "description": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-    "content": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Malawi motorists spend days in queues as shortages drive up prices",
-    "link": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-03 08:31:39",
-    "author": "",
-    "description": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
-    "content": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-    "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-03 08:31:07",
-    "author": "",
-    "description": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-    "content": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month."
   },
   {
     "id": "国外-RFI 法国国际广播电台-https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261022-%E4%B8%AD%E5%9B%BD%E8%AD%A6%E6%96%B9%E9%80%9A%E8%BF%87%E4%B8%A4%E4%BA%BF%E9%83%A8%E6%89%8B%E6%9C%BA%E6%96%B0%E5%8F%8D%E8%AF%88%E7%A8%8B%E5%BA%8F%E8%AF%86%E5%88%AB%E7%9B%98%E9%97%AE%E6%B5%8F%E8%A7%88%E5%A2%99%E5%A4%96%E8%B4%A2%E7%BB%8F%E7%BD%91%E7%AB%99%E4%BA%BA%E5%91%98",

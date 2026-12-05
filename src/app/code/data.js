@@ -1,11 +1,231 @@
 const jsonData = [
   {
-    "id": "技术-Hacker News-https://www.triplebit.org/blog/pqc-2026-caddy/",
+    "id": "技术-Hacker News-https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
-    "link": "https://www.triplebit.org/blog/pqc-2026-caddy/",
-    "pub_date": "2026-12-05 10:33:21",
+    "title": "Claude refuses to share information on Dario Amodei's wife",
+    "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+    "pub_date": "2026-12-05 22:04:26",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.catpassword.com",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Website where an animated cat generates your password",
+    "link": "https://www.catpassword.com",
+    "pub_date": "2026-12-05 21:49:49",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/eslint/eslint/discussions/21626",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Why not rewrite ESLint in Rust?",
+    "link": "https://github.com/eslint/eslint/discussions/21626",
+    "pub_date": "2026-12-05 21:19:55",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.emustudio.net/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "EmuStudio 0.50 – write and debug code on vintage computers",
+    "link": "https://www.emustudio.net/",
+    "pub_date": "2026-12-05 21:07:21",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/openai/mcpfs",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "link": "https://github.com/openai/mcpfs",
+    "pub_date": "2026-12-05 21:06:08",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "pub_date": "2026-12-05 20:51:07",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/microtun/microtun-boot",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "link": "https://github.com/microtun/microtun-boot",
+    "pub_date": "2026-12-05 20:50:49",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.vulncheck.com/blog/openemr-under-siege",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "OpenEMR Electronic Health Record Platform Under Siege",
+    "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "pub_date": "2026-12-05 20:37:21",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/jiaminres/drop-the-ffn",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+    "link": "https://github.com/jiaminres/drop-the-ffn",
+    "pub_date": "2026-12-05 20:25:26",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "I'm Done Playing with My Python",
+    "link": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+    "pub_date": "2026-12-05 19:21:20",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+    "pub_date": "2026-12-05 18:43:18",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://tornikeo.com/your-attention-costs-100k/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Attention Costs $100k",
+    "link": "https://tornikeo.com/your-attention-costs-100k/",
+    "pub_date": "2026-12-05 18:41:53",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Rust, Post-Quantum Cryptography, and You",
+    "link": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
+    "pub_date": "2026-12-05 16:24:22",
+    "author": "rustfoundation.org via viccuad",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "California to require businesses to provide customers with human support",
+    "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "pub_date": "2026-12-05 16:00:58",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Software purpose built for Nix",
+    "link": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+    "pub_date": "2026-12-05 15:57:55",
+    "author": "fzakaria.com via diktomat",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Snapshot tests in Gleam: smarter testing, less work",
+    "link": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+    "pub_date": "2026-12-05 15:20:33",
+    "author": "youtu.be by giacomo_cavalieri",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "pub_date": "2026-12-05 14:44:19",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://blog.cr.yp.to/20220805-nsa.html",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "NSA, NIST, and post-quantum cryptography",
+    "link": "https://blog.cr.yp.to/20220805-nsa.html",
+    "pub_date": "2026-12-05 14:29:36",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://microsoft.github.io/FreeHand/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "FreeHand",
+    "link": "https://microsoft.github.io/FreeHand/",
+    "pub_date": "2026-12-05 13:29:40",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://bspicesim.com/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "link": "https://bspicesim.com/",
+    "pub_date": "2026-12-05 12:52:49",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "pub_date": "2026-12-05 12:34:53",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -22,17 +242,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-    "pub_date": "2026-12-05 09:56:13",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://tinybrowser.ericc.ch/",
     "feed_name": "Hacker News",
     "category": "技术",
@@ -44,12 +253,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "id": "技术-Hacker News-https://andonlabs.com/evals/mmm-bench",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-    "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-    "pub_date": "2026-12-05 09:08:51",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "link": "https://andonlabs.com/evals/mmm-bench",
+    "pub_date": "2026-12-05 09:02:50",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -66,34 +275,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://www.spritefountain.com/zx-spectrum-next/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "ZX Spectrum Next: why the Speccy still has a future",
-    "link": "https://www.spritefountain.com/zx-spectrum-next/",
-    "pub_date": "2026-12-05 07:18:19",
-    "author": "spritefountain.com via lproven",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
     "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
     "pub_date": "2026-12-05 06:28:51",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-    "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-    "pub_date": "2026-12-05 06:12:40",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -143,17 +330,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "I just heard from a reliable source that ECC P-256 was broken",
-    "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-    "pub_date": "2026-12-05 05:25:29",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-http://luaj.org/luaj/3.0/README.html",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -161,17 +337,6 @@ const jsonData = [
     "link": "http://luaj.org/luaj/3.0/README.html",
     "pub_date": "2026-12-05 05:08:11",
     "author": "luaj.org via two",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://artificialanalysis.ai/models/minimax-m4",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Minimax M4 Benchmarks on Artificial Analysis",
-    "link": "https://artificialanalysis.ai/models/minimax-m4",
-    "pub_date": "2026-12-05 04:35:27",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -198,61 +363,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://github.com/needlestack/lest-c64",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "C64 3D first person game written in assembly by an LLM",
-    "link": "https://github.com/needlestack/lest-c64",
-    "pub_date": "2026-12-05 03:33:25",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Measuring model capabilities for pacing the frontier",
-    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-    "pub_date": "2026-12-05 03:32:35",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://rust.facepunch.com/news/skin-deep#RustEngine",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Rust (game) is being rewritten in C#",
-    "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-    "pub_date": "2026-12-05 02:57:46",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-    "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-    "pub_date": "2026-12-05 02:28:08",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Our next chapter: Thunderbird Technologies Corporation",
-    "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-    "pub_date": "2026-12-05 02:12:51",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://lume.land/blog/posts/lume-4/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -275,56 +385,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://ritmps.github.io/chumps/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Open Source Volumetric Capture",
-    "link": "https://ritmps.github.io/chumps/",
-    "pub_date": "2026-12-05 02:01:59",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-    "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-    "pub_date": "2026-12-05 01:56:12",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://blesswrong.com",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "Into which trinitarian heresy hath ye fallen?",
     "link": "https://blesswrong.com",
     "pub_date": "2026-12-05 01:48:54",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "The spectrum between coding and vibe coding",
-    "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-    "pub_date": "2026-12-05 00:33:53",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://github.com/weavon/weavon",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "link": "https://github.com/weavon/weavon",
-    "pub_date": "2026-12-05 00:03:19",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -451,17 +517,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://tarides.com/blog/2026-11-26-wax/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Wax: A User-Friendly Syntax for WebAssembly",
-    "link": "https://tarides.com/blog/2026-11-26-wax/",
-    "pub_date": "2026-12-04 23:12:21",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://www.timdbg.com/posts/dbgos-actor-model/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -473,28 +528,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.gotpqc.com",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Got PQC?",
-    "link": "https://www.gotpqc.com",
-    "pub_date": "2026-12-04 19:50:20",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.timdbg.com/posts/dbgos-actor-model/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "An OS with no threads: The Actor Model",
-    "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-    "pub_date": "2026-12-04 17:34:13",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://youtu.be/OC0j7A2hn3A",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -502,17 +535,6 @@ const jsonData = [
     "link": "https://youtu.be/OC0j7A2hn3A",
     "pub_date": "2026-12-04 17:24:24",
     "author": "youtu.be via heavyrain266",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "How I almost found the eMudhra d=4 Private Key",
-    "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-    "pub_date": "2026-12-04 17:15:31",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -539,17 +561,6 @@ const jsonData = [
     "content": "作者：Mingming Zha, Ying Li, Yuan Tian, XiaoFeng Wang 原文链接：https://arxiv.org/pdf/2611.36552v1 摘要 模型上下文协议（Model Context Protocol, MCP）已迅速成为 AI 应用与智能体连接外部工具的通用接口，这给安全分析带来了一个软件工程层面的挑战：独立开发的工具往往在运行时由大语言模型（LL..."
   },
   {
-    "id": "技术-Hacker News-https://tornikeo.com/avoiding-embarrassment/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Avoiding embarrassment is getting expensive",
-    "link": "https://tornikeo.com/avoiding-embarrassment/",
-    "pub_date": "2026-12-04 15:29:18",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://www.noemamag.com/intellectual-debt-after-generative-ai/",
     "feed_name": "Hacker News",
     "category": "技术",
@@ -568,6 +579,17 @@ const jsonData = [
     "link": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
     "pub_date": "2026-12-04 12:33:51",
     "author": "dashbit.co via bratsche",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
+    "link": "https://publicdomainreview.org/essay/soldiers-of-misfortune/",
+    "pub_date": "2026-12-04 11:55:17",
+    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -594,6 +616,28 @@ const jsonData = [
     "content": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（ via ） Anthropic 员工怎么看待 AI 这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（ 网址1 ， 网址2 ）。 专访的视频在 YouTube ，长达一个小时。我让 AI 整理出了全部 访谈文本 ，翻译成中文，方…"
   },
   {
+    "id": "技术-Lobsters-https://tarides.com/blog/2026-11-26-wax/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Wax: A User-Friendly Syntax for WebAssembly",
+    "link": "https://tarides.com/blog/2026-11-26-wax/",
+    "pub_date": "2026-12-04 06:42:18",
+    "author": "tarides.com via rs86",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "pub_date": "2026-12-04 06:33:57",
+    "author": "blog.hboeck.de via fanf",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
     "id": "技术-Lobsters-https://ankursethi.com/blog/terminal-emulators-complex-scripts/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -616,17 +660,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
-    "link": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
-    "pub_date": "2026-12-04 02:47:42",
-    "author": "theconsensus.dev by eatonphil",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://www.superlogical.com/updates/rex-available-to-everyone",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -634,17 +667,6 @@ const jsonData = [
     "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
     "pub_date": "2026-12-04 02:37:43",
     "author": "superlogical.com via philocalyst",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://oxetene.net/why-x86-is-unfathomably-bloated/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Why x86 is unfathomably bloated",
-    "link": "https://oxetene.net/why-x86-is-unfathomably-bloated/",
-    "pub_date": "2026-12-04 01:15:25",
-    "author": "oxetene.net via abnercoimbre",
     "description": "Comments",
     "content": "Comments"
   },
@@ -803,28 +825,6 @@ const jsonData = [
     "content": "作者：Carlo Alfano, Adam Stein, Neil Gollapudi, David Renardy, Nick Fram 原文链接：https://arxiv.org/pdf/2611.37857v1 摘要 一个能帮助防御者加固系统的 LLM，同样也能帮助试图入侵该系统的用户。为防止 LLM 被有害滥用，可以使用监控器来识别用户何时开始滥用模型，以及模型何时开始提供有害协助。然而..."
   },
   {
-    "id": "技术-Hacker News-https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-    "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-    "pub_date": "2026-12-03 08:58:03",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
-    "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-    "pub_date": "2026-12-03 00:29:47",
-    "author": "nsa.gov via boramalper",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/61/167174/rss",
     "feed_name": "十年之约",
     "category": "技术",
@@ -954,6 +954,17 @@ const jsonData = [
     "author": " 安全客",
     "description": "",
     "content": ""
+  },
+  {
+    "id": "技术-Hacker News-https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Making cement in seconds just needs a big microwave",
+    "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+    "pub_date": "2026-12-02 08:13:24",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/60/166872/rss",
@@ -1519,16 +1530,6 @@ const jsonData = [
     "author": "",
     "description": "作者：Aymen Bouferroum, Ildi Alla, Selma Yahia, Vincent Lenders, Valeria Loscri 原文链接：https://arxiv.org/pdf/2611.30292 摘要 基于镜面的 LiDAR 攻击会被动地改变车载 LiDAR 光束的传播方向，从而在车辆感知中制造幻影目标。近期工作已表明，此类攻击可能导致车辆在空无一物之处为幻影而制...",
     "content": "作者：Aymen Bouferroum, Ildi Alla, Selma Yahia, Vincent Lenders, Valeria Loscri 原文链接：https://arxiv.org/pdf/2611.30292 摘要 基于镜面的 LiDAR 攻击会被动地改变车载 LiDAR 光束的传播方向，从而在车辆感知中制造幻影目标。近期工作已表明，此类攻击可能导致车辆在空无一物之处为幻影而制..."
-  },
-  {
-    "id": "技术-安全客-https://www.anquanke.com/post/id/316541",
-    "feed_name": "安全客",
-    "category": "技术",
-    "title": "AI攻破安全厂商，锅在一把没回收的密钥",
-    "pub_date": "2026-11-25 11:03:57",
-    "author": " 安全客",
-    "description": "",
-    "content": ""
   }
 ];
 
