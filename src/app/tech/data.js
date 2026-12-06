@@ -1,5 +1,566 @@
 const jsonData = [
   {
+    "id": "科技-IT 之家-https://www.ithome.com/1/037/780.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "你的金币还有时间兑换：“微信支付有优惠”小程序关闭时间延期至 2027 年 2 月 28 日",
+    "link": "https://www.ithome.com/1/037/780.htm",
+    "pub_date": "2026-12-06 22:07:08",
+    "author": "",
+    "description": "感谢IT之家网友 佩丽卡 的线索投递！ IT之家 12 月 6 日消息，“微信支付有优惠”小程序今日更新《服务升级公告》，将关闭日期由 2026 年 12 月 31 日 0 时延期至 2027 年 2 月 28 日 0 时。 IT之家注意到，官方表示“微信支付有优惠”小程序原定 2026 年 12 月 31 日 0 时关闭。考虑到用户春节期间提现免费券、商家优惠券需求，该小程序关闭时间调整为 2027 年 2 月 28 日 0 时。 2…",
+    "content": "感谢IT之家网友 佩丽卡 的线索投递！ IT之家 12 月 6 日消息，“微信支付有优惠”小程序今日更新《服务升级公告》，将关闭日期由 2026 年 12 月 31 日 0 时延期至 2027 年 2 月 28 日 0 时。 IT之家注意到，官方表示“微信支付有优惠”小程序原定 2026 年 12 月 31 日 0 时关闭。考虑到用户春节期间提现免费券、商家优惠券需求，该小程序关闭时间调整为 2027 年 2 月 28 日 0 时。 2027 年 2 月 28 日 0 时服务关闭前， 已获得的金币仍可兑换奖品 。关…"
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+    "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+    "pub_date": "2026-12-06 22:00:00",
+    "author": "Antonio G. Di Benedetto",
+    "description": "Linux is a wide open playground. | Photo: Antonio G. Di Benedetto / The Verge From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empow…",
+    "content": "Linux is a wide open playground. | Photo: Antonio G. Di Benedetto / The Verge From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by W…"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/037/774.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "美国纽约州 High NA EUV 光刻中心正式启动研发活动",
+    "link": "https://www.ithome.com/1/037/774.htm",
+    "pub_date": "2026-12-06 21:39:21",
+    "author": "",
+    "description": "IT之家 12 月 6 日消息，根据奥尔巴尼纳米技术综合体运营方 NY Creates 当地时间 1 日公告，位于美国纽约州境内的 High NA EUV 光刻中心正式启动研发活动。 这一光刻中心在今年 7 月收到了来自 ASML 的 High NA EUV 光刻机首批组件，后续接收和组装工作也已经完成。该 High NA EUV 机台不仅成功实现“第一束光”里程碑，还成功加工了首批晶圆。 IT之家了解到，“第一束光”意味着光刻系统的光…",
+    "content": "IT之家 12 月 6 日消息，根据奥尔巴尼纳米技术综合体运营方 NY Creates 当地时间 1 日公告，位于美国纽约州境内的 High NA EUV 光刻中心正式启动研发活动 。 这一光刻中心在今年 7 月收到了来自 ASML 的 High NA EUV 光刻机首批组件，后续接收和组装工作也已经完成。该 High NA EUV 机台不仅成功实现“第一束光”里程碑，还 成功加工了首批晶圆 。 IT之家了解到，“第一束光”意味着光刻系统的光源已激活，光子已成功到达并曝光硅片上的感光材料， 表明系统运行正常 。 位…"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171270.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "网友建议取消禁摩！长沙公安回应：摩托车是引发事故的主要车种 暂不解禁",
+    "link": "https://news.mydrivers.com/1/1171/1171270.htm",
+    "pub_date": "2026-12-06 21:32:18",
+    "author": "",
+    "description": "",
+    "content": "快科技12月6日消息，近日，关于长沙是否应该取消摩托车禁行政策的话题再次引发关注。 有网友建议重新评估现行禁摩规定，逐步恢复摩托车在城区的合法通行，让有实际出行需求的市民拥有更多选择。对此，长沙市公安局交通管理支队作出回应，表示目前暂不具备解除禁摩政策的条件。 据了解，长沙目前实行的是城区部分区域全天24小时禁止摩托车通行的管理措施，禁行范围主要集中在中心城区。针对网友提出的解禁建议，交管部门认为，现阶段重新调整政策、逐步恢复摩托车通行暂不宜实施。 对于暂不解禁的原因，长沙公安主要从道路交通安全和城市交通管理两个方…"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171269.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "Intel要改变CPU设计思路！超线程技术复活：刚取消还没几年",
+    "link": "https://news.mydrivers.com/1/1171/1171269.htm",
+    "pub_date": "2026-12-06 21:29:36",
+    "author": "",
+    "description": "",
+    "content": "快科技12月6日消息，Intel有望在未来的Hammer Lake处理器上，重新引入超线程技术，并采用新的统一核心架构。 有网友向Jaykihn询问， 在LGA1954插槽的生命周期内，Intel是否会推出支持超线程技术的处理器，Jaykihn直接回复了两个单词：“Hammer Lake”。 超线程曾是Intel酷睿处理器的一大标志性功能，可以让一个物理核心同时处理两个硬件线程，提高核心资源利用率，在渲染、编码等多线程负载中发挥作用。 从第12代酷睿Alder Lake开始，Intel引入大小核混合架构，性能核保留…"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171268.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "8GB之后4GB电脑又来：Win11优化真要掏出看家本领了",
+    "link": "https://news.mydrivers.com/1/1171/1171268.htm",
+    "pub_date": "2026-12-06 21:27:30",
+    "author": "",
+    "description": "",
+    "content": "快科技12月6日消息，由于内存涨价，过去两年好不容易做到的16GB标配内存开始退回到8GB内存，现在更极端的4GB电脑也蠢蠢欲动，这就非常考验Win11的优化能力了。 Windowscentral网站今天抛出了一个让人不安的话题， 开始跟读者探讨2027年4GB内存电脑回归的可能， 这件事的大背景大家都明白，就是内存涨价导致的，引发了PC市场销量下滑。 2026年10月份，IDC和Omdia两大调研机构的报告都显示2026年第三季度全球PC出货量大幅下降了20.1%至21.2%。 IDC还提到RAM内存成本已“削弱…"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/037/771.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "全球最大浮式海上风电厂之一：英国苏格兰政府批准 3.6GW Ossian 项目",
+    "link": "https://www.ithome.com/1/037/771.htm",
+    "pub_date": "2026-12-06 21:22:23",
+    "author": "",
+    "description": "IT之家 12 月 6 日消息，英国苏格兰政府当地时间本月 3 日宣布批准在北海上建设一座设计总容量达 3.6GW 的漂浮式海上风力发电厂。这一名为 Ossian 的项目将成为全球最大的同类设施之一。 IT之家了解到，Ossian 浮式海上风电厂在阿伯丁郡海岸东南方向约 84km 处，由 265 台涡轮发电机组和配套变电设施组成，覆盖 858km² 的海域，发电量足以满足至少 490 万户家庭的需求。 这一项目由苏格兰本地可再生能源公司…",
+    "content": "IT之家 12 月 6 日消息，英国苏格兰政府当地时间本月 3 日宣布批准在北海上建设一座 设计总容量达 3.6GW 的漂浮式海上风力发电厂。这一名为 Ossian 的项目将成为 全球最大的同类设施之一 。 IT之家了解到，Ossian 浮式海上风电厂在阿伯丁郡海岸东南方向约 84km 处，由 265 台涡轮发电机组和配套变电设施组成，覆盖 858km² 的海域， 发电量足以满足至少 490 万户家庭的需求 。 这一项目由苏格兰本地可再生能源公司 SSE、日本丸红商社和来自丹麦的哥本哈根海上合作伙伴公司合资开发， …"
+  },
+  {
+    "id": "科技-果壳网 / 科学人-https://www.guokr.com/article/470874/",
+    "feed_name": "果壳网 / 科学人",
+    "category": "科技",
+    "title": "月亮被撞飞了一块？中国探测器飞了10亿公里，刚刚把它抓住了！",
+    "link": "https://www.guokr.com/article/470874/",
+    "pub_date": "2026-12-06 21:15:01",
+    "author": "",
+    "description": "天问二号在小行星2016 HO₃上采样的效果图，探测器和小行星按真实比例绘制丨X用户Daniel Marín 2026年12月5日，中国探测器天问二号轻轻碰了一下小行星2016 HO₃的表面，带走一点碎石，随即抬身离开。这是中国第一次从小行星上采到样品。 这颗小行星只有几十米长，比一栋居民楼大不了多少，是人类迄今采过样的最小天体。为了碰它这一下，天问二号飞了约10亿千米，到了跟前又转悠了小半年才下手。 它值得这么大费周章，因为它可能是月…",
+    "content": "天问二号在小行星2016 HO₃上采样的效果图，探测器和小行星按真实比例绘制丨X用户Daniel Marín 2026年12月5日，中国探测器天问二号轻轻碰了一下小行星2016 HO₃的表面，带走一点碎石，随即抬身离开。 这是中国第一次从小行星上采到样品。 这颗小行星只有几十米长，比一栋居民楼大不了多少， 是人类迄今采过样的最小天体。为了碰它这一下，天问二号飞了约10亿千米，到了跟前又转悠了小半年才下手。 它值得这么大费周章，因为 它可能是月亮被撞飞的一块碎片。科学家为此争了好几年，谁也说服不了谁，能拍板的证据就在…"
+  },
+  {
+    "id": "科技-软餐 - 新鲜软件资讯-https://www.ruancan.com/p/355100.html",
+    "feed_name": "软餐 - 新鲜软件资讯",
+    "category": "科技",
+    "title": "Anthropic 与 OpenAI 声称发现密码学漏洞",
+    "link": "https://www.ruancan.com/p/355100.html",
+    "pub_date": "2026-12-06 21:08:29",
+    "author": "",
+    "description": "Anthropic 和 OpenAI 各自独立发现了广泛使用的密码学中的漏洞。这两家公司在联合声明中作出上述表态，但有意未提供细节。这些发现是美国情报机构 NSA 呼吁加速向后量子加密过渡的背景。所发现的漏洞存在于数据加密的数学基础中，这种加密 “保护着互联网” 。这两家美国 AI 公司的研究人员在测试尚未发布的 AI 模型时发现了这些缺陷。这些漏洞不适用于美国国家标准与技术研究院（NIST）的后量子加密标准。该加密形式能够抵御量子计算…",
+    "content": "Anthropic 和 OpenAI 各自独立发现了广泛使用的密码学中的漏洞。这两家公司在 联合声明 中作出上述表态，但有意未提供细节。这些发现是美国情报机构 NSA 呼吁加速向后量子加密过渡的背景。所发现的漏洞存在于数据加密的数学基础中，这种加密 “保护着互联网” 。这两家美国 AI 公司的研究人员在测试尚未发布的 AI 模型时发现了这些缺陷。这些漏洞不适用于美国国家标准与技术研究院（NIST）的后量子加密标准。该加密形式能够抵御量子计算机的算力。 Anthropic 和 OpenAI 在联合声明中表示，他们的发…"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171267.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "从加价神车到无人问津！杭州一雷克萨斯4S店闭店：仅开业5年",
+    "link": "https://news.mydrivers.com/1/1171/1171267.htm",
+    "pub_date": "2026-12-06 21:04:41",
+    "author": "",
+    "description": "",
+    "content": "快科技12月6日消息，曾经一车难求、提车需要加价的雷克萨斯，如今也开始面临门店收缩的压力。据中国蓝新闻报道， 近日，杭州一家雷克萨斯4S店停止营业，曾经装修豪华的展厅已经搬空，维修区域的设备也全部撤走。 这家门店位于杭州五常街道，全称为杭州英华雷克萨斯4S店，于2021年开业仅开业了5年，占地面积超过5000平方米，按照雷克萨斯L300高标准建设。 然而，从开业到退出品牌授权，仅仅运营了五年左右。早在今年10月，门店就已向车主发布闭店通知，并于11月8日正式停止品牌授权服务。 对于已经购车的消费者，门店也给出了后续…"
+  },
+  {
+    "id": "科技-软餐 - 新鲜软件资讯-https://www.ruancan.com/p/355104.html",
+    "feed_name": "软餐 - 新鲜软件资讯",
+    "category": "科技",
+    "title": "油管不再向纯 AI 音乐分成",
+    "link": "https://www.ruancan.com/p/355104.html",
+    "pub_date": "2026-12-06 21:04:34",
+    "author": "",
+    "description": "YouTube 不再向该平台认定为完全由 AI 生成的音乐支付订阅分成。该平台表示，此举旨在保护并奖励艺术家。但该平台并未删除 AI 生成的音乐，而是削减了创作者的部分收入。订阅分成不再支付给那些完全由 AI 生成作品的音乐创作者。 YouTube 在一篇博客中表示：“当粉丝为 YouTube 上的音乐订阅付费时，这笔钱应当惠及创作音乐的人。” 这一针对大规模生产的低质量 AI 内容的举措仅适用于单首歌曲，而不适用于上传 AI 垃圾内容…",
+    "content": "YouTube 不再向该平台认定为完全由 AI 生成的音乐支付订阅分成。该平台表示，此举旨在保护并奖励艺术家。但该平台并未删除 AI 生成的音乐，而是削减了创作者的部分收入。订阅分成不再支付给那些完全由 AI 生成作品的音乐创作者。 YouTube 在一篇博客中表示：“当粉丝为 YouTube 上的音乐订阅付费时，这笔钱应当惠及创作音乐的人。” 这一针对大规模生产的低质量 AI 内容的举措仅适用于单首歌曲，而不适用于上传 AI 垃圾内容的音乐创作者频道。此外，广告收入也不受 YouTube 此项措施的限制。这一财务…"
+  },
+  {
+    "id": "科技-The Verge-https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+    "feed_name": "The Verge",
+    "category": "科技",
+    "title": "There are too many yearly app recaps",
+    "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+    "pub_date": "2026-12-06 21:00:00",
+    "author": "Emma Roth",
+    "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepb…",
+    "content": "This is The Stepback , a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth . The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here . How it started Although man…"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/037/765.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "中国航发将携跨代装备亮相，第十六届中国航展明日开幕",
+    "link": "https://www.ithome.com/1/037/765.htm",
+    "pub_date": "2026-12-06 20:47:02",
+    "author": "",
+    "description": "IT之家 12 月 6 日消息，12 月 7 日，中国航空发动机集团有限公司（以下简称“中国航发”）将以“中国心 · 驱动未来”为主题，携“天山”发动机、9000kgf 推力级涡扇发动机、“太行”发动机、氢能涡扇发动机等跨代装备和明星展品亮相第十六届中国航展。 据官方介绍，中国航发展台位于航空航天馆 2 号馆，按照“1+5+N”现代化产业体系，划分为军用动力、商用动力、民用燃机、通航动力、系统机载、先进材料与制造服务业等 6 大展区，全…",
+    "content": "IT之家 12 月 6 日消息，12 月 7 日，中国航空发动机集团有限公司（以下简称“中国航发”）将以“中国心 · 驱动未来”为主题，携“天山”发动机、9000kgf 推力级涡扇发动机、“太行”发动机、 氢能涡扇发动机 等跨代装备和明星展品亮相第十六届中国航展。 据官方介绍，中国航发展台位于航空航天馆 2 号馆，按照“1+5+N”现代化产业体系，划分为 军用动力、商用动力、民用燃机、通航动力、系统机载、先进材料与制造服务业 等 6 大展区，全面展示中国航发前瞻布局的产业全貌、科技创新和产业创新深度融合的发展成就，…"
+  },
+  {
+    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171266.htm",
+    "feed_name": "快科技",
+    "category": "科技",
+    "title": "Intel新老两代CPU同台发布！新平台28核打头阵 老平台继续用DDR4",
+    "link": "https://news.mydrivers.com/1/1171/1171266.htm",
+    "pub_date": "2026-12-06 20:43:11",
+    "author": "",
+    "description": "",
+    "content": "快科技12月6日消息，据Jaykihn透露， Intel计划在同一场发布会上推出Nova Lake-S和Raptor Lake Next两大桌面处理器系列，新旧平台将同步亮相。 此前消息称，Intel计划于2027年2月22日至25日在柏林举办新一代桌面平台活动，这可能就是两大系列的发布场合。 这也意味两大系列均不会在CES 2027期间正式发布，但Intel仍可能在主题演讲中披露相关信息。 Nova Lake-S方面，将集中发布采用单计算芯粒的产品，覆盖6核至28核，包括锁频和不锁频型号，其中配备bLLC大容量末…"
+  },
+  {
+    "id": "科技-Ars Technica-https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+    "feed_name": "Ars Technica",
+    "category": "科技",
+    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+    "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+    "pub_date": "2026-12-06 20:15:42",
+    "author": "",
+    "description": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+    "content": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\""
+  },
+  {
+    "id": "科技-果壳网 / 科学人-https://www.guokr.com/article/470873/",
+    "feed_name": "果壳网 / 科学人",
+    "category": "科技",
+    "title": "是谁让水果价格回到10年前？双十二直击平台头部水果仓，只卖一天！",
+    "link": "https://www.guokr.com/article/470873/",
+    "pub_date": "2026-12-06 20:15:16",
+    "author": "",
+    "description": "先说个很多人容易误会的事儿：一到秋冬，大家总觉得水果进入“荒漠期”，货架上不是冷库果，就是看着好看、吃着没味儿的“将就果”。 但作为一个常年逛市场、盯产地、替大家试吃的人，我得说句实在话——冬天真不是没水果，反而是另一波水果高峰刚刚开始。柑橘橙柚扎堆进入最佳赏味期，今年的鲜苹果刚下树，蓝莓、草莓、车厘子……各种冬季顶流水果也纷纷上市了。 12月8号，趁着双12果壳+平台+基地三重超大补贴，果壳直播团队直击一天能发上千万水果的本来果坊上海…",
+    "content": "先说个很多人容易误会的事儿：一到秋冬，大家总觉得水果进入“荒漠期”，货架上不是冷库果，就是看着好看、吃着没味儿的“将就果”。 但作为一个常年逛市场、盯产地、替大家试吃的人，我得说句实在话——冬天真 不是没水果，反而是另一波水果高峰刚刚开始。柑橘橙柚扎堆进入最佳赏味期，今年的鲜苹果刚下树，蓝莓、草莓、车厘子……各种冬季顶流水果也纷纷上市了。 12月8号，趁着 双12果壳+平台+基地三重超大补贴，果壳直播团队直击一天能发上千万水果的本来果坊上海仓 ，趁着这波羊毛，把水果价格打回10年前！ 马上预约 双十二水果年度大场 …"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "pub_date": "2026-12-06 20:00:00",
+    "author": "",
+    "description": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+    "content": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners."
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230850.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+    "link": "https://www.tmtpost.com/8230850.html",
+    "pub_date": "2026-12-06 19:55:03",
+    "author": "",
+    "description": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
+    "content": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/037/759.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "人民海军新型舰载机首次体系化亮相，第十六届中国航展明日开幕",
+    "link": "https://www.ithome.com/1/037/759.htm",
+    "pub_date": "2026-12-06 19:41:19",
+    "author": "",
+    "description": "IT之家 12 月 6 日消息，据中国航空工业集团，12 月 7 日，广东珠海，第十六届中国航展将在万众期待中启幕。这是人民海军首次实现“舰艇平台＋舰载航空”完整体系同台亮相。 据官方透露，本届航展上，歼 35、歼 15T 舰载战斗机、空警 600 预警机一齐登场；直 20F 舰载反潜直升机、运 9 反潜巡逻机、无直 2 无人直升机、教 15、直 20J、直 8C 直升机等战机悉数到位。此番多款舰载战斗机、预警机、直升机等新型舰载机的首…",
+    "content": "IT之家 12 月 6 日消息，据中国航空工业集团，12 月 7 日，广东珠海，第十六届中国航展将在万众期待中启幕。这是人民海军首次实现“舰艇平台＋舰载航空”完整体系同台亮相。 据官方透露，本届航展上，歼 35、歼 15T 舰载战斗机、 空警 600 预警机 一齐登场；直 20F 舰载反潜直升机、运 9 反潜巡逻机、无直 2 无人直升机、教 15、直 20J、直 8C 直升机等战机悉数到位。此番多款舰载战斗机、预警机、直升机等新型舰载机的首次体系化亮相，不仅全方位展示了新时代人民海军转型建设成就，也续写着航空人向海…"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/gallery/the-best-space-heaters/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+    "link": "https://www.wired.com/gallery/the-best-space-heaters/",
+    "pub_date": "2026-12-06 19:30:00",
+    "author": "",
+    "description": "These portable heaters will heat a room quickly, quietly, and safely.",
+    "content": "These portable heaters will heat a room quickly, quietly, and safely."
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/review/akai-mpc-sample/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+    "link": "https://www.wired.com/review/akai-mpc-sample/",
+    "pub_date": "2026-12-06 19:05:00",
+    "author": "",
+    "description": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+    "content": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop."
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230841.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "公募基金市场近期关注",
+    "link": "https://www.tmtpost.com/8230841.html",
+    "pub_date": "2026-12-06 18:55:47",
+    "author": "",
+    "description": "根据国家统计局发布的最新数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，表明制造业生产活动较上月扩张。政府应从扩内需、纾困市场主体等多维度协同发力，夯实经济企稳回升基础。",
+    "content": "根据国家统计局发布的最新数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，表明制造业生产活动较上月扩张。政府应从扩内需、纾困市场主体等多维度协同发力，夯实经济企稳回升基础。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230834.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？",
+    "link": "https://www.tmtpost.com/8230834.html",
+    "pub_date": "2026-12-06 18:55:32",
+    "author": "",
+    "description": "本次辽宁71家样本中，AAA企业0家、AA企业1家、A企业12家，A及以上共13家，占18.3%%；BBB、BB、B合计42家，占59.2%%；CCC及以下共16家，占22.5%%。总体评级以BB、B和BBB等中间档位为主，说明辽宁上市公司整体表现仍有较大的内部差异，产业基础并未自动转化为企业层面的高评级。",
+    "content": "本次辽宁71家样本中，AAA企业0家、AA企业1家、A企业12家，A及以上共13家，占18.3%%；BBB、BB、B合计42家，占59.2%%；CCC及以下共16家，占22.5%%。总体评级以BB、B和BBB等中间档位为主，说明辽宁上市公司整体表现仍有较大的内部差异，产业基础并未自动转化为企业层面的高评级。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230831.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
+    "link": "https://www.tmtpost.com/8230831.html",
+    "pub_date": "2026-12-06 18:55:15",
+    "author": "",
+    "description": "综合三个层级的排名，行业中位数PE（整体法）是暴露行业困境的诚实标尺，层级偏离度则把\"谁被高估、谁被低估\"转化为可按图索骥的结构化坐标；在剔除亏损干扰后，A股估值呈现清晰的\"成长溢价集中于硬科技军工、价值折价留给红利与地产链\"的定价梯度。",
+    "content": "综合三个层级的排名，行业中位数PE（整体法）是暴露行业困境的诚实标尺，层级偏离度则把\"谁被高估、谁被低估\"转化为可按图索骥的结构化坐标；在剔除亏损干扰后，A股估值呈现清晰的\"成长溢价集中于硬科技军工、价值折价留给红利与地产链\"的定价梯度。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230823.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "价值判断：涨停板的机会与风险（12月4日）｜上市公司观察",
+    "link": "https://www.tmtpost.com/8230823.html",
+    "pub_date": "2026-12-06 18:55:00",
+    "author": "",
+    "description": "本期5只标的分处两端：2只首板折价、收盘价落在济安定价63%至67%，合百集团受社零数据回暖与参股科创预期推动，山东威达受拟收购航宇九天切入特种电机领域推动；3只连板溢价，格尔软件走出3连板，兰石重装与三未信安同为2连板。",
+    "content": "本期5只标的分处两端：2只首板折价、收盘价落在济安定价63%至67%，合百集团受社零数据回暖与参股科创预期推动，山东威达受拟收购航宇九天切入特种电机领域推动；3只连板溢价，格尔软件走出3连板，兰石重装与三未信安同为2连板。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230811.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "巴菲特之后，普通投资者该如何理解价值投资？",
+    "link": "https://www.tmtpost.com/8230811.html",
+    "pub_date": "2026-12-06 18:54:05",
+    "author": "",
+    "description": "从投资机制和收益来源来看，价值投资实际上存在两条不同的路径：一条是以数学模型、统计规律和机械纪律为基础的量化规则型价值投资；另一条是以商业理解、企业研判和长期资本配置为基础的哲学认知型价值投资。",
+    "content": "从投资机制和收益来源来看，价值投资实际上存在两条不同的路径：一条是以数学模型、统计规律和机械纪律为基础的量化规则型价值投资；另一条是以商业理解、企业研判和长期资本配置为基础的哲学认知型价值投资。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230416.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "从台积电手中抢单的最好时机，来了？",
+    "link": "https://www.tmtpost.com/8230416.html",
+    "pub_date": "2026-12-06 18:41:06",
+    "author": "",
+    "description": "台积电份额升至75%之后，不同工艺环节的外溢与承接正在同步展开。",
+    "content": "台积电份额升至75%之后，不同工艺环节的外溢与承接正在同步展开。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8228425.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "2027年，AI办公广告战才真正打响",
+    "link": "https://www.tmtpost.com/8228425.html",
+    "pub_date": "2026-12-06 18:39:50",
+    "author": "",
+    "description": "决定这场战争胜负的，从来不在广告里。",
+    "content": "决定这场战争胜负的，从来不在广告里。"
+  },
+  {
+    "id": "科技-IT 之家-https://www.ithome.com/1/037/752.htm",
+    "feed_name": "IT 之家",
+    "category": "科技",
+    "title": "国家数据集团：有不法分子假冒国家数据集团名义开发 App、网页等，已向有关部门举报",
+    "link": "https://www.ithome.com/1/037/752.htm",
+    "pub_date": "2026-12-06 18:37:27",
+    "author": "",
+    "description": "感谢IT之家网友 补药吖 的线索投递！ IT之家 12 月 6 日消息，国家数据集团有限公司今日发布严正声明称，近期，国家数据集团有限公司（以下简称“国家数据集团”）接到多名群众反映，有不法分子假冒国家数据集团名义开发 App、网页等，谎称向国家数据集团移交数据领域业务，或宣称可通过相关 App、网页签到领取积分，兑换礼品。 为维护社会公众合法权益和公司声誉，现声明如下： 一、国家数据集团从未开发、运营上述 App、网页，亦未授权任何单…",
+    "content": "感谢IT之家网友 补药吖 的线索投递！ IT之家 12 月 6 日消息，国家数据集团有限公司今日发布严正声明称，近期，国家数据集团有限公司（以下简称“国家数据集团”）接到多名群众反映， 有不法分子假冒国家数据集团名义开发 App、网页等，谎称向国家数据集团移交数据领域业务，或宣称可通过相关 App、网页签到领取积分，兑换礼品 。 为维护社会公众合法权益和公司声誉，现声明如下： 一、国家数据集团从未开发、运营上述 App、网页，亦未授权任何单位或个人以我司名义开展相关活动。 二、网络流传的国家数据集团统一承接业务移交…"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230425.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "固态变压器行业大爆发，从几十亿到上千亿，从十几家到五百家，企业怎么突出重围？",
+    "link": "https://www.tmtpost.com/8230425.html",
+    "pub_date": "2026-12-06 18:36:06",
+    "author": "",
+    "description": "固态变压器器件降本与算力场景同时打开，入场者激增，能挣到钱的仍是少数。",
+    "content": "固态变压器器件降本与算力场景同时打开，入场者激增，能挣到钱的仍是少数。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230414.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "AI巨头发现加密漏洞：密码信任崩塌",
+    "link": "https://www.tmtpost.com/8230414.html",
+    "pub_date": "2026-12-06 18:35:59",
+    "author": "",
+    "description": "密码信任的再进化。",
+    "content": "密码信任的再进化。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230426.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "中广核跑通全国首单“证电合一”跨境绿电交易，100张绿证能撬动什么？",
+    "link": "https://www.tmtpost.com/8230426.html",
+    "pub_date": "2026-12-06 18:35:55",
+    "author": "",
+    "description": "中广核首个“证电合一”跨境绿电交易完成落地。",
+    "content": "中广核首个“证电合一”跨境绿电交易完成落地。"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+    "link": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
+    "pub_date": "2026-12-06 18:30:00",
+    "author": "",
+    "description": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+    "content": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing."
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230474.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "OA联手，挡得住AI这只“灰犀牛”吗？",
+    "link": "https://www.tmtpost.com/8230474.html",
+    "pub_date": "2026-12-06 18:29:49",
+    "author": "",
+    "description": "AI恐惧已经成为现实威胁。",
+    "content": "AI恐惧已经成为现实威胁。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230507.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "不声不响，大厂又为短剧打起来了",
+    "link": "https://www.tmtpost.com/8230507.html",
+    "pub_date": "2026-12-06 18:29:28",
+    "author": "",
+    "description": "短剧才是当代魅魔。",
+    "content": "短剧才是当代魅魔。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230462.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "不临江，海岸线不到九公里，它把工业做到了长江以北第一",
+    "link": "https://www.tmtpost.com/8230462.html",
+    "pub_date": "2026-12-06 18:29:23",
+    "author": "",
+    "description": "海安的产业结构在江苏县级市里少见，门类宽到覆盖 30 个工业大类，重心却集中在纺织和装备两条链上。",
+    "content": "海安的产业结构在江苏县级市里少见，门类宽到覆盖 30 个工业大类，重心却集中在纺织和装备两条链上。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230460.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "单片面膜净利不足2毛，诺斯贝尔如何跨出微笑曲线底部？",
+    "link": "https://www.tmtpost.com/8230460.html",
+    "pub_date": "2026-12-06 18:29:03",
+    "author": "",
+    "description": "代工头部厂商也难有议价权。",
+    "content": "代工头部厂商也难有议价权。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230461.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "中美Agent创业，为什么不直接做生意？",
+    "link": "https://www.tmtpost.com/8230461.html",
+    "pub_date": "2026-12-06 18:24:45",
+    "author": "",
+    "description": "软件业正从 SaaS 卖工具转向 RaaS 交付结果。",
+    "content": "软件业正从 SaaS 卖工具转向 RaaS 交付结果。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230470.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "靠“铝王”魏桥托举，212的全球化赌局",
+    "link": "https://www.tmtpost.com/8230470.html",
+    "pub_date": "2026-12-06 18:24:40",
+    "author": "",
+    "description": "越野情怀？还是真正的生意。",
+    "content": "越野情怀？还是真正的生意。"
+  },
+  {
+    "id": "科技-钛媒体-https://www.tmtpost.com/8230475.html",
+    "feed_name": "钛媒体",
+    "category": "科技",
+    "title": "一度与GPT齐名的公司，差点把2100万个账户的隐私偷偷卖了",
+    "link": "https://www.tmtpost.com/8230475.html",
+    "pub_date": "2026-12-06 18:24:36",
+    "author": "",
+    "description": "谁能想到，更抓马的剧情，发生在它破产之后。",
+    "content": "谁能想到，更抓马的剧情，发生在它破产之后。"
+  },
+  {
+    "id": "科技-Wired-https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+    "feed_name": "Wired",
+    "category": "科技",
+    "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+    "link": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/",
+    "pub_date": "2026-12-06 18:00:00",
+    "author": "",
+    "description": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+    "content": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete."
+  },
+  {
+    "id": "科技-果壳网 / 科学人-https://www.guokr.com/article/470872/",
+    "feed_name": "果壳网 / 科学人",
+    "category": "科技",
+    "title": "我找到几位大厂优秀女性，问她们为什么战略性怀孕",
+    "link": "https://www.guokr.com/article/470872/",
+    "pub_date": "2026-12-06 16:15:02",
+    "author": "",
+    "description": "小静（ 化名 ）在一家外企大厂工作了 7 年，当听到亚太区域所有办公室都要减员的消息时，她决定开始备孕。 这种做法被称为 “ 战略性怀孕 ”，在大厂圈愈发流行。在竞争激烈、大厂人力成本常态优化的时代背景下，是否怀孕、何时怀孕，逐渐成为了职场女性的一种战略决策。 小静原本的战略，是通过孕期先躲过裁员节点、拿到生育津贴和产假，但她没想到她依旧在哺乳期被裁了。“ 我算了一下赔偿还可以，就签字了，裁员当天就直接收拾东西走人了。” 小静提到。虽然…",
+    "content": "小静（ 化名 ）在一家外企大厂工作了 7 年，当听到亚太区域所有办公室都要减员的消息时，她决定开始备孕。 这种做法被称为 “ 战略性怀孕 ”，在大厂圈愈发流行。在竞争激烈、大厂人力成本常态优化的时代背景下， 是否怀孕、何时怀孕，逐渐成为了职场女性的一种战略决策。 小静原本的战略，是通过孕期先躲过裁员节点、拿到生育津贴和产假，但她没想到她依旧在哺乳期被裁了。“ 我算了一下赔偿还可以，就签字了，裁员当天就直接收拾东西走人了。” 小静提到。虽然没按照预想的剧本走，但这个 “ 战略 ” 举动成功的地方在于，她在第三期（ 哺…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6506078.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "AI悄悄改变生意：有人收入暴涨8倍，有人转化飙升240%",
+    "link": "https://www.woshipm.com/ai/6506078.html",
+    "pub_date": "2026-12-06 15:37:58",
+    "author": "",
+    "description": "AI 数字人主播按小时计价，12 块钱一小时，24 小时不间断开播。约1.9亿小微经营者里，97.4%听说过AI，53.2%用过AI，真正把AI装进经营流程的仅6%左右。 12块钱一小时，这是一份AI数字人主播的报价单。 服务商把AI主播按小时计价，24小时不间断开播，一天成本不到300元。而就在3年前，真人带货主播还是直播间里最贵的生产资料，头部主播的坑位费以6位数起步。 AI正在改变生意。但这样的改变，似乎并没有普及到沉默的大多数。…",
+    "content": "AI 数字人主播按小时计价，12 块钱一小时，24 小时不间断开播。约1.9亿小微经营者里，97.4%听说过AI，53.2%用过AI，真正把AI装进经营流程的仅6%左右。 12块钱一小时，这是一份AI数字人主播的报价单。 服务商把AI主播按小时计价，24小时不间断开播，一天成本不到300元。而就在3年前，真人带货主播还是直播间里最贵的生产资料，头部主播的坑位费以6位数起步。 AI正在改变生意。但这样的改变，似乎并没有普及到沉默的大多数。 据 赛迪智库 的公开调研 显示 ，约1.9亿小微经营者里，97.4%听说过AI…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6506076.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "单剧成本不到2900美元、半月流水破百万，出海游戏老兵押注AI短剧",
+    "link": "https://www.woshipm.com/ai/6506076.html",
+    "pub_date": "2026-12-06 15:17:57",
+    "author": "",
+    "description": "Gamehaus 拟以 2660 万美元收购 AI 短剧公司 Anamana 约 56% 的股权，11 月前半个月平台累计总流水突破 100 万美元，日均流水从 7 月的 4400 美元涨到 6.9 万美元。 一个月前，2026年11月初，移动游戏发行商Gamehaus Holdings Inc.（家游控股，以下简称“Gamehaus”）宣布签署最终协议，拟以总计2660万美元的对价，收购AI短剧公司Anamana的控股公司Techfo…",
+    "content": "Gamehaus 拟以 2660 万美元收购 AI 短剧公司 Anamana 约 56% 的股权，11 月前半个月平台累计总流水突破 100 万美元，日均流水从 7 月的 4400 美元涨到 6.9 万美元。 一个月前，2026年11月初，移动游戏发行商Gamehaus Holdings Inc.（家游控股，以下简称“Gamehaus”）宣布签署最终协议，拟以总计 2660万美元 的对价，收购 AI短剧公司 Anamana的控股公司Techforge Co., Ltd.约 56% 的股权。 其中 1960万美元 以…"
+  },
+  {
+    "id": "科技-爱范儿-https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+    "feed_name": "爱范儿",
+    "category": "科技",
+    "title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+    "link": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+    "pub_date": "2026-12-06 15:00:05",
+    "author": "",
+    "description": "音乐会自己说话 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "content": "音乐会自己说话 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/it/6506073.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "那些外卖低价单是怎么来的？餐饮店涌入的新人太多",
+    "link": "https://www.woshipm.com/it/6506073.html",
+    "pub_date": "2026-12-06 14:47:55",
+    "author": "",
+    "description": "一份外卖，商品总价22.56元，顾客实付15.56元，骑手拿走11.77元，商家到手3.75元，平台只剩4分钱。佛山这家米粉店周围3公里，挤着40多家同类店铺。 佛山何先生开设的一家湖南牛肉粉店，凌晨出售一份外卖：泡椒鸡杂鸡肠粉加两个自制荷包蛋，自己只到手3.75元，于是向平台客服打电话哭诉。这一幕被短视频博主发出之后，成为热议话题，引发了大量网友的同情。餐饮商家辛勤劳动，如何赚到合理利润，一直是大家最关心的话题。 但是，仔细看一看订单…",
+    "content": "一份外卖，商品总价22.56元，顾客实付15.56元，骑手拿走11.77元，商家到手3.75元，平台只剩4分钱。佛山这家米粉店周围3公里，挤着40多家同类店铺。 佛山何先生开设的一家湖南牛肉粉店，凌晨出售一份外卖：泡椒鸡杂鸡肠粉加两个自制荷包蛋，自己只到手3.75元，于是向平台客服打电话哭诉。这一幕被短视频博主发出之后，成为热议话题，引发了大量网友的同情。餐饮商家辛勤劳动，如何赚到合理利润，一直是大家最关心的话题。 但是，仔细看一看订单详情，我们会发现： 商品总价22.56元，商家给顾客提供了9元优惠券，平台跟补2…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6506071.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "OpenAI被困在增长里",
+    "link": "https://www.woshipm.com/ai/6506071.html",
+    "pub_date": "2026-12-06 14:27:54",
+    "author": "",
+    "description": "OpenAI 今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，年化营收仍停留在500亿美元左右，连续两个月基本持平。 短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，…",
+    "content": "OpenAI 今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，年化营收仍停留在500亿美元左右，连续两个月基本持平。 短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，已经连续两个月基本持平，较第四季度的内部预期低近20%。 就在12月2日，Ope…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6506064.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "过于强大、只能下架？抖音 CLI 权限腰斩。。",
+    "link": "https://www.woshipm.com/ai/6506064.html",
+    "pub_date": "2026-12-06 13:32:51",
+    "author": "",
+    "description": "抖音 CLI 上线一天就被腰斩。12 月 5 日实测，1.0.12 里已经找不到搜索、评论、观看历史、投稿和 AI 分身，连 video text 也只能查自己的视频，现在能用的就剩三样。 这两天，抖音官方上架了一个 CLI，大家都说抖音这回真大方。镜哥昨天晚上还让 Codex 装上试了试，搜视频、看评论都行，连观看历史都能查。 结果今天一觉醒来，抖音 CLI 就被腰斩了。 不过，我还是推荐大家去体验一下哈。 抖音开放平台｜12 月 3…",
+    "content": "抖音 CLI 上线一天就被腰斩。12 月 5 日实测，1.0.12 里已经找不到搜索、评论、观看历史、投稿和 AI 分身，连 video text 也只能查自己的视频，现在能用的就剩三样。 这两天，抖音官方上架了一个 CLI，大家都说抖音这回真大方。镜哥昨天晚上还让 Codex 装上试了试，搜视频、看评论都行，连观看历史都能查。 结果今天一觉醒来，抖音 CLI 就被腰斩了。 不过，我还是推荐大家去体验一下哈。 抖音开放平台｜12 月 3 日上线公告 昨晚我就跟 Codex 说，帮我搜搜「豆包工作」。 确实强大，它直…"
+  },
+  {
+    "id": "科技-果壳网 / 科学人-https://www.guokr.com/article/470871/",
+    "feed_name": "果壳网 / 科学人",
+    "category": "科技",
+    "title": "为啥海底捞每家店进门前都要先上一段斜坡？？？",
+    "link": "https://www.guokr.com/article/470871/",
+    "pub_date": "2026-12-06 13:15:10",
+    "author": "",
+    "description": "本文转载自微信公众号：好奇博士（ID：haoqi238） 就让我来跟你们讲讲 原因很简单，因为 好了本文结束 ——是不可能的 其实，这个高出来的一截 里面是海底捞专门安装的 吃火锅、烧烤味道很大 为了让顾客体验好点 店里需要用各种排风方法 把气味排出去 最原始朴素的排风 就是两个排气扇走天下 第二种是烧烤店里常见的 从桌子引到天花板的上排风 火锅店里也有 最后一种就是今天的主角 地排风系统 顾名思义，它能让烟气往地底下走 整个地排风系统…",
+    "content": "本文转载自微信公众号： 好奇博士（ID：haoqi238） 就让我来跟你们讲讲 原因很简单，因为 好了本文结束 ——是不可能的 其实，这个高出来的一截 里面是海底捞专门安装的 吃火锅、烧烤味道很大 为了让顾客体验好点 店里需要用各种排风方法 把气味排出去 最原始朴素的排风 就是 两个排气扇走天下 第二种是烧烤店里常见的 从桌子引到天花板的 上排风 火锅店里也有 最后一种就是今天的主角 地排风系统 顾名思义，它能让烟气往地底下走 整个地排风系统 有这么几个环节： 在别的店吃火锅 锅边基本都高于桌面 但海底捞的锅边永远…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6506069.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "王炸！OpenAI官宣攻克四维庞加莱猜想，难度比肩黎曼猜想",
+    "link": "https://www.woshipm.com/ai/6506069.html",
+    "pub_date": "2026-12-06 11:52:53",
+    "author": "",
+    "description": "12 月 4 日，OpenAI 在 GitHub 上一口气公开了 6 篇数学论文，宣称推翻了四维光滑庞加莱猜想，还给出两条不同的研究路线，甚至声称构造出无穷多个四维球面的光滑结构。 数学界又迎来了一场大地震！ 当地时间 12 月 4 日，OpenAI 在 GitHub 上一口气公开了 6 篇数学论文，宣称推翻了低维拓扑学中最著名的未解难题之一——四维光滑庞加莱猜想。 第一篇论文的摘要，开门见山： 我们证伪了四维光滑庞加莱猜想。 更惊人的…",
+    "content": "12 月 4 日，OpenAI 在 GitHub 上一口气公开了 6 篇数学论文，宣称推翻了四维光滑庞加莱猜想，还给出两条不同的研究路线，甚至声称构造出无穷多个四维球面的光滑结构。 数学界又迎来了一场大地震！ 当地时间 12 月 4 日，OpenAI 在 GitHub 上一口气公开了 6 篇数学论文，宣称推翻了低维拓扑学中最著名的未解难题之一——四维光滑庞加莱猜想。 第一篇论文的摘要，开门见山： 我们证伪了四维光滑庞加莱猜想。 更惊人的是，AI 不仅找到了反例，还给出了两条不同的数学研究路线，甚至声称构造出了无穷多…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6506059.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "一家企业的AI时差：员工全速前进，组织猛踩刹车",
+    "link": "https://www.woshipm.com/ai/6506059.html",
+    "pub_date": "2026-12-06 11:07:48",
+    "author": "",
+    "description": "斯堪尼亚中国信息部门要求员工在11月30日之前，卸载使用个人账号的Agent工具，被列入名单的恰是几款大家熟悉的国内AI产品。一边是员工积极拥抱，一边是企业猛踩刹车。 AI办公大战如火如荼，企业纷纷引入智能体，也让我们习以为常的职场出现了很多新变化。最近，一家跨国企业的中国公司，就上演了一场有些哭笑不得的AI清理行动。 有媒体爆料，斯堪尼亚中国信息部门要求员工在11月30日之前，卸载使用个人账号的Agent工具。被列入卸载名单的，恰恰是…",
+    "content": "斯堪尼亚中国信息部门要求员工在11月30日之前，卸载使用个人账号的Agent工具，被列入名单的恰是几款大家熟悉的国内AI产品。一边是员工积极拥抱，一边是企业猛踩刹车。 AI办公大战如火如荼，企业纷纷引入智能体，也让我们习以为常的职场出现了很多新变化。最近，一家跨国企业的中国公司，就上演了一场有些哭笑不得的AI清理行动。 有媒体爆料，斯堪尼亚中国信息部门要求员工在11月30日之前，卸载使用个人账号的Agent工具。被列入卸载名单的，恰恰是大家非常熟悉的几款国内AI产品，比如某干粮、某海洋生物。 一边是员工积极拥抱AI…"
+  },
+  {
     "id": "科技-InfoQ 中文-https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
     "feed_name": "InfoQ 中文",
     "category": "科技",
@@ -9,6 +570,28 @@ const jsonData = [
     "author": "",
     "description": "谷歌 DeepMind 发布 Gemini Robotics 2.5，这是一个视觉-语言-动作（VLA）模型，旨在提升机器人的灵巧性、可靠性和学习速度，同时让机器人能够在非结构化的真实环境中更安全地运行。 DeepMind 机器人副总裁兼负责人 Carolina Parada 表示，该模型“在三个关键领域实现了飞跃”：灵巧性、可靠性和安全性。模型已在 200 多项任务上进行了评估，成功率较之前的版本提升了 30% 至 100%，任务完成…",
     "content": "谷歌 DeepMind 发布 Gemini Robotics 2.5 ，这是一个视觉-语言-动作（VLA）模型，旨在提升机器人的灵巧性、可靠性和学习速度，同时让机器人能够在非结构化的真实环境中更安全地运行。 DeepMind 机器人副总裁兼负责人 Carolina Parada 表示，该模型“在三个关键领域实现了飞跃”：灵巧性、可靠性和安全性。模型已在 200 多项任务上进行了评估，成功率较之前的版本提升了 30% 至 100%，任务完成度提升 20% 至 30%。展示的能力包括用夹子盛取食物、在礼盒上系蝴蝶结，以…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6506057.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "奇点之后：我们应当如何生存",
+    "link": "https://www.woshipm.com/ai/6506057.html",
+    "pub_date": "2026-12-06 10:43:17",
+    "author": "",
+    "description": "奇点已经过去，来得很干净，没有硝烟也没有戏剧性。当下的经济秩序有一个前提假设：人类的智力是稀缺的，而智力的价格正在迅速归零，初级律师、程序员、分析师会先失去定价权。 我知道，接下来的文字会比较偏激 奇点，已经过去了和以往预想的不同，它来得很干净，没有硝烟，也没有戏剧性 只是我们突然发现，数学、物理乃至生物领域的顶尖突破，我们不再能看得懂推导的过程，只能依赖形式化的工具去验证每一个真假 我们开始靠验证、而不是靠理解，去相信一个结论。人类社…",
+    "content": "奇点已经过去，来得很干净，没有硝烟也没有戏剧性。当下的经济秩序有一个前提假设：人类的智力是稀缺的，而智力的价格正在迅速归零，初级律师、程序员、分析师会先失去定价权。 我知道，接下来的文字会比较偏激 奇点，已经过去了和以往预想的不同，它来得很干净，没有硝烟，也没有戏剧性 只是我们突然发现，数学、物理乃至生物领域的顶尖突破，我们不再能看得懂推导的过程，只能依赖形式化的工具去验证每一个真假 我们开始靠验证、而不是靠理解，去相信一个结论。人类社会被迫接受了一种彻底的实用主义： 只要结果是对的，懂不懂原理已经不重要了 而模型…"
+  },
+  {
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/chuangye/6506051.html",
+    "feed_name": "人人都是产品经理",
+    "category": "科技",
+    "title": "曾把手游公司卖了 1 亿美金，三位老兵只带 AI 部门再创业，7 个月做到 8000 万美金",
+    "link": "https://www.woshipm.com/chuangye/6506051.html",
+    "pub_date": "2026-12-06 10:27:45",
+    "author": "",
+    "description": "heyyyy 只有 3 个联合创始人，一个外包都没雇，从今年 4 月上线到现在不过 7 个月，年化收入已经冲破 8000 万美元。营销、广告素材、客服、SEO、质量测试全被拆成驻扎在 Slack 里的 AI 部门，24 小时自己运转。 今年夏天，heyyyy 的创始人 Kenshi Arasaki 迎来了第二个孩子。整个夏天他几乎都在休假带娃，没怎么管公司。结果等他回去看账本，公司收入照样涨了 25%，而且全程盈利。这家做 AI 互动叙…",
+    "content": "heyyyy 只有 3 个联合创始人，一个外包都没雇，从今年 4 月上线到现在不过 7 个月，年化收入已经冲破 8000 万美元。营销、广告素材、客服、SEO、质量测试全被拆成驻扎在 Slack 里的 AI 部门，24 小时自己运转。 今年夏天，heyyyy 的创始人 Kenshi Arasaki 迎来了第二个孩子。整个夏天他几乎都在休假带娃，没怎么管公司。结果等他回去看账本，公司收入照样涨了 25%，而且全程盈利。这家做 AI 互动叙事应用的公司，从今年 4 月上线到现在不过 7 个月，年化收入已经冲破 8000…"
   },
   {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6505993.html",
@@ -44,136 +627,26 @@ const jsonData = [
     "content": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险。 12 月 18 日-19 日， 2026 年 AICon 人工智能开发与应用大会 · 北京站 将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与…"
   },
   {
-    "id": "科技-IT 之家-https://www.ithome.com/1/037/605.htm",
-    "feed_name": "IT 之家",
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6506055.html",
+    "feed_name": "人人都是产品经理",
     "category": "科技",
-    "title": "特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片",
-    "link": "https://www.ithome.com/1/037/605.htm",
-    "pub_date": "2026-12-06 09:57:41",
+    "title": "15秒TVC换英文，Flova × SeedAudio 1.5实测",
+    "link": "https://www.woshipm.com/ai/6506055.html",
+    "pub_date": "2026-12-06 09:47:47",
     "author": "",
-    "description": "IT之家 12 月 6 日消息，台积电首席执行官魏哲家（C.C. Wei）开玩笑说，他每一次和美国总统唐纳德 · 特朗普（Donald Trump）会面，都要在美国投资计划里再加 1,000 亿美元（IT之家注：现汇率约合 6,685.9 亿元人民币）。这番话是在当地时间 12 月 4 日台积电亚利桑那州园区的活动上说的，特朗普也出席了这场活动。特朗普在发言中称，美国将成为全球首个落地台积电 1.4 纳米芯片生产的国家。 魏哲家最新公布…",
-    "content": "IT之家 12 月 6 日消息，台积电首席执行官魏哲家（ C.C . Wei）开玩笑说，他每一次和美国总统唐纳德 · 特朗普（Donald Trump）会面，都要在美国投资计划里再加 1,000 亿美元 （IT之家注：现汇率约合 6,685.9 亿元人民币） 。这番话是在当地时间 12 月 4 日台积电亚利桑那州园区的活动上说的，特朗普也出席了这场活动。特朗普在发言中称，美国将成为全球首个落地台积电 1.4 纳米芯片生产的国家。 魏哲家最新公布的计划，让台积电承诺的美国投资总额上升至 2,650 亿美元 （现汇率约…"
+    "description": "一条 15 秒的咖啡 TVC，画面挺满意，台词却像在念稿。作者用 Flova 与 SeedAudio 1.5 先把中文对白里的情绪调出来，再沿用同一条画面和剪辑，做成英文配音版，少掉重做一遍的功夫。 《疯狂动物城》里的尼克，总带着那股爱调侃的劲儿，迪士尼的角色介绍里也用了这样的描述。我觉得，一个角色的性格，应该能从声音里听出来。 一条AI广告片做完，画面挺满意，台词却像在念稿。想调一调情绪，又担心背景声跟着变；再需要一个英文版，翻译、配…",
+    "content": "一条 15 秒的咖啡 TVC，画面挺满意，台词却像在念稿。作者用 Flova 与 SeedAudio 1.5 先把中文对白里的情绪调出来，再沿用同一条画面和剪辑，做成英文配音版，少掉重做一遍的功夫。 《疯狂动物城》里的尼克，总带着那股爱调侃的劲儿，迪士尼的角色介绍里也用了这样的描述。我觉得，一个角色的性格，应该能从声音里听出来。 一条AI广告片做完，画面挺满意，台词却像在念稿。想调一调情绪，又担心背景声跟着变；再需要一个英文版，翻译、配音和合成又得接着做。 这次我用 Flova × SeedAudio 1.5 处理…"
   },
   {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230339.html",
-    "feed_name": "钛媒体",
+    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6506053.html",
+    "feed_name": "人人都是产品经理",
     "category": "科技",
-    "title": "Edge AI Daily 早报（12月6日）",
-    "link": "https://www.tmtpost.com/8230339.html",
-    "pub_date": "2026-12-06 09:47:01",
+    "title": "突发！OpenAI、Anthropic紧急声明，内部AI或威胁全网安全，两家急锁模型",
+    "link": "https://www.woshipm.com/ai/6506053.html",
+    "pub_date": "2026-12-06 09:37:46",
     "author": "",
-    "description": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达保留调查裁量。",
-    "content": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达保留调查裁量。"
-  },
-  {
-    "id": "科技-IT 之家-https://www.ithome.com/1/037/600.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "KTC 推出“棱镜 27GT610 标准版”27 英寸显示器：2K 220Hz 超频，829 元",
-    "link": "https://www.ithome.com/1/037/600.htm",
-    "pub_date": "2026-12-06 09:40:12",
-    "author": "",
-    "description": "IT之家 12 月 6 日消息，KTC 旗下“棱镜 27GT610 标准版”27 英寸显示器现已在京东上架，该机主打 2K 220Hz，定价为 829 元，部分地区国补后低至 739 元。 京东 KTC“棱镜 27GT610 标准版”显示器 829 元点此访问 该机配备一块 2560x1440 分辨率 220Hz 超频（原生 200Hz）Fast IPS 面板，显示器 DAC 响应速度 0.5ms、GtG 响应速度 1ms，峰值亮度 4…",
-    "content": "IT之家 12 月 6 日消息，KTC 旗下“棱镜 27GT610 标准版”27 英寸显示器现已在京东上架，该机主打 2K 220Hz，定价为 829 元，部分地区国补后低至 739 元。 京东 KTC“棱镜 27GT610 标准版”显示器 829 元 点此访问 该机配备一块 2560x1440 分辨率 220Hz 超频（原生 200Hz）Fast IPS 面板，显示器 DAC 响应速度 0.5ms、GtG 响应速度 1ms，峰值亮度 400 尼特，覆盖 99% sRGB 和 94% DCI-P3 色域。 该机采用…"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8229054.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "从追问垄断到自证忠诚：六场听证里的硅谷28年",
-    "link": "https://www.tmtpost.com/8229054.html",
-    "pub_date": "2026-12-06 09:39:00",
-    "author": "",
-    "description": "一部科技权力交接史。",
-    "content": "一部科技权力交接史。"
-  },
-  {
-    "id": "科技-IT 之家-https://www.ithome.com/1/037/596.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "因收到合规通知，“B 站空降助手”开源浏览器扩展宣布下架",
-    "link": "https://www.ithome.com/1/037/596.htm",
-    "pub_date": "2026-12-06 09:30:59",
-    "author": "",
-    "description": "IT之家 12 月 6 日消息，BilibiliSponsorBlock（“B站空降助手”）项目发布公告，宣布由于收到相关合规通知，该项目的 GitHub 仓库、配套服务端及各大应用商店扩展已于 2026 年 12 月 4 日正式停止维护并下架，结束了其长达 967 天的运营周期。 公开信息显示，BilibiliSponsorBlock 是一款移植自 YouTube 知名插件 SponsorBlock 的开源浏览器扩展程序，支持 Chr…",
-    "content": "IT之家 12 月 6 日消息，BilibiliSponsorBlock（“B站空降助手”）项目发布公告，宣布由于收到相关合规通知，该项目的 GitHub 仓库、配套服务端及各大应用商店扩展已于 2026 年 12 月 4 日正式停止维护并下架，结束了其长达 967 天的运营周期。 公开信息显示，BilibiliSponsorBlock 是一款移植自 YouTube 知名插件 SponsorBlock 的开源浏览器扩展程序，支持 Chrome、Edge 和 Firefox 等主流浏览器，它能精准识别并跳过多种非正片…"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230211.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "关店潮之后：摸索三年，超市是否摸出一条新路？",
-    "link": "https://www.tmtpost.com/8230211.html",
-    "pub_date": "2026-12-06 09:25:49",
-    "author": "",
-    "description": "三年出清，超市走出低谷。这不是行情回暖，而是盈利范式换轨——从场地租金生意转向商品价值生意。会员店、硬折扣、生鲜熟食、平台店各认一种活法；复苏是结构性而非普涨。商业地产招商，须从看面积转向看商品力。",
-    "content": "三年出清，超市走出低谷。这不是行情回暖，而是盈利范式换轨——从场地租金生意转向商品价值生意。会员店、硬折扣、生鲜熟食、平台店各认一种活法；复苏是结构性而非普涨。商业地产招商，须从看面积转向看商品力。"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230254.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "短剧放慢，不是惩罚，是补考",
-    "link": "https://www.tmtpost.com/8230254.html",
-    "pub_date": "2026-12-06 09:25:44",
-    "author": "",
-    "description": "广电整治之后，短剧还是字节的天下。",
-    "content": "广电整治之后，短剧还是字节的天下。"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230262.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
-    "link": "https://www.tmtpost.com/8230262.html",
-    "pub_date": "2026-12-06 09:25:38",
-    "author": "",
-    "description": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。",
-    "content": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。"
-  },
-  {
-    "id": "科技-IT 之家-https://www.ithome.com/1/037/594.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "F1 车手汉密尔顿抨击财富分配失衡，马斯克斥其为伪君子",
-    "link": "https://www.ithome.com/1/037/594.htm",
-    "pub_date": "2026-12-06 09:17:21",
-    "author": "",
-    "description": "IT之家 12 月 6 日消息，F1 车手刘易斯 · 汉密尔顿（Lewis Hamilton）针对超级富豪的一番言论，触动了全球首富埃隆 · 马斯克（Elon Musk）。 在当地时间周四阿布扎比大奖赛赛前发布会上，汉密尔顿谈及了贫富差距、超级富豪群体。这番发言源于他此前前往埃及，和流离失所的巴勒斯坦人见面后的感触。 他说：“想到全球有超过一亿儿童无法接受教育，看不到未来的希望。还有孩子正在挨饿，而这个世界上已经出现了万亿富豪。现在亿万…",
-    "content": "IT之家 12 月 6 日消息，F1 车手刘易斯 · 汉密尔顿（Lewis Hamilton）针对超级富豪的一番言论，触动了全球首富埃隆 · 马斯克（Elon Musk）。 在当地时间周四阿布扎比大奖赛赛前发布会上，汉密尔顿谈及了贫富差距、超级富豪群体。这番发言源于他此前前往埃及，和流离失所的巴勒斯坦人见面后的感触。 他说：“想到全球有超过一亿儿童无法接受教育，看不到未来的希望。还有孩子正在挨饿，而这个世界上已经出现了万亿富豪。现在亿万富豪的数量比以往任何时候都多，钱明明足够，只是分配完全失衡。” 汉密尔顿表示，单…"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230329.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "汽车出口专列破万，铁路运车的生意变天了",
-    "link": "https://www.tmtpost.com/8230329.html",
-    "pub_date": "2026-12-06 09:14:46",
-    "author": "",
-    "description": "整车出口斜率放缓后，押注动力电池。",
-    "content": "整车出口斜率放缓后，押注动力电池。"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230341.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "船一延期，这座县级市的外贸就掉一成；船一交付，一年就涨五成",
-    "link": "https://www.tmtpost.com/8230341.html",
-    "pub_date": "2026-12-06 09:14:41",
-    "author": "",
-    "description": "一座县级市能把最重的和最轻的都造出来，这已经很难；可总装这一段的命，是跟着船期走的。",
-    "content": "一座县级市能把最重的和最轻的都造出来，这已经很难；可总装这一段的命，是跟着船期走的。"
-  },
-  {
-    "id": "科技-IT 之家-https://www.ithome.com/1/037/593.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
-    "link": "https://www.ithome.com/1/037/593.htm",
-    "pub_date": "2026-12-06 09:06:23",
-    "author": "",
-    "description": "IT之家 12 月 6 日消息，据 Business Insider 报道，当地时间本周在拉斯维加斯举办的 AI Insider 线下活动上，前 GitHub 首席执行官托马斯 · 多姆克（Thomas Dohmke）分享了一则很有意思的故事。 据IT之家了解，多姆克新创办的公司 Entire，正在打造适配 AI 时代的软件开发与管理新方式。他招入的员工里，有一名叫苏汉（Suhan）的高中生。多姆克聘用他的时候，苏汉只有 14 岁。 这…",
-    "content": "IT之家 12 月 6 日消息，据 Business Insider 报道，当地时间本周在拉斯维加斯举办的 AI Insider 线下活动上，前 GitHub 首席执行官托马斯 · 多姆克（Thomas Dohmke）分享了一则很有意思的故事。 据IT之家了解，多姆克新创办的公司 Entire，正在打造适配 AI 时代的软件开发与管理新方式。他招入的员工里，有一名叫苏汉（Suhan）的高中生。多姆克聘用他的时候，苏汉只有 14 岁。 这名少年一开始就在线上为 Entire 的项目贡献代码、和多姆克交流。他当时并没有…"
+    "description": "OpenAI 和 Anthropic 罕见联手，在官网挂出一份措辞完全一致的联合声明：两家在测试尚未发布的模型时，分别发现了保护互联网的部分密码学技术存在弱点，迁移死线一口气压到 2027 年上半年。 破天荒！ 就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份措辞完全一致的联合声明。 能让两大AI巨头暂时放下恩怨、统一口径的，究竟是什么事？ 答案，恐怕比很多人想象的还要严重。 过去几个月，两家公司在测试尚未发布的A…",
+    "content": "OpenAI 和 Anthropic 罕见联手，在官网挂出一份措辞完全一致的联合声明：两家在测试尚未发布的模型时，分别发现了保护互联网的部分密码学技术存在弱点，迁移死线一口气压到 2027 年上半年。 破天荒！ 就在刚刚，OpenAI和Anthropic罕见联手，在官网上挂出了一份 措辞完全一致的联合声明 。 能让两大AI巨头暂时放下恩怨、统一口径的，究竟是什么事？ 答案，恐怕比很多人想象的还要严重。 过去几个月，两家公司在测试尚未发布的AI模型时，分别发现了保护互联网的部分密码学技术存在弱点。 声明里最让人后背发…"
   },
   {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6505910.html",
@@ -187,17 +660,6 @@ const jsonData = [
     "content": "AI游戏、短剧、社交赛道火热，但用户留存却成难题。行业归因于玩法单一，实则症结在于控制权未交予用户。本文犀利指出，当前AI产品只是预设框架下的“填空题”，真正的突破在于开放走向，让用户共建世界，以情感羁绊取代工具性捆绑，重塑留存逻辑。 最近两年，AI游戏、AI短剧、算法社交这三个赛道同时爆发。行业里的兴奋点高度一致：AI能实时生成内容了——游戏可以实时生成剧情，短剧可以批量生产剧本，社交可以用算法精准匹配。所有人都在说同一句话：”内容生产的效率革命来了。” 但一个奇怪的现象是：这些产品用户来得快，走得也快。AI游戏…"
   },
   {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171187.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "JK罗琳跟《哈利波特》导演爆了！列出13条立场回击",
-    "link": "https://news.mydrivers.com/1/1171/1171187.htm",
-    "pub_date": "2026-12-06 09:03:53",
-    "author": "",
-    "description": "",
-    "content": "《哈利·波特》前两部电影导演克里斯·哥伦布近日再次谈及J.K.罗琳的性别观点， 称相关争议让《哈利·波特》系列的声誉受到了一定影响，直言这让自己感到心碎。 哥伦布表示，当年拍摄《哈利·波特》电影时，作品传递的是爱与包容，希望所有人都能融入其中。 但在他看来，如今围绕罗琳的争议已经改变了外界对这一系列作品的看法。他还将系列声誉形容为“略有污点”。 面对相关批评，罗琳重新发布了自己此前的一条长帖， 列出13项立场进行回应，涉及女性专属卫生间、女性体育赛事、女性囚犯权益、性侵受害者援助中心、言论自由，以及未成年人接受性别…"
-  },
-  {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/embodied/6505716.html",
     "feed_name": "人人都是产品经理",
     "category": "科技",
@@ -209,61 +671,6 @@ const jsonData = [
     "content": "DeepSeek、MiniMax、月之暗面等大模型企业密集布局具身智能，但都默契地选择从“大脑”切入，而非自研本体。本文拆解“大脑”生意的四种模式，探讨大模型公司能否用最低成本抢占机器人大脑的生态位。 近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道，MiniMax新开了具身智能方向岗位，优先面试来自特定头部具身本体厂候选人，在招岗位为具…"
   },
   {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171186.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "荣耀Power 3电池容量冲上14000mAh！续航猛兽来袭 充电宝都得靠边站",
-    "link": "https://news.mydrivers.com/1/1171/1171186.htm",
-    "pub_date": "2026-12-06 08:55:06",
-    "author": "",
-    "description": "",
-    "content": "快科技12月6日消息，作为主打超长续航的手机，荣耀Power系列自诞生以来，电池容量一代比一代大，即将登场的荣耀Power 3也不例外。 今日，博主“定焦数码”爆料， 荣耀Power 3将搭载D8550至尊版芯片，内置14000mAh超大电池。 其中，D8550至尊版预计为联发科天玑8550至尊版，目前具体规格尚未公布。 相比上一代荣耀Power 2的10080mAh电池，新机电池容量增加了3920mAh，增幅约38.9%。 如此夸张的电池容量也引发网友热议，有网友感慨：“把充电宝改成了手机？”“这还是电池吗，怎么…"
-  },
-  {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171185.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "40亿美元美国建厂引发大众宫斗！德媒：奥迪可能以退出美国为谈判筹码",
-    "link": "https://news.mydrivers.com/1/1171/1171185.htm",
-    "pub_date": "2026-12-06 08:54:16",
-    "author": "",
-    "description": "",
-    "content": "快科技12月6日消息，据The Drive援引德国《图片报》等媒体报道， 奥迪计划投资40亿美元（约合人民币266亿元）在美国佐治亚州建设汽车工厂，却在大众汽车集团内部引发了一场激烈的权力斗争。 据报道， 如果大众集团最终否决这一建厂计划，奥迪甚至可能以退出美国市场作为谈判筹码。 事情的起因是，今年10月，奥迪在美国总统特朗普出席的一场集会上宣布了美国建厂计划， 但当时该项目既未获得奥迪监事会批准，也未获得大众集团层面的批准。 据Automotive News报道，这一先斩后奏的做法引发了严重的内部冲突，也削弱了奥…"
-  },
-  {
-    "id": "科技-IT 之家-https://www.ithome.com/1/037/588.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "淘宝闪购宣布再建设 3 万个“骑士友好”社区，针对严格管理小区推出“碰一下开门”数字化留痕方案",
-    "link": "https://www.ithome.com/1/037/588.htm",
-    "pub_date": "2026-12-06 08:49:47",
-    "author": "",
-    "description": "IT之家 12 月 6 日消息，在第二十三届《中国物业管理》杂志年会上，淘宝闪购宣布将携手全国各地继续共建 3 万个“骑手友好小区”。 淘宝闪购表示，在严格管理、需要登记的小区，外卖骑手容易遇到“进门难、停车难”问题，依托数字化“碰一下开门”能力，淘宝闪购打通小区通行权限和实时外卖订单，让骑士“碰一下”即可完成登记-开门-入园，全程线上留痕，实现“3 秒进门”。 ▲ 图源淘宝闪购 同时，淘宝闪购还正在探索“机器人进小区”模式，通过楼宇配…",
-    "content": "IT之家 12 月 6 日消息，在第二十三届《中国物业管理》杂志年会上，淘宝闪购宣布将携手全国各地继续共建 3 万个“骑手友好小区”。 淘宝闪购表示，在严格管理、需要登记的小区，外卖骑手容易遇到“进门难、停车难”问题，依托数字化“碰一下开门”能力，淘宝闪购打通小区通行权限和实时外卖订单，让骑士“碰一下”即可完成登记-开门-入园，全程线上留痕，实现“3 秒进门”。 ▲ 图源淘宝闪购 同时，淘宝闪购还正在探索“机器人进小区”模式，通过楼宇配送机器人接驳，减少骑士在楼内的等待与爬楼时间；同时在部分小区规划骑士临时停放区、…"
-  },
-  {
-    "id": "科技-IT 之家-https://www.ithome.com/1/037/587.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "马航 MH370 航班搜寻今日重启，12 年仍未找到残骸",
-    "link": "https://www.ithome.com/1/037/587.htm",
-    "pub_date": "2026-12-06 08:46:14",
-    "author": "",
-    "description": "IT之家 12 月 6 日消息，据联合早报援引马来西亚媒体报道，马来西亚航空 MH370 航班失踪至今已超过 12 年，搜寻工作于当地时间周日重启。乘客和机组人员的家属们希望这次搜寻能取得成果，解开这一长期存在的谜题。 报道称，海洋勘探公司 Ocean Infinity（海洋无限）将于当地时间周日（12 月 6 日）在印度洋重新开始搜寻工作。 Nurlaila Ngah 是 MH370 航班的高级空乘人员 Wan Swaid 的妻子。她…",
-    "content": "IT之家 12 月 6 日消息，据联合早报援引马来西亚媒体报道，马来西亚航空 MH370 航班失踪至今已超过 12 年， 搜寻工作于当地时间周日重启 。乘客和机组人员的家属们希望这次搜寻能取得成果，解开这一长期存在的谜题。 报道称，海洋勘探公司 Ocean Infinity（海洋无限）将于当地时间周日（12 月 6 日）在印度洋重新开始搜寻工作。 Nurlaila Ngah 是 MH370 航班的高级空乘人员 Wan Swaid 的妻子。她收到了马来西亚航空家庭支持中心发来的邮件，通知她搜寻工作即将重新开始。 在当…"
-  },
-  {
-    "id": "科技-IT 之家-https://www.ithome.com/1/037/586.htm",
-    "feed_name": "IT 之家",
-    "category": "科技",
-    "title": "德国网络托管服务商 webgo 遭黑客网络攻击，部分域名信息、企业增值税识别号码泄露",
-    "link": "https://www.ithome.com/1/037/586.htm",
-    "pub_date": "2026-12-06 08:41:12",
-    "author": "",
-    "description": "IT之家 12 月 6 日消息，据外媒 computerbase 报道，德国网络托管服务商 webgo 发布通告，透露公司遭遇网络攻击，攻击者非法访问了公司的客户及合同管理系统，导致用户个人信息和部分财务数据面临泄露风险。 公开信息显示，webgo 总部位于德国汉堡，自 2004 年起为个人用户以及中小企业提供域名、网站空间和服务器托管服务。该公司曾于 2019 年表示，其托管的网站数量已经超过 10 万个。目前，webgo 拥有 50…",
-    "content": "IT之家 12 月 6 日消息，据外媒 computerbase 报道，德国网络托管服务商 webgo 发布通告，透露公司遭遇网络攻击，攻击者非法访问了公司的客户及合同管理系统，导致用户个人信息和部分财务数据面临泄露风险。 公开信息显示，webgo 总部位于德国汉堡，自 2004 年起为个人用户以及中小企业提供域名、网站空间和服务器托管服务。该公司曾于 2019 年表示，其托管的网站数量已经超过 10 万个。目前，webgo 拥有 50 多名员工，虽然规模不及行业大型服务商，但已是当地较为成熟的网络托管服务提供商。…"
-  },
-  {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/zhichang/6505914.html",
     "feed_name": "人人都是产品经理",
     "category": "科技",
@@ -273,28 +680,6 @@ const jsonData = [
     "author": "",
     "description": "2027届全国普通高校毕业生规模预计达1299万人，求职陪跑随之走热，收费从几百到数万元。记者聊了五位买过服务的人：有人花近 2 万拿到的内推码，网上就能免费找到。 继升学、考研之后，找工作也有了专门的“辅导班”。 11月19日，教育部公布的数据显示，2027届全国普通高校毕业生规模预计达1299万人，较上一届增加29万人，再创新高。于是，一些年轻人开始花钱请人帮自己找工作，“求职陪跑”随之走热。 所谓求职陪跑，是指由专业机构或个人教练…",
     "content": "2027届全国普通高校毕业生规模预计达1299万人，求职陪跑随之走热，收费从几百到数万元。记者聊了五位买过服务的人：有人花近 2 万拿到的内推码，网上就能免费找到。 继升学、考研之后，找工作也有了专门的“辅导班”。 11月19日，教育部公布的数据显示，2027届全国普通高校毕业生规模预计达1299万人，较上一届增加29万人，再创新高。于是，一些年轻人开始花钱请人帮自己找工作，“求职陪跑”随之走热。 所谓求职陪跑，是指由专业机构或个人教练为求职者提供阶段性或全流程的求职指导。一些机构宣传，与传统的简历修改、面试培训等…"
-  },
-  {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171184.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "马航MH370今日重启搜寻！搜寻公司签下7000万美元对赌协议：找到客机残片才可获得报酬",
-    "link": "https://news.mydrivers.com/1/1171/1171184.htm",
-    "pub_date": "2026-12-06 08:26:59",
-    "author": "",
-    "description": "",
-    "content": "快科技12月6日消息，据报道， 在马航MH370航班失踪12年后，海底勘探公司“海洋无限”（Ocean Infinity）将于今日（12月6日）再次在印度洋展开搜寻行动。 而马来西亚内阁于2024年12月批准重新搜索MH370航班，并且，马来西亚与“海洋无限”达成新的对赌协议，如果找到客机残片，马来西亚将支付“海洋无限”约7000万美元，否则马来西亚不必付钱。 马航MH370航班高级空服员旺苏艾德的妻子努莱拉透露，她已收到马航家庭支援中心发来的电子邮件，获悉搜寻工作即将重启。 她表示， 尽管客机已经失踪12年，但仍…"
-  },
-  {
-    "id": "科技-快科技-https://news.mydrivers.com/1/1171/1171183.htm",
-    "feed_name": "快科技",
-    "category": "科技",
-    "title": "无多余晶圆可分！台积电魏哲家：设备交付卡住扩产节奏",
-    "link": "https://news.mydrivers.com/1/1171/1171183.htm",
-    "pub_date": "2026-12-06 08:26:41",
-    "author": "",
-    "description": "",
-    "content": "快科技12月6日消息， 台积电董事长兼CEO魏哲家在美国亚利桑那州晶圆厂扩建活动上表示，公司目前已无额外晶圆产能可供分配。 随着客户需求持续增长，半导体制造设备供应商交付不足，正成为制约台积电进一步扩产的因素。 魏哲家在讲话中点名ASML、应用材料（Applied Materials）和泛林集团（Lam Research）三家半导体设备商，表示由于未能获得足够制造设备，台积电难以进一步提升晶圆产出。他还建议客户向设备供应商施压，而不是一味要求台积电增加供货。 此次动工的第五期项目是台积电亚利桑那州园区扩建计划的一部…"
   },
   {
     "id": "科技-爱范儿-https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -528,17 +913,6 @@ const jsonData = [
     "content": "At the same time that I've been immersed in the most realistic virtual world ever created , I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime fo…"
   },
   {
-    "id": "科技-The Verge-https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "A great new app for saving almost anything",
-    "link": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-    "pub_date": "2026-12-05 21:00:00",
-    "author": "David Pierce",
-    "description": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.…",
-    "content": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, happy Wrapped Week , and also you can read all the old editions at the Installer homepage .) This week, I've been reading about …"
-  },
-  {
     "id": "科技-Wired-https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
     "feed_name": "Wired",
     "category": "科技",
@@ -616,94 +990,6 @@ const jsonData = [
     "content": "A new study reveals a few key molecular features that allow tardigrade cells to lose all their water without getting damaged."
   },
   {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230137.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "50万人一夜爆仓！比特币跌破4.3万美元",
-    "link": "https://www.tmtpost.com/8230137.html",
-    "pub_date": "2026-12-05 18:55:48",
-    "author": "",
-    "description": "AI砸出来的坑，谁来填?",
-    "content": "AI砸出来的坑，谁来填?"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230048.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
-    "link": "https://www.tmtpost.com/8230048.html",
-    "pub_date": "2026-12-05 18:44:38",
-    "author": "",
-    "description": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。",
-    "content": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8229966.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
-    "link": "https://www.tmtpost.com/8229966.html",
-    "pub_date": "2026-12-05 18:39:16",
-    "author": "",
-    "description": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
-    "content": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230083.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？",
-    "link": "https://www.tmtpost.com/8230083.html",
-    "pub_date": "2026-12-05 18:38:37",
-    "author": "",
-    "description": "电网又要花一笔大钱了。",
-    "content": "电网又要花一笔大钱了。"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230129.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "花上万元找“求职教练”，我被坑惨了",
-    "link": "https://www.tmtpost.com/8230129.html",
-    "pub_date": "2026-12-05 18:38:34",
-    "author": "",
-    "description": "求职路上的另一笔学费。",
-    "content": "求职路上的另一笔学费。"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8229942.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "口红效应过时了？《经济学人》认为，SPA效应正在兴起",
-    "link": "https://www.tmtpost.com/8229942.html",
-    "pub_date": "2026-12-05 18:38:33",
-    "author": "",
-    "description": "SPA效应正在兴起",
-    "content": "SPA效应正在兴起"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8229993.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "云厂商和芯片厂商，开始互换身份",
-    "link": "https://www.tmtpost.com/8229993.html",
-    "pub_date": "2026-12-05 18:38:32",
-    "author": "",
-    "description": "买芯片的开始卖芯片，卖芯片的开始做算力系统。",
-    "content": "买芯片的开始卖芯片，卖芯片的开始做算力系统。"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8230030.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？",
-    "link": "https://www.tmtpost.com/8230030.html",
-    "pub_date": "2026-12-05 18:38:30",
-    "author": "",
-    "description": "卫星数量的差距，只是这场竞赛的表象。",
-    "content": "卫星数量的差距，只是这场竞赛的表象。"
-  },
-  {
     "id": "科技-Wired-https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/",
     "feed_name": "Wired",
     "category": "科技",
@@ -779,50 +1065,6 @@ const jsonData = [
     "author": "",
     "description": "《丑狐》首集上线3天播放破亿，八集加番外点赞超 200 万，创作者 30 天涨粉 34.1 万。它以志怪题材和“遇善则美、遇恶则丑”的设定切出重围，随后却陷入 AI 融脸争议——模特、化妆师、明星接连发现自己的脸出现在剧里，维权从个例变成批量。 一张并不以美取胜的“丑狐”脸，一部风格诡谲的AI短剧，首集上线3天播放破亿……《丑狐》就以这么独特的方式闯了出来。 截至目前，这部剧8集已更新完毕，加上番外点赞超过200万，也让其创作者“夜梦人…",
     "content": "《丑狐》首集上线3天播放破亿，八集加番外点赞超 200 万，创作者 30 天涨粉 34.1 万。它以志怪题材和“遇善则美、遇恶则丑”的设定切出重围，随后却陷入 AI 融脸争议——模特、化妆师、明星接连发现自己的脸出现在剧里，维权从个例变成批量。 一张并不以美取胜的“丑狐”脸，一部风格诡谲的AI短剧，首集上线3天播放破亿……《丑狐》就以这么独特的方式闯了出来。 截至目前，这部剧8集已更新完毕，加上番外点赞超过200万，也让其创作者“夜梦人”30天涨粉34.1万。 但大爆之后，《丑狐》也陷入AI融脸争议，被真人模特发文…"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8229916.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "中国汽车卖向全球，谁赚走了海运的钱？",
-    "link": "https://www.tmtpost.com/8229916.html",
-    "pub_date": "2026-12-05 16:52:04",
-    "author": "",
-    "description": "中国船东的下一课，是在海外找货",
-    "content": "中国船东的下一课，是在海外找货"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8229920.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "人形机器人正在逃离替代窄门",
-    "link": "https://www.tmtpost.com/8229920.html",
-    "pub_date": "2026-12-05 16:52:02",
-    "author": "",
-    "description": "算不平替代账，游乐设施或成新解",
-    "content": "算不平替代账，游乐设施或成新解"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8229888.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "AI 是水电，但修路的人不赚钱",
-    "link": "https://www.tmtpost.com/8229888.html",
-    "pub_date": "2026-12-05 16:38:55",
-    "author": "",
-    "description": "48.5% 的企业说，AI 项目回报低于预期。",
-    "content": "48.5% 的企业说，AI 项目回报低于预期。"
-  },
-  {
-    "id": "科技-钛媒体-https://www.tmtpost.com/8229798.html",
-    "feed_name": "钛媒体",
-    "category": "科技",
-    "title": "当年被嫌弃的QQ音乐三巨头，现在成了演唱会印钞机",
-    "link": "https://www.tmtpost.com/8229798.html",
-    "pub_date": "2026-12-05 16:38:53",
-    "author": "",
-    "description": "这背后既有一代人的成长，也有中国互联网音乐商业模式的变迁，更有一种长期被内容产业低估的商业价值：用户的情感资产，可以跨越十几年，在另一个消费场景中集中兑现。",
-    "content": "这背后既有一代人的成长，也有中国互联网音乐商业模式的变迁，更有一种长期被内容产业低估的商业价值：用户的情感资产，可以跨越十几年，在另一个消费场景中集中兑现。"
   },
   {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6505892.html",
@@ -1078,17 +1320,6 @@ const jsonData = [
     "content": "Granola 完成 1.25 亿美元 C 轮融资，估值 15 亿美元，七个月里来自 AI 搜索的新增活跃用户涨了 46 倍；比利时的 Tally 没融过资，10 个人做到年收入 600 万美元，43% 的新用户由 ChatGPT、Claude 推荐而来。 你有没有发现，这两年自己找软件的习惯已经变了？以前想找一个好用的会议记录工具或者表单工具，多半是打开搜索引擎，输入两个关键词，再点开七八篇测评文章慢慢对比。现在很多人干脆直接问 ChatGPT、Claude 或者 Perplexity，把自己的预算、团队人数、平…"
   },
   {
-    "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6505621.html",
-    "feed_name": "人人都是产品经理",
-    "category": "科技",
-    "title": "黑五，第一次来了AI顾客",
-    "link": "https://www.woshipm.com/ai/6505621.html",
-    "pub_date": "2026-12-05 10:42:57",
-    "author": "",
-    "description": "这大概是Agent第一次成规模地参与黑五：沃尔玛向Muse开放购物，塔吉特、艾伯森接入Gemini，Stripe钱包的智能体支付额单日创下纪录。同一天美国实体店客流下降2.9%，线上销售额增长11%。 今年感恩节购物大促“黑色星期五”（下称“黑五”），计划购入新雪板的孙佳（化名）没有先去逛店。他给Muse发去一条商品链接，下达了“全网比价”的指令，几家美国户外用品店的报价很快被摆进了同一个对话框。经过几轮比对选定店铺后，孙佳去户外用品网…",
-    "content": "这大概是Agent第一次成规模地参与黑五：沃尔玛向Muse开放购物，塔吉特、艾伯森接入Gemini，Stripe钱包的智能体支付额单日创下纪录。同一天美国实体店客流下降2.9%，线上销售额增长11%。 今年感恩节购物大促“黑色星期五”（下称“黑五”），计划购入新雪板的孙佳（化名）没有先去逛店。他给Muse发去一条商品链接，下达了“全网比价”的指令，几家美国户外用品店的报价很快被摆进了同一个对话框。经过几轮比对选定店铺后，孙佳去户外用品网站Backcountry自己付了款。 往年黑五，商家招待的是门口排队的人和守着网…"
-  },
-  {
     "id": "科技-人人都是产品经理-https://www.woshipm.com/ai/6505557.html",
     "feed_name": "人人都是产品经理",
     "category": "科技",
@@ -1208,17 +1439,6 @@ const jsonData = [
     "author": "",
     "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
     "content": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
-  },
-  {
-    "id": "科技-The Verge-https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-    "feed_name": "The Verge",
-    "category": "科技",
-    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-    "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-    "pub_date": "2026-12-05 07:32:35",
-    "author": "Sean Hollister",
-    "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do …",
-    "content": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On …"
   },
   {
     "id": "科技-Ars Technica-https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
@@ -1538,226 +1758,6 @@ const jsonData = [
     "author": "",
     "description": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
     "content": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
-    "link": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
-    "pub_date": "2026-12-04 19:36:00",
-    "author": "",
-    "description": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
-    "content": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "AI Kids Toys Are Close to Extinction This Christmas",
-    "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-    "pub_date": "2026-12-04 19:00:00",
-    "author": "",
-    "description": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-    "content": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left."
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
-    "link": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
-    "pub_date": "2026-12-04 19:00:00",
-    "author": "",
-    "description": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers.",
-    "content": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers."
-  },
-  {
-    "id": "科技-雷峰网-https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html",
-    "feed_name": "雷峰网",
-    "category": "科技",
-    "title": "AI Coding狂飙，离企业生产力还有多远？",
-    "link": "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html",
-    "pub_date": "2026-12-04 18:43:00",
-    "author": "",
-    "description": "导语：从QBot到AgentCore，阿里云给出了自己的解法。 “30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。” 在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Cod…",
-    "content": "导语：从QBot到AgentCore，阿里云给出了自己的解法。 “30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。” 在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Coding可突破人力7×24小时工作上限、快速生成高复杂度代码、打破全栈工程师能力限…"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-    "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-    "pub_date": "2026-12-04 18:30:00",
-    "author": "",
-    "description": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-    "content": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans."
-  },
-  {
-    "id": "科技-Solidot-https://www.solidot.org/story?sid=86078",
-    "feed_name": "Solidot",
-    "category": "科技",
-    "title": "世界最大野生动物通道在加州启用",
-    "link": "https://www.solidot.org/story?sid=86078",
-    "pub_date": "2026-12-04 18:17:02",
-    "author": "",
-    "description": "世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日均车流量约 30 万辆，经常发生与野生动物相关的车祸。这条耗资 1.14 亿美元的 Wallis Annenberg 野生动物通道全长 380 米，横跨两条公路，旨在保护面临威胁的美洲狮，使其免受与汽车发生碰撞的伤害，防止因栖息地割裂导致的基因隔离——基因隔离可能最终导致该物种在…",
-    "content": "世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日均车流量约 30 万辆，经常发生与野生动物相关的车祸。这条耗资 1.14 亿美元的 Wallis Annenberg 野生动物通道全长 380 米，横跨两条公路，旨在保护面临威胁的美洲狮，使其免受与汽车发生碰撞的伤害，防止因栖息地割裂导致的基因隔离——基因隔离可能最终导致该物种在当地灭绝。野生动物通道以已故慈善家 Wallis Annenberg 的名字命名…"
-  },
-  {
-    "id": "科技-InfoQ 中文-https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr",
-    "feed_name": "InfoQ 中文",
-    "category": "科技",
-    "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-    "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr",
-    "pub_date": "2026-12-04 18:11:04",
-    "author": "",
-    "description": "作者 | 飞野 编辑 | 四月 前 OpenAI 核心研究员，把外界对前沿实验室最好奇的机密摊在了台面上。他透露OpenAI 和 Anthropic 没有“黑魔法”，模型底层架构其实离开源头部没差多少（如 Kimi K3）。还谈及实验室内部的混乱程度，研发讨论全在聊天软件 Slack 上，员工也总在 X 和会议上泄密。 11 月 30 日早，播客节目 Sabrina Halper Show 放出了一段 70 分钟的对谈。嘉宾是 23 岁…",
-    "content": "作者 | 飞野 编辑 | 四月 前 OpenAI 核心研究员，把外界对前沿实验室最好奇的机密摊在了台面上。他透露OpenAI 和 Anthropic 没有“黑魔法”，模型底层架构其实离开源头部没差多少（如 Kimi K3）。还谈及实验室内部的混乱程度，研发讨论全在聊天软件 Slack 上，员工也总在 X 和会议上泄密。 11 月 30 日早，播客节目 Sabrina Halper Show 放出了一段 70 分钟的对谈。嘉宾是 23 岁的前 OpenAI 核心研究员 Will DePue。他 20 岁入职 Open…"
-  },
-  {
-    "id": "科技-Wired-https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
-    "feed_name": "Wired",
-    "category": "科技",
-    "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
-    "link": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
-    "pub_date": "2026-12-04 18:00:00",
-    "author": "",
-    "description": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
-    "content": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour."
-  },
-  {
-    "id": "科技-MIT Technology Review-https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-    "feed_name": "MIT Technology Review",
-    "category": "科技",
-    "title": "Here’s how AI is hijacking the drug industry from the inside",
-    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-    "pub_date": "2026-12-04 18:00:00",
-    "author": "",
-    "description": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in …",
-    "content": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems …"
-  },
-  {
-    "id": "科技-MIT Technology Review-https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-    "feed_name": "MIT Technology Review",
-    "category": "科技",
-    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-    "pub_date": "2026-12-04 18:00:00",
-    "author": "",
-    "description": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for …",
-    "content": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propul…"
-  },
-  {
-    "id": "科技-雷峰网-https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html",
-    "feed_name": "雷峰网",
-    "category": "科技",
-    "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
-    "link": "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html",
-    "pub_date": "2026-12-04 17:35:00",
-    "author": "",
-    "description": "导语：模型进入实验室的速度，正在追上它进入办公室的速度。 模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨周蕾 编辑丨岑峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作。入选者将获得包括阶跃专属模型 API 额度、阶跃开放生态合作资源、前沿能力优先内测等一系列资源支持，目前，…",
-    "content": "导语：模型进入实验室的速度，正在追上它进入办公室的速度。 模型进入实验室的速度，正在追上它进入办公室的速度。 &nbsp; &nbsp; 作者丨 周蕾 &nbsp; &nbsp; 编辑丨岑 峰 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &n…"
-  },
-  {
-    "id": "科技-Solidot-https://www.solidot.org/story?sid=86077",
-    "feed_name": "Solidot",
-    "category": "科技",
-    "title": "亚马逊限制销售 AI 玩具",
-    "link": "https://www.solidot.org/story?sid=86077",
-    "pub_date": "2026-12-04 17:31:26",
-    "author": "",
-    "description": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许对儿童的活动、限制及内容进行管控的家长控制功能，以及允许家长审核和删除其子女个人数据的功能。亚马逊表示新政策适用于面向 14 岁以下儿童、利…",
-    "content": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许对儿童的活动、限制及内容进行管控的家长控制功能，以及允许家长审核和删除其子女个人数据的功能。亚马逊表示新政策适用于面向 14 岁以下儿童、利用生成式 AI 根据儿童的语音、文字、绘画、照片或手势，生成全新的、非重复性响应…"
-  },
-  {
-    "id": "科技-InfoQ 中文-https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm",
-    "feed_name": "InfoQ 中文",
-    "category": "科技",
-    "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-    "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm",
-    "pub_date": "2026-12-04 17:21:24",
-    "author": "",
-    "description": "当 AI Agent 开始进入企业的研发、运维和安全流程，一个新的问题逐渐浮现：系统运行正常，不代表 Agent 完成了正确的任务；工具调用没有报错，也不意味着最终结果符合业务预期。 传统可观测平台主要关注指标、日志、调用链和资源状态，帮助工程师回答系统是否在线、服务是否稳定、故障发生在哪里。但对于一个需要理解业务、调用工具并连续执行任务的 Agent 来说，这些信息还不够。企业还需要知道它是否理解了业务规则、为什么选择某个工具、执行过…",
-    "content": "当 AI Agent 开始进入企业的研发、运维和安全流程，一个新的问题逐渐浮现：系统运行正常，不代表 Agent 完成了正确的任务；工具调用没有报错，也不意味着最终结果符合业务预期。 传统可观测平台主要关注指标、日志、调用链和资源状态，帮助工程师回答系统是否在线、服务是否稳定、故障发生在哪里。但对于一个需要理解业务、调用工具并连续执行任务的 Agent 来说，这些信息还不够。企业还需要知道它是否理解了业务规则、为什么选择某个工具、执行过程中发生了什么，以及最终结果是否可信。 这意味着，可观测平台正在面对一次角色变化…"
-  },
-  {
-    "id": "科技-果壳网 / 科学人-https://www.guokr.com/article/470869/",
-    "feed_name": "果壳网 / 科学人",
-    "category": "科技",
-    "title": "AI攻破加密算法?我们的账号密码，真的要“裸奔”了吗?",
-    "link": "https://www.guokr.com/article/470869/",
-    "pub_date": "2026-12-04 17:15:06",
-    "author": "",
-    "description": "互联网“隐形门锁”正面临危机丨Gemini生成 你每天在微信上发消息，在商场里扫码支付，在线上下单付款。这些数据在网上传来传去，全靠一把看不见的锁护着。 上个月底，网上开始疯传：这把锁，被AI撬开了。 传言说，某家顶尖AI公司已经破解了RSA-2048。这是网上支付背后最常用的加密算法之一，用普通计算机根本破解不了。马斯克跟帖说，他从好几个人那儿听到了同样的说法。德国政府的网络安全机构公开表态，专家正在加紧核查。 要是只有传言，这事也就…",
-    "content": "互联网“隐形门锁”正面临危机丨Gemini生成 你每天在微信上发消息，在商场里扫码支付，在线上下单付款。这些数据在网上传来传去，全靠一把看不见的锁护着。 上个月底， 网上开始疯传：这把锁，被AI撬开了。 传言说，某家顶尖AI公司已经破解了RSA-2048。这是网上支付背后最常用的加密算法之一，用普通计算机根本破解不了。马斯克跟帖说，他从好几个人那儿听到了同样的说法。德国政府的网络安全机构公开表态，专家正在加紧核查。 要是只有传言，这事也就过去了。 美国国家安全局12月2日发布的声明，要求相关部门“立即加速”换掉现在…"
-  },
-  {
-    "id": "科技-TechCrunch-https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-    "feed_name": "TechCrunch",
-    "category": "科技",
-    "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-    "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-    "pub_date": "2026-12-04 16:50:43",
-    "author": "",
-    "description": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-    "content": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow."
-  },
-  {
-    "id": "科技-爱范儿-https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
-    "feed_name": "爱范儿",
-    "category": "科技",
-    "title": "AI 已经能「开盒」所有人",
-    "link": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
-    "pub_date": "2026-12-04 16:48:03",
-    "author": "",
-    "description": "AI 已经不知不觉中，改变了人类社会里太多的规则 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "content": "AI 已经不知不觉中，改变了人类社会里太多的规则 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。"
-  },
-  {
-    "id": "科技-雷峰网-https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html",
-    "feed_name": "雷峰网",
-    "category": "科技",
-    "title": "首批嘉宾公布：GAIR 全球人工智能与机器人大会",
-    "link": "https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html",
-    "pub_date": "2026-12-04 16:45:00",
-    "author": "",
-    "description": "导语：十年 AI 山与海，他们一直都在。 2016 年，AlphaGo 落下第 37 手“神之一手”，深度神经网络从默默蓄力的实验室走向公众视野，也宣告了一个十年的开端。 而这条脉络背后的土壤离不开一群人的默默耕耘：图灵奖得主姚期智以“姚班”“智班”为中国 AI 培养了一代中坚力量，杨士强、俞勇们则以学科带头人与学术布道者的身份……在人才与生态层面为这场浪潮蓄好了水位。 这十年间，AI 从“下赢一盘棋”走到“看懂一张图”，从“说出一段话…",
-    "content": "导语：十年 AI 山与海，他们一直都在。&nbsp; 2016 年，AlphaGo 落下第 37 手“神之一手”，深度神经网络从默默蓄力的实验室走向公众视野，也宣告了一个十年的开端。 而这条脉络背后的土壤离不开一群人的默默耕耘：图灵奖得主姚期智以“姚班”“智班”为中国 AI 培养了一代中坚力量，杨士强、俞勇们则以学科带头人与学术布道者的身份……在人才与生态层面为这场浪潮蓄好了水位。 这十年间，AI 从“下赢一盘棋”走到“看懂一张图”，从“说出一段话”走到“迈出一步、想出一个世界”，其间拥有狂热与幻灭的几次轮回，有寒…"
-  },
-  {
-    "id": "科技-Solidot-https://www.solidot.org/story?sid=86076",
-    "feed_name": "Solidot",
-    "category": "科技",
-    "title": "Mastodon 5.0 释出",
-    "link": "https://www.solidot.org/story?sid=86076",
-    "pub_date": "2026-12-04 16:26:55",
-    "author": "",
-    "description": "去中心化联邦宇宙微博客平台 Mastodon 释出了 v5.0 版本。主要变化包括：UI 调整，核心功能更容易找到，发布器以居中弹窗的形式展现；内容审核工具转移到单一页面；性能修正，在删除账号时减少向其它服务器发送的通知数量；用户可在侧边栏创建自定义信息流，能在不同信息流之间进行切换；侧边栏支持收起，等等。",
-    "content": "去中心化联邦宇宙微博客平台 Mastodon 释出了 v5.0 版本。主要变化包括：UI 调整，核心功能更容易找到，发布器以居中弹窗的形式展现；内容审核工具转移到单一页面；性能修正，在删除账号时减少向其它服务器发送的通知数量；用户可在侧边栏创建自定义信息流，能在不同信息流之间进行切换；侧边栏支持收起，等等。"
-  },
-  {
-    "id": "科技-InfoQ 中文-https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw",
-    "feed_name": "InfoQ 中文",
-    "category": "科技",
-    "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-    "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw",
-    "pub_date": "2026-12-04 16:16:12",
-    "author": "",
-    "description": "百度智能云词元所平台上，DeepSeek-V4.1-Flash 同时有 5 家供应商提供调用服务，价格、首 Token 延迟、吞吐等各不相同。 这对于开发者而言并非新鲜事。选择 DeepSeek、Qwen 还是 GLM 只是第一步，接下来困扰开发者的是需要判断：同一家模型，不同供应商提供的服务究竟有什么区别？价格更低的那一家，是否真的能提供相同的模型能力、推理速度和服务稳定性？ 这并不是假设性问题，海外模型聚合平台 OpenRouter…",
-    "content": "百度智能云词元所平台上，DeepSeek-V4.1-Flash 同时有 5 家供应商提供调用服务，价格、首 Token 延迟、吞吐等各不相同。 这对于开发者而言并非新鲜事。选择 DeepSeek、Qwen 还是 GLM 只是第一步，接下来困扰开发者的是需要判断：同一家模型，不同供应商提供的服务究竟有什么区别？价格更低的那一家，是否真的能提供相同的模型能力、推理速度和服务稳定性？ 这并不是假设性问题，海外模型聚合平台 OpenRouter 此前就出现过类似争议。 今年 9 月，开发者 Mo Moustafa 对 Op…"
-  },
-  {
-    "id": "科技-果壳网 / 科学人-https://www.guokr.com/article/470868/",
-    "feed_name": "果壳网 / 科学人",
-    "category": "科技",
-    "title": "AI无畏「芯」程 ，麦芒50新品正式发布",
-    "link": "https://www.guokr.com/article/470868/",
-    "pub_date": "2026-12-04 16:15:04",
-    "author": "",
-    "description": "12月3日，中国电信正式发布新一代麦芒AI手机——麦芒50，本代产品为中国电信联手华为打造的首款全面搭载麒麟芯片、HarmonyOS 7操作系统、星辰大模型的麦芒AI手机。麦芒50以“AI 无畏「芯」程”为口号，延续麦芒品牌在续航、耐用上的优势，聚焦AI通话防诈场景需求，搭配8800mAh巨鲸大电池[1]、双五星耐摔[2]与鸿蒙智慧通信，成为广大奋斗者坚实可靠的智慧伙伴，与用户一同无畏生长。 AI防诈升级：星辰防诈，守护每一次通话 面对…",
-    "content": "12月3日，中国电信正式发布新一代麦芒AI手机——麦芒50，本代产品为中国电信联手华为打造的首款全面搭载麒麟芯片、HarmonyOS 7操作系统、星辰大模型的麦芒AI手机。麦芒50以“AI 无畏「芯」程”为口号，延续麦芒品牌在续航、耐用上的优势，聚焦AI通话防诈场景需求，搭配8800mAh巨鲸大电池[1]、双五星耐摔[2]与鸿蒙智慧通信，成为广大奋斗者坚实可靠的智慧伙伴，与用户一同无畏生长。 AI防诈升级：星辰防诈，守护每一次通话 面对花样翻新的网络诈骗，麦芒50搭载系统级AI通话防诈功能——星辰防诈。星辰防诈功能…"
   }
 ];
 
