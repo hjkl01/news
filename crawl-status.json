@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-07T03:58:01.005Z",
-  "ended_at": "2026-12-07T03:58:01.294Z",
-  "duration_ms": 289,
+  "started_at": "2026-12-07T17:59:33.293Z",
+  "ended_at": "2026-12-07T17:59:33.546Z",
+  "duration_ms": 253,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -17,16 +17,22 @@
   "summary": {
     "total_sources": 62,
     "fetched_sources": 0,
-    "cache_hit_sources": 61,
-    "failed_sources": 1,
-    "circuit_open_sources": 1,
+    "cache_hit_sources": 60,
+    "failed_sources": 2,
+    "circuit_open_sources": 2,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1664,
-    "total_items_after_retention": 1454,
+    "total_items_after_dedupe": 1609,
+    "total_items_after_retention": 1397,
     "build_blocked": false
   },
   "critical_failures": [],
   "failures": [
+    {
+      "title": "求是网",
+      "url": "https://plink.anyfeeder.com/qstheory",
+      "reason": "The operation was aborted.",
+      "skippedByCircuit": true
+    },
     {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
@@ -35,6 +41,11 @@
     }
   ],
   "circuit_open": [
+    {
+      "title": "求是网",
+      "url": "https://plink.anyfeeder.com/qstheory",
+      "reason": "The operation was aborted."
+    },
     {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
