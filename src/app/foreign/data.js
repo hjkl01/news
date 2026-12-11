@@ -1,5 +1,489 @@
 const jsonData = [
   {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 19:40:39",
+    "author": "",
+    "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+    "content": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
+    "pub_date": "2026-12-11 19:39:40",
+    "author": "",
+    "description": "McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence \"American Pie.\"",
+    "content": "McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence \"American Pie.\""
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 19:15:53",
+    "author": "",
+    "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+    "content": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq702yd3896yo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+    "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 18:07:58",
+    "author": "",
+    "description": "Getty Images / Meta今年9月起在多个国家、地区陆续推出人工智能代理Muse。 美国科技公司Meta近日于香港、台湾推出名为“Muse”的人工智能代理（AI agent），迅速登上两地的苹果App Store免费应用程式排行榜首位。 有别于只会“问答”的聊天机器人，人工智能代理能协助用户“办事”，自动处理格价、订票、电邮等生活事务。但科技专家警告，免费的应用背后有代价，大量个人资料或会被科技公司利用。 “你觉得Meta和…",
+    "content": "Getty Images / Meta今年9月起在多个国家、地区陆续推出人工智能代理Muse。 美国科技公司Meta近日于香港、台湾推出名为“Muse”的人工智能代理（AI agent），迅速登上两地的苹果App Store免费应用程式排行榜首位。 有别于只会“问答”的聊天机器人，人工智能代理能协助用户“办事”，自动处理格价、订票、电邮等生活事务。但科技专家警告，免费的应用背后有代价，大量个人资料或会被科技公司利用。 “你觉得Meta和Muse会做慈善吗？大家要醒一醒，不要只顾着使用，你使用会贡献很多资料。”香港软…"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
+    "pub_date": "2026-12-11 18:01:00",
+    "author": "",
+    "description": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more.",
+    "content": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Can the lessons of 1929 help us avert another economic crisis?",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+    "pub_date": "2026-12-11 18:00:00",
+    "author": "",
+    "description": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
+    "content": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Federal THC ban is a buzzkill for customers and businesses",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+    "pub_date": "2026-12-11 18:00:00",
+    "author": "",
+    "description": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
+    "content": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Trump administration turns to AI to screen civil rights complaints",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+    "pub_date": "2026-12-11 18:00:00",
+    "author": "",
+    "description": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.",
+    "content": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
+    "pub_date": "2026-12-11 18:00:00",
+    "author": "",
+    "description": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion.",
+    "content": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
+    "link": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
+    "pub_date": "2026-12-11 18:00:00",
+    "author": "",
+    "description": "Plus: AOC, John Wayne, a black sheep and a press secretary!",
+    "content": "Plus: AOC, John Wayne, a black sheep and a press secretary!"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+    "pub_date": "2026-12-11 18:00:00",
+    "author": "",
+    "description": "The government will run out of funding at the end of the day on Friday if the Senate fails to pass a funding measure approved by the House earlier this week.",
+    "content": "The government will run out of funding at the end of the day on Friday if the Senate fails to pass a funding measure approved by the House earlier this week."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Hundreds of immigrants join in detention center hunger strikes",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
+    "pub_date": "2026-12-11 18:00:00",
+    "author": "",
+    "description": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists.",
+    "content": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+    "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 17:45:23",
+    "author": "",
+    "description": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+    "content": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6068022/a-kansas-mayor-detained-by-ice-faces-fears-of-deportation",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "A Kansas mayor detained by ICE faces fears of deportation",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6068022/a-kansas-mayor-detained-by-ice-faces-fears-of-deportation",
+    "pub_date": "2026-12-11 17:40:42",
+    "author": "",
+    "description": "Joe Ceballos was mayor of Coldwater, Kansas, until the state charged him with voter fraud. He was later detained by ICE and now fears deportation. He spoke to his friend for StoryCorps.",
+    "content": "Joe Ceballos was mayor of Coldwater, Kansas, until the state charged him with voter fraud. He was later detained by ICE and now fears deportation. He spoke to his friend for StoryCorps."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
+    "link": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 17:01:26",
+    "author": "",
+    "description": "Andrew CABALLERO-REYNOLDS / AFP via Getty Images 加班到晚上9点后，花店早已关门，洸希只好转到超市。他买了白菊花与雏菊相衬的花束，前往东京马喰町站外献花，悼念一名19岁的日本女大学生。 “希望这个女孩在天堂，会有阳光这样的一个陪伴。”住在东京的中国人洸希对BBC中文说。 看到新闻的那刻，洸希感到不可思议，而得知嫌疑人为中国籍时，他不禁想：“居然又出现了一个很敏感的三个字，就是‘中国籍’那三…",
+    "content": "Andrew CABALLERO-REYNOLDS / AFP via Getty Images 加班到晚上9点后，花店早已关门，洸希只好转到超市。他买了白菊花与雏菊相衬的花束，前往东京马喰町站外献花，悼念一名19岁的日本女大学生。 “希望这个女孩在天堂，会有阳光这样的一个陪伴。”住在东京的中国人洸希对BBC中文说。 看到新闻的那刻，洸希感到不可思议，而得知嫌疑人为中国籍时，他不禁想：“居然又出现了一个很敏感的三个字，就是‘中国籍’那三个字。” 上周一（11月30）傍晚，一名中国籍留学生在东京马喰町站，把女大学生簗…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+    "link": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 16:58:59",
+    "author": "",
+    "description": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+    "content": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Eritreans flee to the mountains as military call-up intensifies",
+    "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 16:02:42",
+    "author": "",
+    "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+    "content": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "奧斯威辛倖存者吉內特·科林卡逝世 終年101歲",
+    "link": "https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 15:32:21",
+    "author": "",
+    "description": "AFP via Getty Images 吉内特·科林卡（Ginette Kolinka） 是奥斯威辛－比克瑙（Auschwitz-Birkenau）集中营最后几位幸存者之一，终年101岁。 法国总统埃马纽埃尔·马克龙（Emmanuel Macron）在其死讯于周三公布后，在社交媒体上表示：“她是跨越一个世纪的良知。”当局未有公布死因。 马克龙在悼词中表示：“记忆守护者的见证永存，尽在一笑之间。” 他又补充说：“谨代表所有受您感召而良知…",
+    "content": "AFP via Getty Images 吉内特·科林卡（Ginette Kolinka） 是奥斯威辛－比克瑙（Auschwitz-Birkenau）集中营最后几位幸存者之一，终年101岁。 法国总统埃马纽埃尔·马克龙（Emmanuel Macron）在其死讯于周三公布后，在社交媒体上表示：“她是跨越一个世纪的良知。”当局未有公布死因。 马克龙在悼词中表示：“记忆守护者的见证永存，尽在一笑之间。” 他又补充说：“谨代表所有受您感召而良知觉醒的人，以及未来无数的后来者，向您致谢，夫人。” 科林卡原名吉内特·谢尔卡斯基…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+    "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 15:30:32",
+    "author": "",
+    "description": "Getty Images 中共中央经济工作会议12月9日至10日在北京举行。这场每年岁末召开的高层会议，是观察中国来年经济政策基调的重要窗口。今年的会后通稿中，“就业”出现12次，被提到了前所未有的高度。 外界惯于从通稿的字里行间，揣测中国经济在2027年面临的挑战以及北京的应对之策。专家们普遍相信，明年的国内生产总值（GDP）增长目标、赤字率等关键指标已在党内达成一致，但按惯例，要到明年3月的全国“两会”才会正式公布。 这次会议还有三…",
+    "content": "Getty Images 中共中央经济工作会议12月9日至10日在北京举行。这场每年岁末召开的高层会议，是观察中国来年经济政策基调的重要窗口。今年的会后通稿中，“就业”出现12次，被提到了前所未有的高度。 外界惯于从通稿的字里行间，揣测中国经济在2027年面临的挑战以及北京的应对之策。专家们普遍相信，明年的国内生产总值（GDP）增长目标、赤字率等关键指标已在党内达成一致，但按惯例，要到明年3月的全国“两会”才会正式公布。 这次会议还有三个特殊背景：一是中美竞争持续但总体稳定，人工智能（artificial inte…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "艾森科特成為以色列新總理，將如何改變這個國家？",
+    "link": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 14:50:50",
+    "author": "",
+    "description": "Reuters / 以色列前军方首长将领导以色列史上最多元化的执政联盟。 庆祝活动甚至在投票结果出炉前，便已在特拉维夫展开。这是一个以色列部分民众梦寐以求、另一部分民众则深感忧虑的时刻。 加迪·艾森科特（Gadi Eisenkot）仅以八票之差，将本雅明·内塔尼亚胡（Benjamin Netanyahu）赶下台。艾森科特在竞选期间曾形容内塔尼亚胡是“反领袖”（anti-leader）。 艾森科特的新执政联盟由背景各异的政党组成，包括世俗…",
+    "content": "Reuters / 以色列前军方首长将领导以色列史上最多元化的执政联盟。 庆祝活动甚至在投票结果出炉前，便已在特拉维夫展开。这是一个以色列部分民众梦寐以求、另一部分民众则深感忧虑的时刻。 加迪·艾森科特（Gadi Eisenkot）仅以八票之差，将本雅明·内塔尼亚胡（Benjamin Netanyahu）赶下台。艾森科特在竞选期间曾形容内塔尼亚胡是“反领袖”（anti-leader）。 艾森科特的新执政联盟由背景各异的政党组成，包括世俗派与极端正统派、左倾、中间派及右翼政党；这是一个由犹太政党组成的少数派政府，并获…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261211/biden-amtrak-train/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "在美铁列车上偶遇拜登",
+    "link": "https://cn.nytimes.com/usa/20261211/biden-amtrak-train/dual",
+    "pub_date": "2026-12-11 14:36:04",
+    "author": "",
+    "description": "SHAWN McCREESH2026年12月11日 It was shortly after noon on Thursday and I was on an Amtrak train headed for Washington. 那是周四中午刚过，我正坐在一列开往华盛顿的美铁列车上。 I got an aisle seat at one of those little folding tables around which four …",
+    "content": "SHAWN McCREESH 2026年12月11日 It was shortly after noon on Thursday and I was on an Amtrak train headed for Washington. 那是周四中午刚过，我正坐在一列开往华盛顿的美铁列车上。 I got an aisle seat at one of those little folding tables around which four people sit facing each other, trying no…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+    "link": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 14:30:47",
+    "author": "",
+    "description": "Reuters / 梁杰财案引发亚裔群体对纽约市当局的不满。 美国总统特朗普（Donald Trump；川普）表示，他日前就中国移民厨师梁杰财（Jacky Liang Jie Cai）遇袭身亡事件与中国国家主席习近平通话。 与此同时，纽约市长佐兰·曼达尼（Zohran Mamdani；马姆达尼）据称在闭门会晤美国亚裔社群领袖时，就梁杰财命案发生后回应过慢致歉。 11月25日，42岁中国籍厨师梁杰财在纽约地铁列车及其后的月台上遭三名年轻人…",
+    "content": "Reuters / 梁杰财案引发亚裔群体对纽约市当局的不满。 美国总统特朗普（Donald Trump；川普）表示，他日前就中国移民厨师梁杰财（Jacky Liang Jie Cai）遇袭身亡事件与中国国家主席习近平通话。 与此同时，纽约市长佐兰·曼达尼（Zohran Mamdani；马姆达尼）据称在闭门会晤美国亚裔社群领袖时，就梁杰财命案发生后回应过慢致歉。 11月25日，42岁中国籍厨师梁杰财在纽约地铁列车及其后的月台上遭三名年轻人袭击，其中包括一名案发时12岁的男童。他于数日后伤重不治。 特朗普周四（12月1…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Cubans' mental health at breaking point as US blockade bites",
+    "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 14:03:06",
+    "author": "",
+    "description": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+    "content": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261211/shen-yun-investigation-federal-raid/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "美国联邦执法部门搜查神韵艺术团纽约总部",
+    "link": "https://cn.nytimes.com/usa/20261211/shen-yun-investigation-federal-raid/dual",
+    "pub_date": "2026-12-11 13:36:04",
+    "author": "",
+    "description": "MICHAEL ROTHFELD, NICOLE HONG, LUIS FERRÉ-SADURNÍ, WILLIAM K. RASHBAUM, HAMED ALEAZIZ2026年12月11日著名舞蹈团体神韵艺术团位于纽约州北部的总部遭到联邦当局搜查。 Julie Jacobson/Associated Press Federal authorities on Wednesday searched the upstate New Yor…",
+    "content": "MICHAEL ROTHFELD, NICOLE HONG, LUIS FERRÉ-SADURNÍ, WILLIAM K. RASHBAUM, HAMED ALEAZIZ 2026年12月11日 著名舞蹈团体神韵艺术团位于纽约州北部的总部遭到联邦当局搜查。 Julie Jacobson/Associated Press Federal authorities on Wednesday searched the upstate New York headquarters of Shen Yun Performing …"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261211/nvidia-europe-asml-us/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "英伟达丑闻搅动国际局势，欧洲重新调整与中美关系",
+    "link": "https://cn.nytimes.com/business/20261211/nvidia-europe-asml-us/dual",
+    "pub_date": "2026-12-11 13:06:04",
+    "author": "",
+    "description": "PATRICIA COHEN2026年12月11日随着英伟达间谍丑闻加剧各方的猜疑，欧洲正在重新调整与北京和华盛顿的关系。 Stephanie Lecocq/Reuters Europe has for years been caught in the middle of the fierce rivalry between the United States and China for economic and technologic…",
+    "content": "PATRICIA COHEN 2026年12月11日 随着英伟达间谍丑闻加剧各方的猜疑，欧洲正在重新调整与北京和华盛顿的关系。 Stephanie Lecocq/Reuters Europe has for years been caught in the middle of the fierce rivalry between the United States and China for economic and technological supremacy. 多年来，欧洲一直夹在美中争夺经济与技术霸权的激烈…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Africa's $10bn startup boom in question as firms close shop",
+    "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 12:57:17",
+    "author": "",
+    "description": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
+    "content": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Who is Time Person of The Year Dario Amodei?",
+    "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 12:44:15",
+    "author": "",
+    "description": "It comes as advances made by AI are triggering increased concerns about the technology.",
+    "content": "It comes as advances made by AI are triggering increased concerns about the technology."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 12:17:38",
+    "author": "",
+    "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+    "content": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "梁杰财之死让未成年人司法量刑问题成为焦点",
+    "link": "https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/dual",
+    "pub_date": "2026-12-11 12:06:04",
+    "author": "",
+    "description": "MILES G. COHEN, NATE SCHWEBER2026年12月11日两名年龄较小的青少年将因对梁杰财实施致命袭击一案，在家庭法院面临指控。 Angela Weiss/Agence France-Presse — Getty Images The cases of the two younger teenagers accused in the assault on Liang Jiecai have turned a nat…",
+    "content": "MILES G. COHEN, NATE SCHWEBER 2026年12月11日 两名年龄较小的青少年将因对梁杰财实施致命袭击一案，在家庭法院面临指控。 Angela Weiss/Agence France-Presse — Getty Images The cases of the two younger teenagers accused in the assault on Liang Jiecai have turned a national spotlight on how minors accused …"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "家人称美国地震学家陈友麟在中国被秘密审判",
+    "link": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/dual",
+    "pub_date": "2026-12-11 11:36:04",
+    "author": "",
+    "description": "TIFFANY MAY2026年12月11日陈友麟与妻子荣玉仿，照片拍摄日期不详。陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押。 Yufang Rong, via Reuters An American seismologist was tried behind closed doors in China, his family and supporters said, as they urged Presi…",
+    "content": "TIFFANY MAY 2026年12月11日 陈友麟与妻子荣玉仿，照片拍摄日期不详。陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押。 Yufang Rong, via Reuters An American seismologist was tried behind closed doors in China, his family and supporters said, as they urged President Trump to raise his case when he m…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+    "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 11:11:04",
+    "author": "",
+    "description": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+    "content": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/technology/20261211/nvidia-ceo-jensen-huang-hearing/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "黄仁勋称将重塑英伟达海外业务，以防范走私",
+    "link": "https://cn.nytimes.com/technology/20261211/nvidia-ceo-jensen-huang-hearing/dual",
+    "pub_date": "2026-12-11 11:06:05",
+    "author": "",
+    "description": "DAVID McCABE, TRIPP MICKLE2026年12月11日周四，英伟达首席执行官黄仁勋抵达国会山。 Kenny Holston/The New York Times Jensen Huang, Nvidia’s chief executive, said on Thursday that he planned to remake the chip maker’s business abroad to guard agai…",
+    "content": "DAVID McCABE, TRIPP MICKLE 2026年12月11日 周四，英伟达首席执行官黄仁勋抵达国会山。 Kenny Holston/The New York Times Jensen Huang, Nvidia’s chief executive, said on Thursday that he planned to remake the chip maker’s business abroad to guard against smuggling, a major shift as the co…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "紐約地鐵有多少罪案？",
+    "link": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 10:36:10",
+    "author": "",
+    "description": "Getty Images 42岁的中国移民梁杰财（Liang Jie Cai）在纽约地铁遭三名青少年袭击身亡，让外界再次关注当地公共交通系统的治安问题。 纽约市长曼达尼（Zohran Mamdani）宣布，将在地铁增派100名警员。纽约州州长凯西·霍楚（Kathy Hochul）也表示，正在扩大国民警卫队在车站的部署。 纽约的公共交通网络有多少罪案？与往年相比又如何？ 罪案数量今年略增，但整体呈下降趋势 纽约市公共交通系统，包括地铁、电…",
+    "content": "Getty Images 42岁的中国移民梁杰财（Liang Jie Cai）在纽约地铁遭三名青少年袭击身亡，让外界再次关注当地公共交通系统的治安问题。 纽约市长曼达尼（Zohran Mamdani）宣布，将在地铁增派100名警员。纽约州州长凯西·霍楚（Kathy Hochul）也表示，正在扩大国民警卫队在车站的部署。 纽约的公共交通网络有多少罪案？与往年相比又如何？ 罪案数量今年略增，但整体呈下降趋势 纽约市公共交通系统，包括地铁、电车、渡轮及巴士，2026年通报的重大犯罪案件，比去年同期略有增加。 截至2026…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261211/rubio-vance-nvidia/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "在英伟达丑闻中，站在对立面的万斯与鲁比奥",
+    "link": "https://cn.nytimes.com/usa/20261211/rubio-vance-nvidia/dual",
+    "pub_date": "2026-12-11 10:36:04",
+    "author": "",
+    "description": "LUKE BROADWATER2026年12月11日副总统万斯带有孤立主义倾向，而国务卿鲁比奥则更像是共和党传统派系中的一名鹰派人物。 Gabriela Bhaskar and Haiyun Jiang/The New York Times When the Nvidia chief executive, Jensen Huang, was suspected of having an affair with a woman belie…",
+    "content": "LUKE BROADWATER 2026年12月11日 副总统万斯带有孤立主义倾向，而国务卿鲁比奥则更像是共和党传统派系中的一名鹰派人物。 Gabriela Bhaskar and Haiyun Jiang/The New York Times When the Nvidia chief executive, Jensen Huang, was suspected of having an affair with a woman believed to be a Chinese spy, it was Secret…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+    "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 08:57:03",
+    "author": "",
+    "description": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+    "content": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 08:42:04",
+    "author": "",
+    "description": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+    "content": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 08:12:22",
+    "author": "",
+    "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+    "content": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品",
+    "link": "https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 08:12:07",
+    "author": "",
+    "description": "Vivian1623/E+/Getty Images / 一夜宿醉，吃甚么能解酒；去喝酒前如何先“打底”，同样重要。 随着圣诞派对季节进入高峰期，你可能会发现自己在前一晚喝多了之后，隔天伸手去拿平时用来“解酒”的食物。 但专家表示，无论是你用来垫胃的食物、回家途中吃的东西，还是隔天早上煎来吃的餐点，都可能让你的恶心和肠胃不适更加严重。 安德鲁·斯科利教授（Prof Andrew Scholey）是酒精宿醉研究小组（Alcohol Han…",
+    "content": "Vivian1623/E+/Getty Images / 一夜宿醉，吃甚么能解酒；去喝酒前如何先“打底”，同样重要。 随着圣诞派对季节进入高峰期，你可能会发现自己在前一晚喝多了之后，隔天伸手去拿平时用来“解酒”的食物。 但专家表示，无论是你用来垫胃的食物、回家途中吃的东西，还是隔天早上煎来吃的餐点，都可能让你的恶心和肠胃不适更加严重。 安德鲁·斯科利教授（Prof Andrew Scholey）是酒精宿醉研究小组（Alcohol Hangover Research Group）成员。这个由全球约20名科学家组成的团…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "從所羅門群島條約到針對港人間諜案 當前中澳關係的六大看點",
+    "link": "https://www.bbc.com/zhongwen/articles/cm8682p0xw7vo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 08:11:56",
+    "author": "",
+    "description": "Getty Images / 新条约中的“太平洋岛屿论坛优先”条款与基地禁令，被视为对中国安全影响力的实质排除。有媒体形容澳洲正寻求“另一份协议来阻挡中国在太平洋的接触”。 被视为“澳洲后花园”的南太平洋群岛，近年因与中国政治及经济往来紧密，成为区域焦点。11月底，被视为北京在当地重要友邦之一的所罗门群岛（Solomon Islands；索罗门群岛），与澳洲签署一份被形容为“历史性”的安全条约。 协议明确排除外国军事基地，并将澳洲定位为…",
+    "content": "Getty Images / 新条约中的“太平洋岛屿论坛优先”条款与基地禁令，被视为对中国安全影响力的实质排除。有媒体形容澳洲正寻求“另一份协议来阻挡中国在太平洋的接触”。 被视为“澳洲后花园”的南太平洋群岛，近年因与中国政治及经济往来紧密，成为区域焦点。11月底，被视为北京在当地重要友邦之一的所罗门群岛（Solomon Islands；索罗门群岛），与澳洲签署一份被形容为“历史性”的安全条约。 协议明确排除外国军事基地，并将澳洲定位为主要安全伙伴，再次引发关注。因此，有分析称，今年所罗门出现政党轮替，亲中的前政府…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/style/20261211/warren-buffett-astrid-menks-susie-buffett-marriage/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "巴菲特的开放式婚姻",
+    "link": "https://cn.nytimes.com/style/20261211/warren-buffett-astrid-menks-susie-buffett-marriage/dual",
+    "pub_date": "2026-12-11 08:06:04",
+    "author": "",
+    "description": "JACOB BERNSTEIN2026年12月11日沃伦·巴菲特与第二任妻子阿斯特丽德·门克斯在2014年的太阳谷会议上。在巴菲特与第一任妻子苏西（她于2004年去世）婚姻存续期间，门克斯与巴菲特便保持着长期的开放式关系。 Scott Olson/Getty Images In 1999, Warren Buffett went to Sun Valley with his wife of 47 years, Susie Buffett…",
+    "content": "JACOB BERNSTEIN 2026年12月11日 沃伦·巴菲特与第二任妻子阿斯特丽德·门克斯在2014年的太阳谷会议上。在巴菲特与第一任妻子苏西（她于2004年去世）婚姻存续期间，门克斯与巴菲特便保持着长期的开放式关系。 Scott Olson/Getty Images In 1999, Warren Buffett went to Sun Valley with his wife of 47 years, Susie Buffett, and two of their three children. The…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+    "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 07:43:05",
+    "author": "",
+    "description": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+    "content": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Looking back at the career of American Pie singer Don McLean",
+    "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 06:16:10",
+    "author": "",
+    "description": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+    "content": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+    "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 06:12:55",
+    "author": "",
+    "description": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+    "content": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+    "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 05:37:53",
+    "author": "",
+    "description": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+    "content": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme."
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -11,28 +495,6 @@ const jsonData = [
     "content": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
-    "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-11 04:21:05",
-    "author": "",
-    "description": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
-    "content": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-    "pub_date": "2026-12-11 04:19:00",
-    "author": "",
-    "description": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
-    "content": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -40,8 +502,8 @@ const jsonData = [
     "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-11 03:28:58",
     "author": "",
-    "description": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
-    "content": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\"."
+    "description": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+    "content": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\"."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
@@ -55,15 +517,15 @@ const jsonData = [
     "content": "Nine people were still missing following the attack on Wednesday, local authorities said."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
-    "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-    "pub_date": "2026-12-11 03:01:50",
+    "title": "President Trump is now an FBI Special Agent. What does that mean?",
+    "link": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 02:59:39",
     "author": "",
-    "description": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh out loud.",
-    "content": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh out loud."
+    "description": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+    "content": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
@@ -77,17 +539,6 @@ const jsonData = [
     "content": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-    "pub_date": "2026-12-11 02:00:11",
-    "author": "",
-    "description": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions.",
-    "content": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -99,17 +550,6 @@ const jsonData = [
     "content": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
-    "pub_date": "2026-12-11 01:26:38",
-    "author": "",
-    "description": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in the spotlight.",
-    "content": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in the spotlight."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -119,17 +559,6 @@ const jsonData = [
     "author": "",
     "description": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
     "content": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Trump administration strips ABA's authority to accredit law schools",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
-    "pub_date": "2026-12-11 00:24:06",
-    "author": "",
-    "description": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law.",
-    "content": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
@@ -187,28 +616,6 @@ const jsonData = [
     "content": "BBC 在中国，高等教育一直被视为通往稳定生活、“上岸”的敲门砖。然而，2026年高校毕业生人数创下历史新高，达到1270万，加上经济增长放缓，中国城镇青年失业率升至近19%。 BBC以一年多时间，近距离纪录两名在理想与现实之间挣扎的毕业生：22岁的小张毕业即失业，在北京求职百次失败后被迫搬回娘家；25岁的小晒，父母花费23万元人民币为他买来一份的“铁饭碗”国企工作，但发现自己陷入一场骗局而开始维权斗争。 在前业内人士的引导下，卧底记者进一步调查央国企招聘陷阱的幕后操盘人，该名女子自称是这个百万美元骗局的核心人物。…"
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-    "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-    "pub_date": "2026-12-10 22:58:59",
-    "author": "",
-    "description": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
-    "content": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\""
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "How Nvidia has tried to influence congressional regulation",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
-    "pub_date": "2026-12-10 22:13:46",
-    "author": "",
-    "description": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee.",
-    "content": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -218,50 +625,6 @@ const jsonData = [
     "author": "",
     "description": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
     "content": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-    "pub_date": "2026-12-10 21:40:28",
-    "author": "",
-    "description": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
-    "content": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-    "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-    "pub_date": "2026-12-10 21:18:59",
-    "author": "",
-    "description": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
-    "content": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-    "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-    "pub_date": "2026-12-10 20:19:15",
-    "author": "",
-    "description": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenko…",
-    "content": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Nigeria demands justice after citizen is shot dead by South African police",
-    "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 20:14:04",
-    "author": "",
-    "description": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-    "content": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
@@ -297,28 +660,6 @@ const jsonData = [
     "content": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-    "link": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 18:18:59",
-    "author": "",
-    "description": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
-    "content": "Ecuador's government launched a long-running security operation against gangs after murder rates soared."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-    "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 18:10:25",
-    "author": "",
-    "description": "Huang's conduct has led to several investigations into Nvidia's operations.",
-    "content": "Huang's conduct has led to several investigations into Nvidia's operations."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c8r4g7642v1no/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -341,17 +682,6 @@ const jsonData = [
     "content": "Getty Images 纽约华人梁杰财（Liang Jiecai）在地铁遇害一事持续发酵，在中国社交媒体上，一场原本围绕案件本身的讨论，逐渐演变成对亚裔名人的舆论审判。 过去一周，大批中国网民涌入冬奥金牌得主谷爱凌（Eileen Gu）、单口喜剧演员欧阳万成（Jimmy O. Yang）、喜剧演员史蒂芬·何（Steven He O'Byrne，又称何嘉）等在华语世界具有知名度的亚裔人物的社交平台，追问他们为何尚未公开发声声援死者。其中一些名人目前已经捐款。 谷爱凌受到的关注和批评看起来最为集中。中国社交媒体围绕她…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Elephants join search for Indian tiger on the loose for six days",
-    "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 17:53:36",
-    "author": "",
-    "description": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
-    "content": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -361,17 +691,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / 一张盖有1909年邮戳的明信片，上面写着：“1889年由梅特尔先生（Mr Maitre）带往巴黎的奥纳族印第安人（Ona Indians，南美洲南端火地群岛的原住民族）。” 一个多世纪以来，原住民族、非洲人、亚洲人及其他遭殖民地区的居民，被当作活体展品，展示给欧洲和北美的付费观众观看。这些“人类动物园”展览经常包装成教育或娱乐活动，实际上助长了种族主义、帝国主义及白人优越论的正当性。 二战后首个大型活动，是…",
     "content": "Getty Images / 一张盖有1909年邮戳的明信片，上面写着：“1889年由梅特尔先生（Mr Maitre）带往巴黎的奥纳族印第安人（Ona Indians，南美洲南端火地群岛的原住民族）。” 一个多世纪以来，原住民族、非洲人、亚洲人及其他遭殖民地区的居民，被当作活体展品，展示给欧洲和北美的付费观众观看。这些“人类动物园”展览经常包装成教育或娱乐活动，实际上助长了种族主义、帝国主义及白人优越论的正当性。 二战后首个大型活动，是1958年的布鲁塞尔世界博览会（Brussels World's Fair），主…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Indian state races to fight spread of deadly Nipah virus",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 15:08:53",
-    "author": "",
-    "description": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
-    "content": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261210/mamdani-jacky-liang-asian-leaders-subway-attack/dual",
@@ -385,17 +704,6 @@ const jsonData = [
     "content": "JEFFERY C. MAYS, EMMA G. FITZSIMMONS 2026年12月10日 中国移民梁杰财在地铁遇袭身亡后，市长佐兰·马姆达尼周三邀请亚裔美国人团体与他会面。 Angelina Katsanis/Reuters Mayor Zohran Mamdani apologized to Asian American leaders at City Hall on Wednesday, saying he responded inadequately to the fatal subway attac…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-    "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 14:07:39",
-    "author": "",
-    "description": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-    "content": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\"."
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/technology/20261210/anthropic-ai-encryption-internet-security/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -405,17 +713,6 @@ const jsonData = [
     "author": "",
     "description": "DUSTIN VOLZ, KATE CONGER2026年12月10日上周三，Anthropic的研究人员在位于旧金山的公司总部向顶级互联网公司以及美国国家安全局等政府机构做情况说明。 Santiago Mejia/San Francisco Chronicle, via Associated Press The mood was unusually anxious among a group of Anthropic’s resear…",
     "content": "DUSTIN VOLZ, KATE CONGER 2026年12月10日 上周三，Anthropic的研究人员在位于旧金山的公司总部向顶级互联网公司以及美国国家安全局等政府机构做情况说明。 Santiago Mejia/San Francisco Chronicle, via Associated Press The mood was unusually anxious among a group of Anthropic’s researchers responsible for examining the ri…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261210/steven-cheung-trump-white-house/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "白宫通讯主任张振熙辞职：特朗普政府的“斗犬”",
-    "link": "https://cn.nytimes.com/usa/20261210/steven-cheung-trump-white-house/dual",
-    "pub_date": "2026-12-10 13:36:04",
-    "author": "",
-    "description": "SHAWN McCREESH2026年12月10日去年，白宫通讯主任张振熙在“空军一号”上。 Al Drago for The New York Times How to write this article in such a way that is fit to print in a family newspaper? 这篇文章该怎么写才能登在一份阖家共读的报纸上呢？ Let’s see. 试试看吧。 On Tuesday, Ste…",
-    "content": "SHAWN McCREESH 2026年12月10日 去年，白宫通讯主任张振熙在“空军一号”上。 Al Drago for The New York Times How to write this article in such a way that is fit to print in a family newspaper? 这篇文章该怎么写才能登在一份阖家共读的报纸上呢？ Let’s see. 试试看吧。 On Tuesday, Steven Cheung, the White House communicat…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/simp?at_medium=RSS&at_campaign=rss",
@@ -429,39 +726,6 @@ const jsonData = [
     "content": "Bloomberg via Getty Images / 美国总统唐纳德·特朗普（Donald Trump，右）与美国联邦储备局主席凯文·沃什（Kevin Warsh）。 美国联邦储备局（US Federal Reserve, Fed；美联储／联储局）在今年最后一次议息会议上宣布升息，并暗示明年可能进一步提高利率，以努力降低通膨。 由于通膨率仍高于美联储的目标，当局将利率提高至4%至4.25%。 尽管美国总统唐纳德·特朗普（Donald Trump；川普）持续施压，要求美联储降息而非升息，当局仍作出这项决定。 会议…"
   },
   {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261210/nvidia-risks-business-filing/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "英伟达概述公司面临的一系列新风险",
-    "link": "https://cn.nytimes.com/business/20261210/nvidia-risks-business-filing/dual",
-    "pub_date": "2026-12-10 11:36:04",
-    "author": "",
-    "description": "KALLEY HUANG, TRIPP MICKLE2026年12月10日英伟达发布这份报告之际，该公司刚刚经历了一个月的动荡，目前正因其在美国国家安全及芯片走私事件中的角色而面临日益严厉的审查。 Eric Lee for The New York Times Nvidia on Wednesday outlined a series of new risks for the company, saying its turmoil in…",
-    "content": "KALLEY HUANG, TRIPP MICKLE 2026年12月10日 英伟达发布这份报告之际，该公司刚刚经历了一个月的动荡，目前正因其在美国国家安全及芯片走私事件中的角色而面临日益严厉的审查。 Eric Lee for The New York Times Nvidia on Wednesday outlined a series of new risks for the company, saying its turmoil in recent weeks could hurt employee mora…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261210/jacky-liang-subway-death-asian-american-reaction/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "何为正义？如何应对暴力？粱杰财案引发亚裔思考与辩论",
-    "link": "https://cn.nytimes.com/usa/20261210/jacky-liang-subway-death-asian-american-reaction/dual",
-    "pub_date": "2026-12-10 11:06:04",
-    "author": "",
-    "description": "AMY QIN2026年12月10日42岁的厨师梁杰财在乘坐纽约市地铁回家途中遭一群青少年殴打致死后，抗议的民众步行穿过布鲁克林大桥。 Ryan Murphy/Getty Images Not since the coronavirus pandemic has an attack so shaken Asian Americans across the country. 自新冠疫情以来，还没有哪起袭击事件像这样令全国的亚裔美国人深感震…",
-    "content": "AMY QIN 2026年12月10日 42岁的厨师梁杰财在乘坐纽约市地铁回家途中遭一群青少年殴打致死后，抗议的民众步行穿过布鲁克林大桥。 Ryan Murphy/Getty Images Not since the coronavirus pandemic has an attack so shaken Asian Americans across the country. 自新冠疫情以来，还没有哪起袭击事件像这样令全国的亚裔美国人深感震动。 There was a march across the Brookl…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-    "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 11:04:24",
-    "author": "",
-    "description": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
-    "content": "More children reported using eight out of ten platforms than they did before the ban came into effect."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -471,72 +735,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / 黄仁勋的1美元年薪究竟意味着什么？（英语影片） 根据最新监管文件，辉达（Nvidia；英伟达）在恢复黄仁勋（Jensen Huang）执行长职务后，将其年薪降至1美元。公司同时警告，因可能违反美国出口限制，未来恐面临巨额罚款。 这家晶片巨头表示，黄仁勋此前因婚外情曝光而辞职，也因此失去价值1.89亿美元（13.6亿元人民币；56.7亿元新台币）的股票奖励。其中一段婚外情涉及一名疑似中国间谍。 重返自己创办的…",
     "content": "Getty Images / 黄仁勋的1美元年薪究竟意味着什么？（英语影片） 根据最新监管文件，辉达（Nvidia；英伟达）在恢复黄仁勋（Jensen Huang）执行长职务后，将其年薪降至1美元。公司同时警告，因可能违反美国出口限制，未来恐面临巨额罚款。 这家晶片巨头表示，黄仁勋此前因婚外情曝光而辞职，也因此失去价值1.89亿美元（13.6亿元人民币；56.7亿元新台币）的股票奖励。其中一段婚外情涉及一名疑似中国间谍。 重返自己创办的公司担任执行长后，黄仁勋同意将基本年薪从原本的150万美元降至1美元，并在202…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261210/congress-china-car-ban/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "美国众议院通过法案，禁止中国汽车在美国销售",
-    "link": "https://cn.nytimes.com/usa/20261210/congress-china-car-ban/dual",
-    "pub_date": "2026-12-10 10:36:03",
-    "author": "",
-    "description": "JACK EWING2026年12月10日一项禁止中国汽车在美国销售的法案得到了美国国会两党议员的大力支持。 Agence France-Presse — Getty Images The House of Representatives voted Wednesday to ban the sale of Chinese cars in the United States in an attempt to insulate Ameri…",
-    "content": "JACK EWING 2026年12月10日 一项禁止中国汽车在美国销售的法案得到了美国国会两党议员的大力支持。 Agence France-Presse — Getty Images The House of Representatives voted Wednesday to ban the sale of Chinese cars in the United States in an attempt to insulate American automakers from competition that h…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261210/rubio-chip-exports-nvidia-scandal/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "鲁比奥称特朗普政府内部在英伟达问题上存在分歧",
-    "link": "https://cn.nytimes.com/usa/20261210/rubio-chip-exports-nvidia-scandal/dual",
-    "pub_date": "2026-12-10 10:06:03",
-    "author": "",
-    "description": "黄安伟2026年12月10日国务卿鲁比奥周三在年度年终新闻发布会上。 Rod Lamkey/Associated Press Secretary of State Marco Rubio said on Wednesday that U.S. agencies in the Trump administration had competing visions over how to limit exports of valuable s…",
-    "content": "黄安伟 2026年12月10日 国务卿鲁比奥周三在年度年终新闻发布会上。 Rod Lamkey/Associated Press Secretary of State Marco Rubio said on Wednesday that U.S. agencies in the Trump administration had competing visions over how to limit exports of valuable semiconductor chips and over the Nvidia…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/opinion/20261210/ezra-klein-podcast-barack-obama-takeaways/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "奥巴马：相信中美在人工智能问题上能找到共同点",
-    "link": "https://cn.nytimes.com/opinion/20261210/ezra-klein-podcast-barack-obama-takeaways/dual",
-    "pub_date": "2026-12-10 09:36:02",
-    "author": "",
-    "description": "JACK McCORDICK2026年12月10日 The Ezra Klein Show This week on “The Ezra Klein Show,” former President Barack Obama had his first sit-down interview since the Democrats’ sweep in the midterms and offered his advice to this n…",
-    "content": "JACK McCORDICK 2026年12月10日 The Ezra Klein Show This week on “The Ezra Klein Show,” former President Barack Obama had his first sit-down interview since the Democrats’ sweep in the midterms and offered his advice to this new generation of Democrats. Below are f…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "我才14歲，被控強姦我的男人怎能成功辯稱我是自願的？",
-    "link": "https://www.bbc.com/zhongwen/articles/c8qlqp9wv0yro/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 09:19:10",
-    "author": "",
-    "description": "Emma Lynch / BBC / “这绝不可能是他们的律师所声称那种充满爱意、双方自愿的性行为，”莎蒂（图）说。 警告：本文包含涉及儿童遭受性虐待的露骨描述。 萨蒂（Sadie，化名）说，她14岁时遭一名30多岁的家庭朋友强奸。 案件其后进入法庭审理。尽管事发时她仍是儿童，被告却成功辩称她是自愿发生性行为。 如今谈到那场审讯，萨蒂说：“这怎么可能被允许？” “我完全震惊了，”她说。“大家一直被教导，法定同意年龄是16岁。所以当我听到…",
-    "content": "Emma Lynch / BBC / “这绝不可能是他们的律师所声称那种充满爱意、双方自愿的性行为，”莎蒂（图）说。 警告：本文包含涉及儿童遭受性虐待的露骨描述。 萨蒂（Sadie，化名）说，她14岁时遭一名30多岁的家庭朋友强奸。 案件其后进入法庭审理。尽管事发时她仍是儿童，被告却成功辩称她是自愿发生性行为。 如今谈到那场审讯，萨蒂说：“这怎么可能被允许？” “我完全震惊了，”她说。“大家一直被教导，法定同意年龄是16岁。所以当我听到原来有这样的方法可以绕过规定⋯⋯我真的完全没有预料到。” 在英格兰和威尔斯，与1…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-    "link": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 08:30:51",
-    "author": "",
-    "description": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
-    "content": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-    "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 08:28:17",
-    "author": "",
-    "description": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
-    "content": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
@@ -550,94 +748,6 @@ const jsonData = [
     "content": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Has Australia's under-16s social media ban worked, one year on?",
-    "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 07:09:13",
-    "author": "",
-    "description": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
-    "content": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-    "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 07:05:22",
-    "author": "",
-    "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-    "content": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 05:02:37",
-    "author": "",
-    "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-    "content": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-    "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 03:25:51",
-    "author": "",
-    "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-    "content": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-    "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 00:55:04",
-    "author": "",
-    "description": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
-    "content": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
-    "link": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 21:41:24",
-    "author": "",
-    "description": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
-    "content": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 21:08:04",
-    "author": "",
-    "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-    "content": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks."
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "航空旅客管理軟件 Amadeus 故障波及香港日本 影響上萬旅客",
-    "link": "https://www.bbc.com/zhongwen/articles/cm62p6j8el7qo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 20:10:07",
-    "author": "",
-    "description": "BBC / 日本超过50座机场受这次系统故障影响，单是日航已有逾1.4万旅客被波及。 日本多地与香港机场受电脑系统故障影响，一度无法电子办理旅客登机报到（值机），香港国泰航空（Cathay Pacific）、日本航空（JAL）与全日空（ANA）均证实其受到波及。 事件于星期三（12月9日）日间发生，西班牙厂商艾玛迪斯（Amadeus）向BBC证实其系统问题与此次事件有关。香港与日本机场管理当局均表示服务已陆续恢复。 据日本放送协会（NH…",
-    "content": "BBC / 日本超过50座机场受这次系统故障影响，单是日航已有逾1.4万旅客被波及。 日本多地与香港机场受电脑系统故障影响，一度无法电子办理旅客登机报到（值机），香港国泰航空（Cathay Pacific）、日本航空（JAL）与全日空（ANA）均证实其受到波及。 事件于星期三（12月9日）日间发生，西班牙厂商艾玛迪斯（Amadeus）向BBC证实其系统问题与此次事件有关。香港与日本机场管理当局均表示服务已陆续恢复。 据日本放送协会（NHK）报导，单是日航已因此次故障导致超过110个航班被取消，日本全国超过1.4万搭…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -647,17 +757,6 @@ const jsonData = [
     "author": "",
     "description": "BBC / BBC中文在台北专访前中国官媒主播成蕾 曾在中国央视与中国环球电视网（CGTN）任职财经主播多年，澳籍华裔的成蕾一度相信能在体制之内发挥影响力，却在2020年因涉嫌“为境外非法提供国家秘密罪”遭北京当局关押逾三年。 成蕾透露，她被指控以手机把官方文件在限定宣布时间前几分钟对外分享，当局指她被捕后“认罪认罚”。 成蕾从中国获释返回澳洲后，她把这段经历写成回忆录《如果墙能说话：她在国安牢狱的1154天》。成蕾在11月下旬到访台北…",
     "content": "BBC / BBC中文在台北专访前中国官媒主播成蕾 曾在中国央视与中国环球电视网（CGTN）任职财经主播多年，澳籍华裔的成蕾一度相信能在体制之内发挥影响力，却在2020年因涉嫌“为境外非法提供国家秘密罪”遭北京当局关押逾三年。 成蕾透露，她被指控以手机把官方文件在限定宣布时间前几分钟对外分享，当局指她被捕后“认罪认罚”。 成蕾从中国获释返回澳洲后，她把这段经历写成回忆录《如果墙能说话：她在国安牢狱的1154天》。成蕾在11月下旬到访台北期间接受了BBC中文的专访，回忆这段经历如何改变了她的人生轨迹。 在中国出生，十…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 18:33:42",
-    "author": "",
-    "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-    "content": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/simp?at_medium=RSS&at_campaign=rss",
@@ -671,17 +770,6 @@ const jsonData = [
     "content": "CBS / 中国移民厨师梁杰财遇袭身亡案 表弟亲述：“他的生活正开始变好” 中国移民厨师梁杰财11月25日晚在纽约地铁遇袭重创，留医9天后不治。三名分别17、15及12岁的少年疑犯被控谋杀等罪。 其表弟受访时表示，梁杰财一直努力工作、偿还债务，“他的生活正开始变好，却被夺走了生命”。"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-    "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 17:31:05",
-    "author": "",
-    "description": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
-    "content": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cx30g211574zo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -691,39 +779,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images 上海市委书记陈吉宁于11月24日被宣布落马后，不到两周，12月7日，中国官方任命国务院副总理张国清兼任上海市委书记。此时，距离中共“二十一大”召开不足一年。 由在任副总理兼任地方主官，过去几十年屈指可数。受访学者形容，这是一次“很特别”的安排，既着眼于稳定上海局面，也为“二十一大”前的高层人事布局留下想像空间。 张国清出身军工系统，直到2013年才转入政坛，此后辗转重庆、天津、辽宁三地。多位分析人士指出，他多次…",
     "content": "Getty Images 上海市委书记陈吉宁于11月24日被宣布落马后，不到两周，12月7日，中国官方任命国务院副总理张国清兼任上海市委书记。此时，距离中共“二十一大”召开不足一年。 由在任副总理兼任地方主官，过去几十年屈指可数。受访学者形容，这是一次“很特别”的安排，既着眼于稳定上海局面，也为“二十一大”前的高层人事布局留下想像空间。 张国清出身军工系统，直到2013年才转入政坛，此后辗转重庆、天津、辽宁三地。多位分析人士指出，他多次在地方主要领导落马或换帅之后接手，是一位“收拾残局”的老手。 更有专家判断，这次…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cxq6ep023944o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "二戰以來德國首次選出極右翼州政府",
-    "link": "https://www.bbc.com/zhongwen/articles/cxq6ep023944o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 15:57:27",
-    "author": "",
-    "description": "乌尔里希·西格蒙德在州议会宣誓就职并接受祝贺瞬间（德语影片，英文字幕） 德国东部萨克森—安哈特州（Saxony-Anhalt）议员投票选出另类选择党（AfD）领导人出任州长（州总理），这是自第二次世界大战以来极右翼首次掌控德国地方政府。 乌尔里希·西格蒙德（Ulrich Siegmund）在获得44票后宣誓就职，这当中包括五名非本党议员的支持。 总理弗里德里希·默茨（Friedrich Merz；梅尔茨）警告这是“深刻转折点”。主流政客…",
-    "content": "乌尔里希·西格蒙德在州议会宣誓就职并接受祝贺瞬间（德语影片，英文字幕） 德国东部萨克森—安哈特州（Saxony-Anhalt）议员投票选出另类选择党（AfD）领导人出任州长（州总理），这是自第二次世界大战以来极右翼首次掌控德国地方政府。 乌尔里希·西格蒙德（Ulrich Siegmund）在获得44票后宣誓就职，这当中包括五名非本党议员的支持。 总理弗里德里希·默茨（Friedrich Merz；梅尔茨）警告这是“深刻转折点”。主流政客曾试图阻止 AfD 胜选，警告该党属极端主义，投票进行时，州首府马格德堡有超过1…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261209/leapmotor-stellantis-fiat-ev-china/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "为什么中国电动汽车在欧洲如此受欢迎",
-    "link": "https://cn.nytimes.com/business/20261209/leapmotor-stellantis-fiat-ev-china/dual",
-    "pub_date": "2026-12-09 15:06:04",
-    "author": "",
-    "description": "JAMES PATON2026年12月9日 Wander into a sprawling showroom in Rome’s Esquilino neighborhood, a mile east of the Colosseum, and the first car you see is a Fiat 500. 走进距斗兽场以东约1.6公里的罗马埃斯奎利诺街区一处宽敞的展厅，映入眼帘的第一辆车是菲亚特500。 The Cinque…",
-    "content": "JAMES PATON 2026年12月9日 Wander into a sprawling showroom in Rome’s Esquilino neighborhood, a mile east of the Colosseum, and the first car you see is a Fiat 500. 走进距斗兽场以东约1.6公里的罗马埃斯奎利诺街区一处宽敞的展厅，映入眼帘的第一辆车是菲亚特500。 The Cinquecento, as it’s known in Italy, is used …"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/china/20261209/china-pet-rental-app/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "想养狗但没条件？在中国，你可以用app租赁宠物",
-    "link": "https://cn.nytimes.com/china/20261209/china-pet-rental-app/dual",
-    "pub_date": "2026-12-09 14:36:04",
-    "author": "",
-    "description": "BERRY WANG, TIFFANY MAY2026年12月9日在中国，“汪步”应用的用户租来雪纳瑞犬“威士忌”和比格犬“奥斯卡”，带它们外出散步。 Lexie Li and Sylvia Xu In China, you can pay for someone to carry you up a mountain, share a meal or accompany you to the hospital. Now, you can…",
-    "content": "BERRY WANG, TIFFANY MAY 2026年12月9日 在中国，“汪步”应用的用户租来雪纳瑞犬“威士忌”和比格犬“奥斯卡”，带它们外出散步。 Lexie Li and Sylvia Xu In China, you can pay for someone to carry you up a mountain , share a meal or accompany you to the hospital . Now, you can also hire someone else’s pet to mak…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm868d77yldlo/simp?at_medium=RSS&at_campaign=rss",
@@ -759,28 +814,6 @@ const jsonData = [
     "content": "BBC / 我们将一个纸板假人放置在距离爆炸点1米处，结果它被金属碎片打得千疮百孔，还被炸弹炸成了两半。（英语影片） 在一项针对聊天机器人安全性的调查中，包括伊隆·马斯克（Elon Musk）旗下的 Grok 以及谷歌（Google）的 Gemini 在内的多个人工智慧（artificial intelligence, AI；人工智能）平台，向BBC提供了制造炸弹的说明。 我们委托具备专业执照的专家操作这些详尽的计划，结果他们成功制造出一枚装置，并在受控场域内将其引爆。 BBC运用可公开获取的技术，成功绕过了旨在防…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-    "link": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 06:09:55",
-    "author": "",
-    "description": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
-    "content": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "What AOC's Senate run could mean for her political future",
-    "link": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 05:24:03",
-    "author": "",
-    "description": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
-    "content": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -812,17 +845,6 @@ const jsonData = [
     "author": "",
     "description": "BBC / 朝鲜统治家族不为人知的秘密 谁将成为朝鲜的下一任领导人？韩国情报部门相信，朝鲜领导人金正恩已选定13岁女儿金主爱作为接班人。但金氏家族数十年来经历过谋杀、背叛和权力斗争。有朝鲜专家认为，除了金主爱，还有其他人可能成为下一任领导人的人选。 这条影片将深入探讨这个家族的内幕，并分析金氏的权力继承安排是否已成定局。",
     "content": "BBC / 朝鲜统治家族不为人知的秘密 谁将成为朝鲜的下一任领导人？韩国情报部门相信，朝鲜领导人金正恩已选定13岁女儿金主爱作为接班人。但金氏家族数十年来经历过谋杀、背叛和权力斗争。有朝鲜专家认为，除了金主爱，还有其他人可能成为下一任领导人的人选。 这条影片将深入探讨这个家族的内幕，并分析金氏的权力继承安排是否已成定局。"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm4gnxgnew04o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "家長陪孩子閱讀，為何能提升下一代的人生機遇？",
-    "link": "https://www.bbc.com/zhongwen/articles/cm4gnxgnew04o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-08 14:56:11",
-    "author": "",
-    "description": "BBC “她的说话能力简直令人惊叹。我真的无法形容她有多出色。”艾琳·麦科马克（Eryn McCormack）谈到两岁的女儿艾美（Emmie）时，语气中流露出满满的自豪。 艾琳认为，艾美在各方面的进步，包括语言、社交能力、母女之间的连结，甚至如厕训练，都要归功于一项亲子阅读计划。 这项计划每月免费向首次为人父母的家庭寄送一本图书，家长不一定要逐字逐句朗读故事，过程中出错也完全没有问题。计划旨在帮助家长与子女建立稳固的基础，为孩子日后的人…",
-    "content": "BBC “她的说话能力简直令人惊叹。我真的无法形容她有多出色。”艾琳·麦科马克（Eryn McCormack）谈到两岁的女儿艾美（Emmie）时，语气中流露出满满的自豪。 艾琳认为，艾美在各方面的进步，包括语言、社交能力、母女之间的连结，甚至如厕训练，都要归功于一项亲子阅读计划。 这项计划每月免费向首次为人父母的家庭寄送一本图书，家长不一定要逐字逐句朗读故事，过程中出错也完全没有问题。计划旨在帮助家长与子女建立稳固的基础，为孩子日后的人生作好准备。 英国健康不平等问题的权威专家之一、迈克尔·马莫特爵士（Sir Mi…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c98r747662jgo/simp?at_medium=RSS&at_campaign=rss",
@@ -891,17 +913,6 @@ const jsonData = [
     "content": "Getty Images 12月第一周，辉达（Nvidia 英伟达）执行长黄仁勋（Jensen Huang）面对美国国会议员数小时的质询，内容围绕他与一名疑似中国女间谍的婚外情。同时，黄仁勋的另一段关系也成为焦点：与美国总统特朗普（Donald Trump，川普）的关系。 事实上，黄仁勋经常出席白宫峰会，他被问及辉达向特朗普相关项目捐赠数以百万美元款项一事。他透露，自己与总统经常通话与简讯联系（而黄仁勋经常删除这些简讯）。 “总统认为我对辉达有好处，”黄仁勋12月3日如此描述他与特朗普对话的大致主题。 “他为我们的…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "日本獨自用餐的藝術 為何值得一個人細細品味？",
-    "link": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-06 16:38:09",
-    "author": "",
-    "description": "Getty Images / “一人样”（Ohitorisama）指选择独自享受活动与体验的人，包括用餐。 从独立的拉面隔间、寿司吧台到独自享用的自助餐，日本已拥抱独自用餐的乐趣。为什么去餐厅独自用餐可以是一件值得庆祝的事？ 寿司吧台挤满了食客，几乎没人交谈。 周一刚过中午，在东京涩谷的“鱼河岸日本第一”（Uogashi Nihon-Ichi）餐厅，最响亮的声音是厨师喷枪的嘶嘶声，他正用喷枪炙烧淡水鳗鱼，制作炙烧鳗鱼握寿司（aburi …",
-    "content": "Getty Images / “一人样”（Ohitorisama）指选择独自享受活动与体验的人，包括用餐。 从独立的拉面隔间、寿司吧台到独自享用的自助餐，日本已拥抱独自用餐的乐趣。为什么去餐厅独自用餐可以是一件值得庆祝的事？ 寿司吧台挤满了食客，几乎没人交谈。 周一刚过中午，在东京涩谷的“鱼河岸日本第一”（Uogashi Nihon-Ichi）餐厅，最响亮的声音是厨师喷枪的嘶嘶声，他正用喷枪炙烧淡水鳗鱼，制作炙烧鳗鱼握寿司（aburi unagi） 这里没有椅子：客人站在吧台前，享用快速而新鲜的一餐。除了后排一对情…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -911,39 +922,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / 调查发现，加纳、利比里亚和尼日利亚的年轻人最有可能考虑移居海外。 一项最新调查发现，对于希望到海外工作和求学的非洲年轻人而言，中国的吸引力如今已几乎与西欧不相上下。 在考虑离开非洲的年轻人中，约16%将中国列为首选目的地，高于两年前的13%，仅落后西欧一个百分点。美国仍是最受欢迎的目的地，占45%。 加纳、利比里亚和尼日利亚的年轻人最有可能考虑移居海外。 与此同时，非洲民众对中国签证政策的不满日益加剧。大多…",
     "content": "Getty Images / 调查发现，加纳、利比里亚和尼日利亚的年轻人最有可能考虑移居海外。 一项最新调查发现，对于希望到海外工作和求学的非洲年轻人而言，中国的吸引力如今已几乎与西欧不相上下。 在考虑离开非洲的年轻人中，约16%将中国列为首选目的地，高于两年前的13%，仅落后西欧一个百分点。美国仍是最受欢迎的目的地，占45%。 加纳、利比里亚和尼日利亚的年轻人最有可能考虑移居海外。 与此同时，非洲民众对中国签证政策的不满日益加剧。大多数非洲国家的公民仍须申请签证才能前往中国，而世界其他地区数十个国家的公民却可享有…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
-    "link": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 17:57:17",
-    "author": "",
-    "description": "Getty Images / 印尼经历了严重的山林火灾季节，部分原因是厄尔尼诺现象。 联合国气象及气候机构宣布，今年的厄尔尼诺现象（El Niño）已成为有纪录以来最强的一次。 近几周，热带太平洋部分海域的海水温度创下历史新高。这是衡量厄尔尼诺现象的重要指标。厄尔尼诺现象扰乱了各地的天气模式，导致秘鲁出现严重洪灾、中美洲遭遇干旱。 在人类活动造成长期全球暖化的背景下，厄尔尼诺现象带来的额外热量也将全球气温推至历史新高。 初步数据显示，1…",
-    "content": "Getty Images / 印尼经历了严重的山林火灾季节，部分原因是厄尔尼诺现象。 联合国气象及气候机构宣布，今年的厄尔尼诺现象（El Niño）已成为有纪录以来最强的一次。 近几周，热带太平洋部分海域的海水温度创下历史新高。这是衡量厄尔尼诺现象的重要指标。厄尔尼诺现象扰乱了各地的天气模式，导致秘鲁出现严重洪灾、中美洲遭遇干旱。 在人类活动造成长期全球暖化的背景下，厄尔尼诺现象带来的额外热量也将全球气温推至历史新高。 初步数据显示，11月的全球平均气温较19世纪末的工业化前水平高出超过摄氏2度，是首次有单月平均气…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
-    "link": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 12:24:57",
-    "author": "",
-    "description": "INSTAGRAM/Reuters / 蔡天凤于18岁时与案中被告邝港智结婚，并诞下两名子女。 香港名媛蔡天凤（Abby Choi）于2023年涉嫌遭前夫一家杀害、肢解烹尸的案件，陪审团于周四（12月4日）中午作出裁决。 由7男1女组成的陪审团一致裁定，两名被告邝港杰（案发时31岁）、邝球（案发时65岁）谋杀罪成，另一名被告邝港智（案发时28岁）则以7比1大比数裁定谋杀罪名成立。 据香港媒体，暂委法官祁彦辉即时判刑，形容本案不只是谋杀，…",
-    "content": "INSTAGRAM/Reuters / 蔡天凤于18岁时与案中被告邝港智结婚，并诞下两名子女。 香港名媛蔡天凤（Abby Choi）于2023年涉嫌遭前夫一家杀害、肢解烹尸的案件，陪审团于周四（12月4日）中午作出裁决。 由7男1女组成的陪审团一致裁定，两名被告邝港杰（案发时31岁）、邝球（案发时65岁）谋杀罪成，另一名被告邝港智（案发时28岁）则以7比1大比数裁定谋杀罪名成立。 据香港媒体，暂委法官祁彦辉即时判刑，形容本案不只是谋杀，而是屠杀。他还指邝球是计划幕后主要推手，两兄弟则跟从父亲的计划，就谋杀罪判3人终…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "不只「一孕傻三年」：懷孕重塑母親大腦，影響延續至產後多年",
-    "link": "https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-04 11:33:32",
-    "author": "",
-    "description": "Getty Images / 科学家发现，女性的大脑在怀孕期间会经历重塑，这些变化可能有助母亲与婴儿建立情感连结。 自从生下第二个孩子后，我发现自己常常走进一个房间，却忘了为甚么要进去。明明手上正在做一件事，却怎么也想不起来那是甚么事。 我相信，许多新手妈妈都对我的经历深有同感。夜不能寐，加上生活中各种大小事务要兼顾，沉重的负担可能让我们的思考变得迟缓。然而，在怀孕期间和分娩后的几个月里，我们的大脑其实正在经历更为剧烈的变化。 一系列最…",
-    "content": "Getty Images / 科学家发现，女性的大脑在怀孕期间会经历重塑，这些变化可能有助母亲与婴儿建立情感连结。 自从生下第二个孩子后，我发现自己常常走进一个房间，却忘了为甚么要进去。明明手上正在做一件事，却怎么也想不起来那是甚么事。 我相信，许多新手妈妈都对我的经历深有同感。夜不能寐，加上生活中各种大小事务要兼顾，沉重的负担可能让我们的思考变得迟缓。然而，在怀孕期间和分娩后的几个月里，我们的大脑其实正在经历更为剧烈的变化。 一系列最新研究显示，俗称“一孕傻三年”的现象可能并非单纯源于睡眠不足。新手妈妈的大脑神经…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/simp?at_medium=RSS&at_campaign=rss",
@@ -999,17 +977,6 @@ const jsonData = [
     "author": "",
     "description": "BBC / 香港宏福苑大火一周年：灾后余生，家在何方？ 香港宏福苑大火一周年，BBC中文专访多位遇难者家属，纪录他们灾后如何走过一年。2025年11月26日，大埔宏福苑发生香港数十年以最致命火灾，夺去168条性命，1984户失去家园。 “11月26号之后，这条刺永远都在我心内，可能直到我躺在棺材仍在，不会消散、不会磨灭。” Christy全家居于最先起火的宏昌阁，她的丈夫逃生时在楼梯间遇难，当时一对子女年仅9岁和6岁。直至现在，她仍然经…",
     "content": "BBC / 香港宏福苑大火一周年：灾后余生，家在何方？ 香港宏福苑大火一周年，BBC中文专访多位遇难者家属，纪录他们灾后如何走过一年。2025年11月26日，大埔宏福苑发生香港数十年以最致命火灾，夺去168条性命，1984户失去家园。 “11月26号之后，这条刺永远都在我心内，可能直到我躺在棺材仍在，不会消散、不会磨灭。” Christy全家居于最先起火的宏昌阁，她的丈夫逃生时在楼梯间遇难，当时一对子女年仅9岁和6岁。直至现在，她仍然经常拿起手机向丈夫昔日的电话号码发短讯聊表思念。身为社工的她确诊创伤后遗症与抑郁症…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "中美俄「三巨頭」坐在了一起，世界正滑向大國共管嗎？",
-    "link": "https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-11-19 08:11:57",
-    "author": "",
-    "description": "Getty Images / 特朗普、习近平、普京在11月18日深圳举行的APEC峰会晚宴上。 你可能有过这样的经历：你和两位朋友平时都经常联系，他们彼此也见过面，但三个人凑齐坐在同一张饭桌上的机会却屈指可数。 习近平、特朗普（Donald Trump）和普京（Vladimir Putin），就处在有些相似的微妙状态里。 他们上一次同框还是七年前，而三人更从未举行过正式的三方会谈。不过，正在深圳召开的亚太经合组织（APEC）峰会为中美俄…",
-    "content": "Getty Images / 特朗普、习近平、普京在11月18日深圳举行的APEC峰会晚宴上。 你可能有过这样的经历：你和两位朋友平时都经常联系，他们彼此也见过面，但三个人凑齐坐在同一张饭桌上的机会却屈指可数。 习近平、特朗普（Donald Trump）和普京（Vladimir Putin），就处在有些相似的微妙状态里。 他们上一次同框还是七年前，而三人更从未举行过正式的三方会谈。不过，正在深圳召开的亚太经合组织（APEC）峰会为中美俄领导人坐在一起创造了罕见机会。这场安排在峰会最后一天举行的场边会晤，受到的关注甚…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/simp?at_medium=RSS&at_campaign=rss",
