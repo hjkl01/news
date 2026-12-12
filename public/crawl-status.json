@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-11T22:42:42.263Z",
-  "ended_at": "2026-12-11T22:42:42.537Z",
-  "duration_ms": 274,
+  "started_at": "2026-12-12T12:04:48.017Z",
+  "ended_at": "2026-12-12T12:04:48.275Z",
+  "duration_ms": 258,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -17,16 +17,22 @@
   "summary": {
     "total_sources": 62,
     "fetched_sources": 0,
-    "cache_hit_sources": 61,
-    "failed_sources": 1,
-    "circuit_open_sources": 1,
+    "cache_hit_sources": 60,
+    "failed_sources": 2,
+    "circuit_open_sources": 2,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1680,
-    "total_items_after_retention": 1468,
+    "total_items_after_dedupe": 1653,
+    "total_items_after_retention": 1441,
     "build_blocked": false
   },
   "critical_failures": [],
   "failures": [
+    {
+      "title": "极客公园",
+      "url": "https://www.geekpark.net/rss",
+      "reason": "The operation was aborted.",
+      "skippedByCircuit": true
+    },
     {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",
@@ -35,6 +41,11 @@
     }
   ],
   "circuit_open": [
+    {
+      "title": "极客公园",
+      "url": "https://www.geekpark.net/rss",
+      "reason": "The operation was aborted."
+    },
     {
       "title": "机器之心",
       "url": "https://www.jiqizhixin.com/rss",

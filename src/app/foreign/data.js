@@ -1,14 +1,91 @@
 const jsonData = [
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "id": "国外-NPR News-https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Data centers are eyesores. Better design could help more than just their looks",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+    "pub_date": "2026-12-12 20:00:00",
+    "author": "",
+    "description": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+    "content": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-12 06:21:56",
+    "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+    "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 19:33:13",
     "author": "",
-    "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-    "content": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
+    "description": "A number of people are dead and hundreds injured, local officials say.",
+    "content": "A number of people are dead and hundreds injured, local officials say."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 19:25:39",
+    "author": "",
+    "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+    "content": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 19:14:55",
+    "author": "",
+    "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "content": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+    "pub_date": "2026-12-12 18:00:00",
+    "author": "",
+    "description": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
+    "content": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+    "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+    "pub_date": "2026-12-12 18:00:00",
+    "author": "",
+    "description": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the e…",
+    "content": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+    "pub_date": "2026-12-12 17:18:01",
+    "author": "",
+    "description": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+    "content": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 15:42:08",
+    "author": "",
+    "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+    "content": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
@@ -16,10 +93,98 @@ const jsonData = [
     "category": "国外",
     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-12 06:08:16",
+    "pub_date": "2026-12-12 14:02:14",
     "author": "",
     "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
     "content": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Senate passes funding bill to avert US government shutdown",
+    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 11:54:14",
+    "author": "",
+    "description": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+    "content": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+    "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 11:26:49",
+    "author": "",
+    "description": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+    "content": "Peter Obi races for president with a fractured movement and a country under economic strain."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 09:25:30",
+    "author": "",
+    "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+    "content": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 08:32:35",
+    "author": "",
+    "description": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+    "content": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+    "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 07:37:14",
+    "author": "",
+    "description": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+    "content": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+    "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 07:09:01",
+    "author": "",
+    "description": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+    "content": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "What we know about the Milwaukee Islamic center shooting",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+    "pub_date": "2026-12-12 06:58:23",
+    "author": "",
+    "description": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
+    "content": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+    "pub_date": "2026-12-12 06:58:14",
+    "author": "",
+    "description": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+    "content": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism."
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
@@ -47,12 +212,23 @@ const jsonData = [
     "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
     "feed_name": "NPR News",
     "category": "国外",
-    "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
+    "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
     "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
     "pub_date": "2026-12-12 04:51:10",
     "author": "",
-    "description": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims,\" according to the mayor's office.",
-    "content": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims,\" according to the mayor's office."
+    "description": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene.",
+    "content": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 03:32:10",
+    "author": "",
+    "description": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+    "content": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
@@ -88,15 +264,15 @@ const jsonData = [
     "content": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "Public Square: How a story about an election became a series about community",
-    "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-    "pub_date": "2026-12-12 01:55:20",
+    "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+    "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-12 01:48:41",
     "author": "",
-    "description": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
-    "content": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community."
+    "description": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+    "content": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
@@ -108,17 +284,6 @@ const jsonData = [
     "author": "",
     "description": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
     "content": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "What to know about the new US ban on popular hemp products",
-    "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-12 00:54:17",
-    "author": "",
-    "description": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-    "content": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
@@ -154,26 +319,15 @@ const jsonData = [
     "content": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-    "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-11 22:55:06",
+    "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+    "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-11 21:18:53",
     "author": "",
-    "description": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-    "content": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Indonesia elects new vice president as authorities probe alleged plot",
-    "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-    "pub_date": "2026-12-11 21:55:39",
-    "author": "",
-    "description": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
-    "content": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls."
+    "description": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
+    "content": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/simp?at_medium=RSS&at_campaign=rss",
@@ -198,28 +352,6 @@ const jsonData = [
     "content": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-    "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-    "pub_date": "2026-12-11 20:14:30",
-    "author": "",
-    "description": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
-    "content": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Will this law lower your electricity bill?",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-    "pub_date": "2026-12-11 20:00:00",
-    "author": "",
-    "description": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
-    "content": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?"
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -231,28 +363,6 @@ const jsonData = [
     "content": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
-    "link": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
-    "pub_date": "2026-12-11 19:39:40",
-    "author": "",
-    "description": "McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence \"American Pie.\"",
-    "content": "McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence \"American Pie.\""
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-11 19:15:53",
-    "author": "",
-    "description": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-    "content": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq702yd3896yo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -262,17 +372,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / Meta今年9月起在多个国家、地区陆续推出人工智能代理Muse。 美国科技公司Meta近日于香港、台湾推出名为“Muse”的人工智能代理（AI agent），迅速登上两地的苹果App Store免费应用程式排行榜首位。 有别于只会“问答”的聊天机器人，人工智能代理能协助用户“办事”，自动处理格价、订票、电邮等生活事务。但科技专家警告，免费的应用背后有代价，大量个人资料或会被科技公司利用。 “你觉得Meta和…",
     "content": "Getty Images / Meta今年9月起在多个国家、地区陆续推出人工智能代理Muse。 美国科技公司Meta近日于香港、台湾推出名为“Muse”的人工智能代理（AI agent），迅速登上两地的苹果App Store免费应用程式排行榜首位。 有别于只会“问答”的聊天机器人，人工智能代理能协助用户“办事”，自动处理格价、订票、电邮等生活事务。但科技专家警告，免费的应用背后有代价，大量个人资料或会被科技公司利用。 “你觉得Meta和Muse会做慈善吗？大家要醒一醒，不要只顾着使用，你使用会贡献很多资料。”香港软…"
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
-    "link": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
-    "pub_date": "2026-12-11 18:01:00",
-    "author": "",
-    "description": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more.",
-    "content": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
@@ -363,17 +462,6 @@ const jsonData = [
     "content": "Reuters / 梁杰财案引发亚裔群体对纽约市当局的不满。 美国总统特朗普（Donald Trump；川普）表示，他日前就中国移民厨师梁杰财（Jacky Liang Jie Cai）遇袭身亡事件与中国国家主席习近平通话。 与此同时，纽约市长佐兰·曼达尼（Zohran Mamdani；马姆达尼）据称在闭门会晤美国亚裔社群领袖时，就梁杰财命案发生后回应过慢致歉。 11月25日，42岁中国籍厨师梁杰财在纽约地铁列车及其后的月台上遭三名年轻人袭击，其中包括一名案发时12岁的男童。他于数日后伤重不治。 特朗普周四（12月1…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Cubans' mental health at breaking point as US blockade bites",
-    "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-11 14:03:06",
-    "author": "",
-    "description": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-    "content": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis."
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261211/shen-yun-investigation-federal-raid/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -394,28 +482,6 @@ const jsonData = [
     "author": "",
     "description": "PATRICIA COHEN2026年12月11日随着英伟达间谍丑闻加剧各方的猜疑，欧洲正在重新调整与北京和华盛顿的关系。 Stephanie Lecocq/Reuters Europe has for years been caught in the middle of the fierce rivalry between the United States and China for economic and technologic…",
     "content": "PATRICIA COHEN 2026年12月11日 随着英伟达间谍丑闻加剧各方的猜疑，欧洲正在重新调整与北京和华盛顿的关系。 Stephanie Lecocq/Reuters Europe has for years been caught in the middle of the fierce rivalry between the United States and China for economic and technological supremacy. 多年来，欧洲一直夹在美中争夺经济与技术霸权的激烈…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Africa's $10bn startup boom in question as firms close shop",
-    "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-11 12:57:17",
-    "author": "",
-    "description": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
-    "content": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Who is Time Person of The Year Dario Amodei?",
-    "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-11 12:44:15",
-    "author": "",
-    "description": "It comes as advances made by AI are triggering increased concerns about the technology.",
-    "content": "It comes as advances made by AI are triggering increased concerns about the technology."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/dual",
@@ -495,17 +561,6 @@ const jsonData = [
     "content": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-11 08:12:22",
-    "author": "",
-    "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-    "content": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -570,17 +625,6 @@ const jsonData = [
     "author": "",
     "description": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
     "content": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-    "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-11 05:37:53",
-    "author": "",
-    "description": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
-    "content": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
