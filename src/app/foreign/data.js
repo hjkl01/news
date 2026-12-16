@@ -1,25 +1,212 @@
 const jsonData = [
   {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "G20 exposes rifts between Trump and allies on Russia",
+    "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 09:44:27",
+    "author": "",
+    "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+    "content": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/opinion/20261216/ai-technology-china/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "美国忽视了人工智能最重大的风险",
+    "link": "https://cn.nytimes.com/opinion/20261216/ai-technology-china/dual",
+    "pub_date": "2026-12-16 09:06:02",
+    "author": "",
+    "description": "JAKE SULLIVAN2026年12月16日 Aaron Fernandez The United States has arrived at a turning point in its relationship with Anthropic, OpenAI and the other big artificial intelligence companies. These businesses’ A.I. programs ar…",
+    "content": "JAKE SULLIVAN 2026年12月16日 Aaron Fernandez The United States has arrived at a turning point in its relationship with Anthropic, OpenAI and the other big artificial intelligence companies. These businesses’ A.I. programs are reaching a level of innovation that m…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+    "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 08:25:42",
+    "author": "",
+    "description": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+    "content": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+    "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 08:23:55",
+    "author": "",
+    "description": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+    "content": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "Nvidia醜聞會否讓競爭對手得利？",
+    "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 08:16:16",
+    "author": "",
+    "description": "Getty Images / Nvidia行政总裁黄仁勋因丑闻被美国国会传召，接受议员质询。 在 Nvidia（辉达／英伟达）领导层卷入的丑闻风波背后，这家公司在用于训练和运行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市场上，仍然占据主导地位。 研究公司 Yole Group 的半导体分析师雨果·安托万（Hugo Antoine）指出，由黄仁勋（Jensen Huang）共同创办并领导的 …",
+    "content": "Getty Images / Nvidia行政总裁黄仁勋因丑闻被美国国会传召，接受议员质询。 在 Nvidia（辉达／英伟达）领导层卷入的丑闻风波背后，这家公司在用于训练和运行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市场上，仍然占据主导地位。 研究公司 Yole Group 的半导体分析师雨果·安托万（Hugo Antoine）指出，由黄仁勋（Jensen Huang）共同创办并领导的 Nvidia，占据人工智能芯片市场超过76%的份额。 初创企业和竞争对手都渴望从…"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "BBC lawyers to question Trump under oath next month in defamation case",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+    "pub_date": "2026-12-16 06:37:17",
+    "author": "",
+    "description": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+    "content": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+    "pub_date": "2026-12-16 06:06:56",
+    "author": "",
+    "description": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
+    "content": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms."
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
     "title": "Russia and Ukraine begin largest prisoner exchange of the war",
     "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 23:28:02",
+    "pub_date": "2026-12-16 05:32:38",
     "author": "",
     "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
     "content": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-    "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 23:06:25",
+    "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+    "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 03:32:53",
     "author": "",
-    "description": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-    "content": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth."
+    "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+    "content": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+    "pub_date": "2026-12-16 03:10:20",
+    "author": "",
+    "description": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+    "content": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 02:22:58",
+    "author": "",
+    "description": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+    "content": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 02:02:43",
+    "author": "",
+    "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+    "content": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+    "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 01:42:03",
+    "author": "",
+    "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+    "content": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "UN decries Haiti raids that killed nearly 300 people",
+    "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 01:32:27",
+    "author": "",
+    "description": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+    "content": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 01:02:38",
+    "author": "",
+    "description": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+    "content": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Takeaways from the Trump-hosted G20 summit",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+    "pub_date": "2026-12-16 01:01:00",
+    "author": "",
+    "description": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+    "content": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+    "pub_date": "2026-12-16 00:53:24",
+    "author": "",
+    "description": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors.",
+    "content": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Belgium confirms raids on houses linked to DR Congo president",
+    "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 00:49:17",
+    "author": "",
+    "description": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+    "content": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+    "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 00:49:01",
+    "author": "",
+    "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+    "content": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/simp?at_medium=RSS&at_campaign=rss",
@@ -33,15 +220,15 @@ const jsonData = [
     "content": "Getty Images / G20峰会：特朗普习近平今年第四次会面 普京遭多国领袖施压 G20峰会在美国佛罗里达州拉开帷幕。美国总统特朗普与中国国家主席习近平在多个场合并肩站立。这是他们一年来的第四次会见。 与此同时，G20领袖与俄罗斯总统普京展开了交锋。普京应特朗普之邀，透过视讯连线向G20峰会发表演说。 普京声称，俄罗斯对乌克兰发动的战争“并非入侵”，他抨击欧洲国家对俄实施制裁。他的言论随即遭到欧洲及其他G20领袖的驳斥。英国首相安迪·伯纳姆称，俄罗斯对乌克兰进行了“非法入侵”，并强调：“现在只有一个人能终结…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Tesla's self-driving system approved for whole of EU",
-    "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 22:06:38",
+    "title": "Israel and EU's top diplomats promise to repair strained relations",
+    "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-15 22:46:47",
     "author": "",
-    "description": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-    "content": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
+    "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+    "content": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
@@ -86,17 +273,6 @@ const jsonData = [
     "author": "",
     "description": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
     "content": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-    "pub_date": "2026-12-15 19:30:00",
-    "author": "",
-    "description": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-    "content": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
@@ -176,17 +352,6 @@ const jsonData = [
     "content": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 18:24:52",
-    "author": "",
-    "description": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-    "content": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
-  },
-  {
     "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
     "feed_name": "NPR News",
     "category": "国外",
@@ -196,17 +361,6 @@ const jsonData = [
     "author": "",
     "description": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
     "content": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-    "pub_date": "2026-12-15 18:00:00",
-    "author": "",
-    "description": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
-    "content": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state."
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
@@ -220,17 +374,6 @@ const jsonData = [
     "content": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-    "pub_date": "2026-12-15 17:30:15",
-    "author": "",
-    "description": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online …",
-    "content": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of …"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -242,26 +385,15 @@ const jsonData = [
     "content": "Getty Images / 观看片段：特朗普称结束乌克兰战争“一个巴掌拍不响”（英语影片） 美国总统唐纳德·特朗普（Donald Trump；川普）表示，结束乌克兰战争“一个巴掌拍不响”，以此反驳二十国集团（G20）峰会上针对俄罗斯总统弗拉基米尔·普京（Vladimir Putin）的批评。 特朗普在迈阿密对记者表示：“你也必须让泽连斯基总统参与进来。他也必须为此努力。” 欧洲领导人此前曾将矛头指向普京，英国首相安迪·安迪·伯纳姆（Andy Burnham）表示，普京是“目前唯一能够结束杀戮的人”。 透过视像连线…"
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief",
-    "pub_date": "2026-12-15 17:08:35",
-    "author": "",
-    "description": "Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools.",
-    "content": "Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "英中關係：從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
+    "title": "從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
     "link": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-15 17:02:03",
     "author": "",
-    "description": "Getty Images / 安迪·伯纳姆在迈阿密举行的G20峰会期间首次会见了习近平主席。 多年来，英国与中国的关系在热情接待和冷淡警告之间摇摆不定。如今，英国首相安迪·伯纳姆（Andy Burnham，安迪·柏南）希望结束这种外交上的过山车式局面。 他在迈阿密举行的二十国集团峰会（G20）期间，与中国国家主席习近平首次会晤，似乎要向北京发出信号：英国已准备好与世界第二大经济体建立更稳定、可预测的关系。 英国首相在谈话伊始便表示，他将…",
-    "content": "Getty Images / 安迪·伯纳姆在迈阿密举行的G20峰会期间首次会见了习近平主席。 多年来，英国与中国的关系在热情接待和冷淡警告之间摇摆不定。如今，英国首相安迪·伯纳姆（Andy Burnham，安迪·柏南）希望结束这种外交上的过山车式局面。 他在迈阿密举行的二十国集团峰会（G20）期间，与中国国家主席习近平首次会晤，似乎要向北京发出信号：英国已准备好与世界第二大经济体建立更稳定、可预测的关系。 英国首相在谈话伊始便表示，他将对中国采取与担任英格兰西北部大曼彻斯特市长时一样的“一贯”方针。 甚至有消息称，…"
+    "description": "Getty Images / 安迪·伯纳姆在迈阿密举行的G20峰会期间首次会见了习近平主席。 多年来，英国与中国的关系在热情接待和冷淡警告之间摇摆不定。如今，英国首相安迪·伯纳姆（Andy Burnham）希望结束这种外交上的过山车式局面。 他在迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平首次会晤，似乎要向北京发出信号：英国已准备好与世界第二大经济体建立更稳定、可预测的关系。 英国首相在谈话伊始便表示，他将对中国采取与…",
+    "content": "Getty Images / 安迪·伯纳姆在迈阿密举行的G20峰会期间首次会见了习近平主席。 多年来，英国与中国的关系在热情接待和冷淡警告之间摇摆不定。如今，英国首相安迪·伯纳姆（Andy Burnham）希望结束这种外交上的过山车式局面。 他在迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平首次会晤，似乎要向北京发出信号：英国已准备好与世界第二大经济体建立更稳定、可预测的关系。 英国首相在谈话伊始便表示，他将对中国采取与担任英格兰西北部大曼彻斯特市长时一样的“一贯”方针。 甚至有消息称，英王查理斯三…"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
@@ -273,28 +405,6 @@ const jsonData = [
     "author": "",
     "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
     "content": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
-    "pub_date": "2026-12-15 16:38:01",
-    "author": "",
-    "description": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to p…",
-    "content": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-    "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 15:53:41",
-    "author": "",
-    "description": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-    "content": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
@@ -326,8 +436,8 @@ const jsonData = [
     "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-15 15:42:28",
     "author": "",
-    "description": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-    "content": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders."
+    "description": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+    "content": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/simp?at_medium=RSS&at_campaign=rss",
@@ -377,12 +487,12 @@ const jsonData = [
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6702l0g178qo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」，貝安德敦促他「立即停止殺戮」",
+    "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」 貝安德敦促他「立即停止殺戮」",
     "link": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-15 12:27:03",
     "author": "",
-    "description": "Pool / 俄罗斯总统普京：乌克兰战争“并非入侵”（英语影片） 俄罗斯总统普京（Vladimir Putin，普丁）在美国总统特朗普（Donald Trump，川普）于佛罗里达州高尔夫球度假村主办的二十国集团（G20）峰会上，强硬否认俄罗斯曾入侵乌克兰。 普京透过视像连线向各国领导人发言，他还批评西方国家对俄罗斯实施的制裁。 就在普京发言前不久，英国首相安迪·伯纳姆（Andy Burnham，安迪·柏南）谴责俄罗斯“非法入侵”乌克兰。…",
-    "content": "Pool / 俄罗斯总统普京：乌克兰战争“并非入侵”（英语影片） 俄罗斯总统普京（Vladimir Putin，普丁）在美国总统特朗普（Donald Trump，川普）于佛罗里达州高尔夫球度假村主办的二十国集团（G20）峰会上，强硬否认俄罗斯曾入侵乌克兰。 普京透过视像连线向各国领导人发言，他还批评西方国家对俄罗斯实施的制裁。 就在普京发言前不久，英国首相安迪·伯纳姆（Andy Burnham，安迪·柏南）谴责俄罗斯“非法入侵”乌克兰。 中国国家主席习近平、法国总统马克龙（Emmanuel Macron）及巴西总统…"
+    "description": "Pool / 俄罗斯总统普京：乌克兰战争“并非入侵”（英语影片） 俄罗斯总统普京（Vladimir Putin，普丁）在美国总统特朗普（Donald Trump，川普）于佛罗里达州高尔夫球度假村主办的二十国集团（G20）峰会上，强硬否认俄罗斯曾入侵乌克兰。 普京透过视像连线向各国领导人发言，他还批评西方国家对俄罗斯实施的制裁。 就在普京发言前不久，英国首相安迪·伯纳姆（Andy Burnham，安迪·伯纳姆）谴责俄罗斯“非法入侵”乌克兰…",
+    "content": "Pool / 俄罗斯总统普京：乌克兰战争“并非入侵”（英语影片） 俄罗斯总统普京（Vladimir Putin，普丁）在美国总统特朗普（Donald Trump，川普）于佛罗里达州高尔夫球度假村主办的二十国集团（G20）峰会上，强硬否认俄罗斯曾入侵乌克兰。 普京透过视像连线向各国领导人发言，他还批评西方国家对俄罗斯实施的制裁。 就在普京发言前不久，英国首相安迪·伯纳姆（Andy Burnham，安迪·伯纳姆）谴责俄罗斯“非法入侵”乌克兰。 中国国家主席习近平、法国总统马克龙（Emmanuel Macron）及巴西总…"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
@@ -528,17 +638,6 @@ const jsonData = [
     "content": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Satellite images reveal scale of Serbia blast damage",
-    "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 02:07:22",
-    "author": "",
-    "description": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-    "content": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -616,17 +715,6 @@ const jsonData = [
     "content": "China's Ministry of Emergency Management / 当局已派出数百名人员展开救援行动 中国官方媒体报道，中国西北部甘肃省发生5.8级地震，造成至少61人死亡，超过120人受伤。 中国当局表示，地震发生在当地时间周一（12月14日）05:13（格林尼治标准时间21:13），震央位于白银市会宁县，震源深度10公里。 官方媒体报道，当局已派出数百名应急救援人员，但降雪天气及路面结冰令搜救行动变得复杂。 报道指，部分民众被困家中，另有一些人已从废墟中获救。 CCTV / 地震发生一刻。 A…"
   },
   {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261214/us-israel-netanyahu-us/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "内塔尼亚胡卸任，美以关系能否迎来转机？",
-    "link": "https://cn.nytimes.com/world/20261214/us-israel-netanyahu-us/dual",
-    "pub_date": "2026-12-14 12:36:02",
-    "author": "",
-    "description": "KATRIN BENNHOLD2026年12月14日周四，本雅明·内塔尼亚胡在以色列议会。 Abir Sultan/Agence France-Presse — Getty Images As Benjamin Netanyahu departs as Israel’s prime minister, he leaves behind a much worse relationship with the United States. I…",
-    "content": "KATRIN BENNHOLD 2026年12月14日 周四，本雅明·内塔尼亚胡在以色列议会。 Abir Sultan/Agence France-Presse — Getty Images As Benjamin Netanyahu departs as Israel’s prime minister, he leaves behind a much worse relationship with the United States. Israel’s relations with its closest and…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -636,28 +724,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / 特朗普出席在其私人海湖庄园俱乐部举行的活动 在迈阿密灼热的阳光下，全球最大经济体的领导人将于周一与周二（12月14-15日）齐聚，参加在美国总统唐纳德·特朗普（Donald Trump 川普）私人度假村举行的G20峰会。 去年9月，特朗普宣布他将于迈阿密-戴德县的酒店与高尔夫度假村特朗普国家多拉尔（Trump National Doral）主办各国元首峰会。 “G20将在我们国家最伟大的城市之一举行：美丽的…",
     "content": "Getty Images / 特朗普出席在其私人海湖庄园俱乐部举行的活动 在迈阿密灼热的阳光下，全球最大经济体的领导人将于周一与周二（12月14-15日）齐聚，参加在美国总统唐纳德·特朗普（Donald Trump 川普）私人度假村举行的G20峰会。 去年9月，特朗普宣布他将于迈阿密-戴德县的酒店与高尔夫度假村特朗普国家多拉尔（Trump National Doral）主办各国元首峰会。 “G20将在我们国家最伟大的城市之一举行：美丽的迈阿密。”他说，并宣布这座城市将首次在历史上主办该活动。 这个选择并非巧合。近年…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cvde10d11lppo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
-    "link": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-14 08:28:52",
-    "author": "",
-    "description": "AFP via Getty Images 英国首相安迪·伯纳姆（Andy Burnham）表示，他不会在俄罗斯总统弗拉基米尔·普京（Vladimir Putin）遥距出席二十国集团（G20）峰会时中途离场，而是会公开批评其所作所为，因为他“已经仔细考虑过这个问题”。 首相在前往迈阿密（Miami）参加峰会途中发表讲话，誓言“留在会场，毫不含糊地谴责俄罗斯对乌克兰的非法入侵”。 他认为抵制谈话只是一种“姿态”，并表示留在房间里是“更强而有…",
-    "content": "AFP via Getty Images 英国首相安迪·伯纳姆（Andy Burnham）表示，他不会在俄罗斯总统弗拉基米尔·普京（Vladimir Putin）遥距出席二十国集团（G20）峰会时中途离场，而是会公开批评其所作所为，因为他“已经仔细考虑过这个问题”。 首相在前往迈阿密（Miami）参加峰会途中发表讲话，誓言“留在会场，毫不含糊地谴责俄罗斯对乌克兰的非法入侵”。 他认为抵制谈话只是一种“姿态”，并表示留在房间里是“更强而有力的做法”。 克里姆林宫发言人德米特里·佩斯科夫（Dmitry Peskov）向…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-    "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-14 03:02:42",
-    "author": "",
-    "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-    "content": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c920xj07mp13o/simp?at_medium=RSS&at_campaign=rss",
