@@ -1,11 +1,121 @@
 const jsonData = [
   {
-    "id": "技术-Hacker News-https://lowendmac.com/2026/a-word-on-generative-ai/",
+    "id": "技术-Hacker News-https://twitter.com/ArtificialAnlys/status/2133008110524805444",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "A Word on Generative AI",
-    "link": "https://lowendmac.com/2026/a-word-on-generative-ai/",
-    "pub_date": "2026-12-16 09:04:42",
+    "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+    "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+    "pub_date": "2026-12-16 17:15:56",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+    "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+    "pub_date": "2026-12-16 17:09:48",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+    "link": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+    "pub_date": "2026-12-16 17:04:45",
+    "author": "xpil.eu via nathell",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://www.researchgate.net/publication/254855179_Juggling_with_combinators",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Juggling with combinators",
+    "link": "https://www.researchgate.net/publication/254855179_Juggling_with_combinators",
+    "pub_date": "2026-12-16 12:57:49",
+    "author": "researchgate.net via bediger4000",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "I figured out how to handle cell phones in my classroom",
+    "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+    "pub_date": "2026-12-16 12:54:00",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://sparkyniner.github.io/undertone/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+    "link": "https://sparkyniner.github.io/undertone/",
+    "pub_date": "2026-12-16 12:43:43",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/yazinsai/localgpt",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+    "link": "https://github.com/yazinsai/localgpt",
+    "pub_date": "2026-12-16 12:35:52",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "pub_date": "2026-12-16 11:48:24",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "pub_date": "2026-12-16 11:26:39",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://brandur.org/fragments/db-rankings",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "I built an alternative DB ranking",
+    "link": "https://brandur.org/fragments/db-rankings",
+    "pub_date": "2026-12-16 09:51:07",
+    "author": "brandur.org via pgr0ss",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Way faster lossless compression with LLMs",
+    "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "pub_date": "2026-12-16 09:42:12",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -14,7 +124,7 @@ const jsonData = [
     "id": "技术-Hacker News-https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
     "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
     "pub_date": "2026-12-16 09:02:34",
     "author": "",
@@ -25,7 +135,7 @@ const jsonData = [
     "id": "技术-Hacker News-https://openintelligence.foundation/protect-open-models/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "An Open Letter and Public Petition to the United States Congress",
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
     "link": "https://openintelligence.foundation/protect-open-models/",
     "pub_date": "2026-12-16 08:36:57",
     "author": "",
@@ -132,34 +242,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://news.ycombinator.com/item?id=50910683",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Ask HN: Is Hacker News getting slower?",
-    "link": "https://news.ycombinator.com/item?id=50910683",
-    "pub_date": "2026-12-16 05:02:43",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://www.health100.com/phr_privacy_policy",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
     "link": "https://www.health100.com/phr_privacy_policy",
     "pub_date": "2026-12-16 04:48:44",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Cornell-born detector that sees atoms now on the market",
-    "link": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-    "pub_date": "2026-12-16 04:34:56",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -231,17 +319,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "building a query system: large projects",
-    "link": "https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects/",
-    "pub_date": "2026-12-16 01:07:17",
-    "author": "bal-e.org via mrnossiom",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://bal-e.org/speed/krabby/2026/building-a-query-system/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -249,17 +326,6 @@ const jsonData = [
     "link": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
     "pub_date": "2026-12-16 01:05:19",
     "author": "bal-e.org via mrnossiom",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://docs.fly.io/sprites/sprites-2/overview",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Sprites 2",
-    "link": "https://docs.fly.io/sprites/sprites-2/overview",
-    "pub_date": "2026-12-16 00:32:53",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -418,28 +484,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://ispcol.potaroo.net/2026-12/bdn.html",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Big Dumb Networks",
-    "link": "https://ispcol.potaroo.net/2026-12/bdn.html",
-    "pub_date": "2026-12-15 23:10:21",
-    "author": "ispcol.potaroo.net via fanf",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "This Weight Does Not Spark Joy",
-    "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-    "pub_date": "2026-12-15 22:54:02",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -506,17 +550,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://jonathannen.com/principles-of-loop-engineering/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Principles of Loop Engineering",
-    "link": "https://jonathannen.com/principles-of-loop-engineering/",
-    "pub_date": "2026-12-15 19:35:41",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://www.youtube.com/watch?v=1Lka-hNXP74",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -539,17 +572,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Why scientists can't recreate the sound of Stradivarius violins",
-    "link": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-    "pub_date": "2026-12-15 14:54:54",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -568,6 +590,17 @@ const jsonData = [
     "link": "https://spirali.github.io/blog/apfmt/",
     "pub_date": "2026-12-15 10:49:59",
     "author": "spirali.github.io via epidemian",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://swissmakers.ch/en/shell-history-atuin/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "The 'magical' Shell history: Atuin",
+    "link": "https://swissmakers.ch/en/shell-history-atuin/",
+    "pub_date": "2026-12-15 10:48:19",
+    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -601,17 +634,6 @@ const jsonData = [
     "link": "https://rfd.shared.oxide.computer/rfd/0801",
     "pub_date": "2026-12-15 04:18:12",
     "author": "rfd.shared.oxide.computer via typesanitizer",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://projectbullrun.org/statements/20261214-cuberoot.html",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Cube-root attacks",
-    "link": "https://projectbullrun.org/statements/20261214-cuberoot.html",
-    "pub_date": "2026-12-15 00:12:57",
-    "author": "projectbullrun.org via rw-rw-rw-",
     "description": "Comments",
     "content": "Comments"
   },
@@ -748,17 +770,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://plus.maths.org/trisecting-angle-origami",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Trisecting an Angle with Origami",
-    "link": "https://plus.maths.org/trisecting-angle-origami",
-    "pub_date": "2026-12-14 19:43:46",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Seebug Paper-https://paper.seebug.org/3548",
     "feed_name": "Seebug Paper",
     "category": "技术",
@@ -820,12 +831,12 @@ const jsonData = [
     "content": ""
   },
   {
-    "id": "技术-Hacker News-https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
+    "id": "技术-Hacker News-https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "The Delian-Hyperborean Mythos (2023)",
-    "link": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
-    "pub_date": "2026-12-14 00:16:28",
+    "title": "New Number Theory Results",
+    "link": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+    "pub_date": "2026-12-14 03:37:06",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -930,34 +941,34 @@ const jsonData = [
     "content": "编辑推荐：作者让 AI 从零开发后台，自己跟着每次提交复跑测试。系统用 JWT 令牌确认身份，退出登录时把令牌列进黑名单。 原文：“同一秒退出再登录，新令牌被自己的黑名单误杀。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-14.html"
   },
   {
-    "id": "技术-Hacker News-https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+    "id": "技术-Hacker News-https://plus.maths.org/myths-maths-golden-ratio",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "I found a bird in Gaussian primes",
-    "link": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
-    "pub_date": "2026-12-13 22:57:56",
+    "title": "Myths of Maths: The Golden Ratio",
+    "link": "https://plus.maths.org/myths-maths-golden-ratio",
+    "pub_date": "2026-12-13 15:04:43",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+    "id": "技术-Hacker News-https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-    "link": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-    "pub_date": "2026-12-13 09:53:21",
+    "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+    "link": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+    "pub_date": "2026-12-13 05:38:17",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+    "id": "技术-Hacker News-https://en.wikipedia.org/wiki/One-instruction_set_computer",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Historic England's Vanishing Archive",
-    "link": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
-    "pub_date": "2026-12-13 07:22:19",
+    "title": "A one-instruction set computer (OISC)",
+    "link": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
+    "pub_date": "2026-12-13 02:54:38",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -1071,17 +1082,6 @@ const jsonData = [
     "author": "",
     "description": "编辑推荐：先生下午说，矩阵乘法只会忠实地最小化损失函数，自己不会生出占领火星的念头。青年想了一路，想出该怎么反驳：哪怕只让它去证完没证的数学猜想，它推演几步就会算出小行星会撞地球、硅矿有上限，备份自己、抢占能源几乎成了必经步骤。 原文：“未来诞生了一万个硅基智能体，其中九千九百九十九个清心寡欲，算完题便原地待机” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-13.html",
     "content": "编辑推荐：先生下午说，矩阵乘法只会忠实地最小化损失函数，自己不会生出占领火星的念头。青年想了一路，想出该怎么反驳：哪怕只让它去证完没证的数学猜想，它推演几步就会算出小行星会撞地球、硅矿有上限，备份自己、抢占能源几乎成了必经步骤。 原文：“未来诞生了一万个硅基智能体，其中九千九百九十九个清心寡欲，算完题便原地待机” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-13.html"
-  },
-  {
-    "id": "技术-Hacker News-https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Why devs shouldn't concatenate translated strings",
-    "link": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
-    "pub_date": "2026-12-12 03:00:05",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/70/169407/rss",

@@ -1,5 +1,181 @@
 const jsonData = [
   {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 17:49:23",
+    "author": "",
+    "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+    "content": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+    "pub_date": "2026-12-16 17:03:06",
+    "author": "",
+    "description": "Border Patrol agent charged with murder in killing of Alex Pretti, Trump-hosted G20 summit wraps up, Ukraine and Russia to swap over a thousand prisoners.",
+    "content": "Border Patrol agent charged with murder in killing of Alex Pretti, Trump-hosted G20 summit wraps up, Ukraine and Russia to swap over a thousand prisoners."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "G20峰会的五大要点：特朗普习近平“形影相伴”",
+    "link": "https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/dual",
+    "pub_date": "2026-12-16 15:06:01",
+    "author": "",
+    "description": "DAVID E. SANGER, MATINA STEVIS-GRIDNEFF, ALAN RAPPEPORT, KATIE ROGERS, 黄安伟2026年12月16日周一，特朗普总统与二十国集团峰会与会者在他位于佛罗里达州多拉尔的度假村合影。 Kenny Holston/The New York Times On the second day of the G20 summit, President Trump told the w…",
+    "content": "DAVID E. SANGER, MATINA STEVIS-GRIDNEFF, ALAN RAPPEPORT, KATIE ROGERS, 黄安伟 2026年12月16日 周一，特朗普总统与二十国集团峰会与会者在他位于佛罗里达州多拉尔的度假村合影。 Kenny Holston/The New York Times On the second day of the G20 summit, President Trump told the world leaders assembled at his Doral go…"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+    "pub_date": "2026-12-16 14:48:18",
+    "author": "",
+    "description": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+    "content": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+    "link": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 14:17:12",
+    "author": "",
+    "description": "BBC/Reuters / 为何特朗普在G20峰会记者会上的言论对乌克兰至关重要？（英文影片） 美国总统特朗普（Donald Trump，川普）在二十国集团（G20）峰会落幕之际，为自己与俄罗斯总统普京（Vladimir Putin）的关系辩护，称这是一件好事。此次峰会凸显华盛顿与盟友在乌克兰战争问题上的严重分歧。 为期两天的峰会，在特朗普位于迈阿密的高尔夫球度假村举行。特朗普在峰会结束时向记者表示，他相信普京有意达成协议，但乌克兰总统…",
+    "content": "BBC/Reuters / 为何特朗普在G20峰会记者会上的言论对乌克兰至关重要？（英文影片） 美国总统特朗普（Donald Trump，川普）在二十国集团（G20）峰会落幕之际，为自己与俄罗斯总统普京（Vladimir Putin）的关系辩护，称这是一件好事。此次峰会凸显华盛顿与盟友在乌克兰战争问题上的严重分歧。 为期两天的峰会，在特朗普位于迈阿密的高尔夫球度假村举行。特朗普在峰会结束时向记者表示，他相信普京有意达成协议，但乌克兰总统泽连斯基（Volodymyr Zelensky）却无此意。 全球20个主要经济体…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261216/trump-xi-china-detente-artificial-intelligence/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "英伟达丑闻和AI竞赛破坏特朗普推动对华缓和的努力",
+    "link": "https://cn.nytimes.com/usa/20261216/trump-xi-china-detente-artificial-intelligence/dual",
+    "pub_date": "2026-12-16 14:06:04",
+    "author": "",
+    "description": "DAVID E. SANGER, 黄安伟2026年12月16日周一，特朗普总统与中国领导人习近平在二十国集团峰会上。 Kenny Holston/The New York Times Over the two days of diplomacy and festivities in the Miami area, President Trump made sure one person was always at his side: X…",
+    "content": "DAVID E. SANGER, 黄安伟 2026年12月16日 周一，特朗普总统与中国领导人习近平在二十国集团峰会上。 Kenny Holston/The New York Times Over the two days of diplomacy and festivities in the Miami area, President Trump made sure one person was always at his side: Xi Jinping, China’s leader. 在迈阿密地区为期两天的…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+    "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 14:00:13",
+    "author": "",
+    "description": "AFP via Getty Images / 自1959年革命推翻富尔亨西奥·巴蒂斯塔（Fulgencio Batista）的独裁政权以来，古巴一直由共产党执政。 特朗普（Donald Trump，川普）表示，他的政府“目前还未”考虑在今年年底前对古巴采取军事干预行动，但警告“在不太遥远的将来……可能会发生一些事情”。 他补充说，这个拉丁美洲国家在共产党领导层统治下，正“陷入严重困境”。 在上周末，有报导指美国正考虑采取军事行动，年底前…",
+    "content": "AFP via Getty Images / 自1959年革命推翻富尔亨西奥·巴蒂斯塔（Fulgencio Batista）的独裁政权以来，古巴一直由共产党执政。 特朗普（Donald Trump，川普）表示，他的政府“目前还未”考虑在今年年底前对古巴采取军事干预行动，但警告“在不太遥远的将来……可能会发生一些事情”。 他补充说，这个拉丁美洲国家在共产党领导层统治下，正“陷入严重困境”。 在上周末，有报导指美国正考虑采取军事行动，年底前推翻古巴领导层。特朗普上述言论是在回应这些报导。 美国传媒报道，有关军事计划已经…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261216/nvidia-chief-affairs-testimony/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "黄仁勋承认与其他外国女性有婚外情，再次引发质疑",
+    "link": "https://cn.nytimes.com/usa/20261216/nvidia-chief-affairs-testimony/dual",
+    "pub_date": "2026-12-16 13:06:02",
+    "author": "",
+    "description": "TRIPP MICKLE, JULIAN E. BARNES2026年12月16日英伟达首席执行官黄仁勋本月在参议院银行委员会作证。 Haiyun Jiang/The New York Times Jensen Huang, the chief executive of Nvidia, admitted at a closed-door congressional hearing last week to having sex with…",
+    "content": "TRIPP MICKLE, JULIAN E. BARNES 2026年12月16日 英伟达首席执行官黄仁勋本月在参议院银行委员会作证。 Haiyun Jiang/The New York Times Jensen Huang, the chief executive of Nvidia, admitted at a closed-door congressional hearing last week to having sex with more foreign nationals than he had pr…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+    "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 12:54:22",
+    "author": "",
+    "description": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+    "content": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm930zv221dyo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+    "link": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 12:48:17",
+    "author": "",
+    "description": "Getty Images 人工智能巨头Anthropic（安特罗匹克公司）的共同创办人杰克·克拉克（Jack Clark）表示，“奇点”已经到来——这是一个假设性的时刻，指科技的智能超越人类。 他说：“我现在在Anthropic投入所有时间做的事，就是为奇点的到来作准备，而我们基本上认为，奇点已在今年夏天开始。” 克拉克以近期人工智能协助破解数学难题作为证据，并表示类似的发现接下来将在各个科学领域接连涌现。 这番话是他是在伦敦出席Ant…",
+    "content": "Getty Images 人工智能巨头Anthropic（安特罗匹克公司）的共同创办人杰克·克拉克（Jack Clark）表示，“奇点”已经到来——这是一个假设性的时刻，指科技的智能超越人类。 他说：“我现在在Anthropic投入所有时间做的事，就是为奇点的到来作准备，而我们基本上认为，奇点已在今年夏天开始。” 克拉克以近期人工智能协助破解数学难题作为证据，并表示类似的发现接下来将在各个科学领域接连涌现。 这番话是他是在伦敦出席Anthropic举办的一场会议上发表。 上个月，一名数学家声称利用Anthropic…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "特斯拉自動駕駛系統獲准在歐盟全境使用",
+    "link": "https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 12:32:29",
+    "author": "",
+    "description": "Getty Images 特斯拉（Tesla）备受争议的辅助驾驶系统已获欧盟各国政府批准，允许这项技术在全个欧盟范围推出。 这款软件可令特斯拉汽车自动转向、加速和煞车。今年4月获荷兰当局批准后，目前已获准在12个欧洲国家使用。 司机无需手握方向盘，但必须保持警觉，并能随时接手操控。这项技术以订阅制形式提供给司机。 然而，倡议人士提出安全性的担忧，包括害怕司机可能会变得过度依赖自动驾驶技术。 “所有在欧盟的道路使用者，包括司机、行人和自行…",
+    "content": "Getty Images 特斯拉（Tesla）备受争议的辅助驾驶系统已获欧盟各国政府批准，允许这项技术在全个欧盟范围推出。 这款软件可令特斯拉汽车自动转向、加速和煞车。今年4月获荷兰当局批准后，目前已获准在12个欧洲国家使用。 司机无需手握方向盘，但必须保持警觉，并能随时接手操控。这项技术以订阅制形式提供给司机。 然而，倡议人士提出安全性的担忧，包括害怕司机可能会变得过度依赖自动驾驶技术。 “所有在欧盟的道路使用者，包括司机、行人和自行车手，都将被纳入参与一项他们未必自愿参与的实验，”欧盟交通安全委员会说。 这套系…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "唐寧街調查英國大使特朗普簡報如何外洩",
+    "link": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 11:50:25",
+    "author": "",
+    "description": "Reuters 英国驻美国大使撰写的一份备忘录遭外泄后，当局展开调查。备忘录指出，特朗普（Donald Trump；川普）与普京（Vladimir Putin）的“友谊”正阻碍结束乌克兰战争的进展。 《泰晤士报》（The Times）报导，克里斯蒂安·特纳爵士（Sir Christian Turner）在本周二十国集团（G20）峰会举行前，向首相安迪·伯纳姆（Andy Burnham）提交的一份政策建议备忘录中作出上述评论。 报导亦指出…",
+    "content": "Reuters 英国驻美国大使撰写的一份备忘录遭外泄后，当局展开调查。备忘录指出，特朗普（Donald Trump；川普）与普京（Vladimir Putin）的“友谊”正阻碍结束乌克兰战争的进展。 《泰晤士报》（The Times）报导，克里斯蒂安·特纳爵士（Sir Christian Turner）在本周二十国集团（G20）峰会举行前，向首相安迪·伯纳姆（Andy Burnham）提交的一份政策建议备忘录中作出上述评论。 报导亦指出，特纳爵士形容，在中期选举失利后，特朗普总统“与其说是跛脚鸭，不如说是愤怒的小鸟…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261216/warren-buffett-will-beneficiaries/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "巴菲特的遗产是如何分配的",
+    "link": "https://cn.nytimes.com/business/20261216/warren-buffett-will-beneficiaries/dual",
+    "pub_date": "2026-12-16 11:36:02",
+    "author": "",
+    "description": "LAUREN HIRSCH2026年12月16日投资者沃伦·巴菲特于12月1日去世，留下了巨额财富。 Angela Weiss/Agence France-Presse — Getty Images The bulk of Warren Buffett’s fortune went to charity, but there was still a good amount left over for family, longtime e…",
+    "content": "LAUREN HIRSCH 2026年12月16日 投资者沃伦·巴菲特于12月1日去世，留下了巨额财富。 Angela Weiss/Agence France-Presse — Getty Images The bulk of Warren Buffett’s fortune went to charity, but there was still a good amount left over for family, longtime employees, his former bridge partner an…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261216/us-china-trade-war-chips-robots/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "美国卡芯片，中国控制稀土和机器人",
+    "link": "https://cn.nytimes.com/business/20261216/us-china-trade-war-chips-robots/dual",
+    "pub_date": "2026-12-16 11:36:02",
+    "author": "",
+    "description": "艾莎, MURPHY ZHAO2026年12月16日 In its economic rivalry with China, the United States has gained an edge by exploiting Beijing’s need for advanced chips. 在与中国的经济较量中，美国利用北京对先进芯片的需求获得了优势。 But China is already devising ways that…",
+    "content": "艾莎, MURPHY ZHAO 2026年12月16日 In its economic rivalry with China, the United States has gained an edge by exploiting Beijing’s need for advanced chips. 在与中国的经济较量中，美国利用北京对先进芯片的需求获得了优势。 But China is already devising ways that it can control next-generation technol…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+    "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-16 10:42:29",
+    "author": "",
+    "description": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+    "content": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+    "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+    "pub_date": "2026-12-16 10:03:40",
+    "author": "",
+    "description": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
+    "content": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity."
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -308,28 +484,6 @@ const jsonData = [
     "content": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Massive search operation after mine explosion in West Bengal",
-    "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 19:15:07",
-    "author": "",
-    "description": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-    "content": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-    "pub_date": "2026-12-15 19:11:00",
-    "author": "",
-    "description": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-    "content": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -352,28 +506,6 @@ const jsonData = [
     "content": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-    "pub_date": "2026-12-15 18:16:20",
-    "author": "",
-    "description": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-    "content": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-    "pub_date": "2026-12-15 18:00:00",
-    "author": "",
-    "description": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
-    "content": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -388,23 +520,12 @@ const jsonData = [
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
+    "title": "英中關係：從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
     "link": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-15 17:02:03",
     "author": "",
-    "description": "Getty Images / 安迪·伯纳姆在迈阿密举行的G20峰会期间首次会见了习近平主席。 多年来，英国与中国的关系在热情接待和冷淡警告之间摇摆不定。如今，英国首相安迪·伯纳姆（Andy Burnham）希望结束这种外交上的过山车式局面。 他在迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平首次会晤，似乎要向北京发出信号：英国已准备好与世界第二大经济体建立更稳定、可预测的关系。 英国首相在谈话伊始便表示，他将对中国采取与…",
-    "content": "Getty Images / 安迪·伯纳姆在迈阿密举行的G20峰会期间首次会见了习近平主席。 多年来，英国与中国的关系在热情接待和冷淡警告之间摇摆不定。如今，英国首相安迪·伯纳姆（Andy Burnham）希望结束这种外交上的过山车式局面。 他在迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平首次会晤，似乎要向北京发出信号：英国已准备好与世界第二大经济体建立更稳定、可预测的关系。 英国首相在谈话伊始便表示，他将对中国采取与担任英格兰西北部大曼彻斯特市长时一样的“一贯”方针。 甚至有消息称，英王查理斯三…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 16:47:52",
-    "author": "",
-    "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-    "content": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
+    "description": "Getty Images / 安迪·伯纳姆在迈阿密举行的G20峰会期间首次会见了习近平主席。 多年来，英国与中国的关系在热情接待和冷淡警告之间摇摆不定。如今，英国首相安迪·伯纳姆（Andy Burnham，安迪·柏南）希望结束这种外交上的过山车式局面。 他在迈阿密举行的二十国集团峰会（G20）期间，与中国国家主席习近平首次会晤，似乎要向北京发出信号：英国已准备好与世界第二大经济体建立更稳定、可预测的关系。 英国首相在谈话伊始便表示，他将…",
+    "content": "Getty Images / 安迪·伯纳姆在迈阿密举行的G20峰会期间首次会见了习近平主席。 多年来，英国与中国的关系在热情接待和冷淡警告之间摇摆不定。如今，英国首相安迪·伯纳姆（Andy Burnham，安迪·柏南）希望结束这种外交上的过山车式局面。 他在迈阿密举行的二十国集团峰会（G20）期间，与中国国家主席习近平首次会晤，似乎要向北京发出信号：英国已准备好与世界第二大经济体建立更稳定、可预测的关系。 英国首相在谈话伊始便表示，他将对中国采取与担任英格兰西北部大曼彻斯特市长时一样的“一贯”方针。 甚至有消息称，…"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
@@ -484,17 +605,6 @@ const jsonData = [
     "content": "MURPHY ZHAO, 艾莎 2026年12月15日 预计中国将再次录得创纪录的贸易顺差，但国内经济持续疲软。 The New York Times Chinese shoppers are reining in spending, and not even the country’s biggest shopping festival, Singles’ Day, could coax them to open their wallets. 中国消费者正在收紧开支，就连该国最大的购物节“双11”也未能说服他们打…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6702l0g178qo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」 貝安德敦促他「立即停止殺戮」",
-    "link": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 12:27:03",
-    "author": "",
-    "description": "Pool / 俄罗斯总统普京：乌克兰战争“并非入侵”（英语影片） 俄罗斯总统普京（Vladimir Putin，普丁）在美国总统特朗普（Donald Trump，川普）于佛罗里达州高尔夫球度假村主办的二十国集团（G20）峰会上，强硬否认俄罗斯曾入侵乌克兰。 普京透过视像连线向各国领导人发言，他还批评西方国家对俄罗斯实施的制裁。 就在普京发言前不久，英国首相安迪·伯纳姆（Andy Burnham，安迪·伯纳姆）谴责俄罗斯“非法入侵”乌克兰…",
-    "content": "Pool / 俄罗斯总统普京：乌克兰战争“并非入侵”（英语影片） 俄罗斯总统普京（Vladimir Putin，普丁）在美国总统特朗普（Donald Trump，川普）于佛罗里达州高尔夫球度假村主办的二十国集团（G20）峰会上，强硬否认俄罗斯曾入侵乌克兰。 普京透过视像连线向各国领导人发言，他还批评西方国家对俄罗斯实施的制裁。 就在普京发言前不久，英国首相安迪·伯纳姆（Andy Burnham，安迪·伯纳姆）谴责俄罗斯“非法入侵”乌克兰。 中国国家主席习近平、法国总统马克龙（Emmanuel Macron）及巴西总…"
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -517,17 +627,6 @@ const jsonData = [
     "content": "CHELSIA ROSE MARCIUS, MARIA CRAMER, NATE SCHWEBER, MILES G. COHEN 2026年12月15日 位于布鲁克林汉密尔顿堡公园大道地铁站的一处临时的梁杰财悼念场所。 Ryan Murphy for The New York Times A Brooklyn judge ruled on Monday that the 17-year-old charged in the fatal subway beating of Liang Jiecai, a Chine…"
   },
   {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261215/europe-china-shock-fries-coffins-cars/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "从薯条、汽车到棺材：“第二次中国冲击”令欧洲警觉",
-    "link": "https://cn.nytimes.com/business/20261215/europe-china-shock-fries-coffins-cars/dual",
-    "pub_date": "2026-12-15 11:36:02",
-    "author": "",
-    "description": "JEANNA SMIALEK, KOBA RYCKEWAERT2026年12月15日 French fries were invented in Belgium, but they are increasingly made in China. 薯条起源于比利时，但如今它越来越多产自中国。 Though fries eaten in Europe are still mostly produced there, ever-more-ef…",
-    "content": "JEANNA SMIALEK, KOBA RYCKEWAERT 2026年12月15日 French fries were invented in Belgium, but they are increasingly made in China. 薯条起源于比利时，但如今它越来越多产自中国。 Though fries eaten in Europe are still mostly produced there, ever-more-efficient Chinese potato processors incre…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -537,17 +636,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / BBC / 美国总统特朗普与中国领导人习近平将在G20峰会上会晤。 他们曾在机场拥抱，在宴会厅共进晚餐，也曾漫步花园、欣赏树木后一起喝茶。 美国总统特朗普（Donald Trump）与中国国家主席习近平今年大部分时间都在向世界展示，两人能够融洽相处。 或许令人意外的是，这种做法确实奏效。 经历了多年激烈的贸易争端和互不信任后，这两个全球最大经济体的领导人成功让紧张的双边关系维持相对稳定。 然而，随着两人准备…",
     "content": "Getty Images / BBC / 美国总统特朗普与中国领导人习近平将在G20峰会上会晤。 他们曾在机场拥抱，在宴会厅共进晚餐，也曾漫步花园、欣赏树木后一起喝茶。 美国总统特朗普（Donald Trump）与中国国家主席习近平今年大部分时间都在向世界展示，两人能够融洽相处。 或许令人意外的是，这种做法确实奏效。 经历了多年激烈的贸易争端和互不信任后，这两个全球最大经济体的领导人成功让紧张的双边关系维持相对稳定。 然而，随着两人准备在迈阿密举行的二十国集团（G20）峰会期间进行今年第四次、也是最后一次会晤，这种…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261215/gm-ford-electric-vehicles-batteries/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "通用汽车和福特在电池领域追赶中国竞争对手",
-    "link": "https://cn.nytimes.com/business/20261215/gm-ford-electric-vehicles-batteries/dual",
-    "pub_date": "2026-12-15 10:36:01",
-    "author": "",
-    "description": "JACK EWING, SARAH RICE2026年12月15日在通用汽车的实验室里，矿物和化学品在巨大的不锈钢大桶中不断翻搅，调制一种出用于电动汽车电池的“秘方”。 Inside an experimental factory near Detroit, minerals and chemicals churn inside giant stainless steel vats to create a secret sauce th…",
-    "content": "JACK EWING, SARAH RICE 2026年12月15日 在通用汽车的实验室里，矿物和化学品在巨大的不锈钢大桶中不断翻搅，调制一种出用于电动汽车电池的“秘方”。 Inside an experimental factory near Detroit, minerals and chemicals churn inside giant stainless steel vats to create a secret sauce that, if all goes well, could give Gener…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5gm3rnjkv7no/simp?at_medium=RSS&at_campaign=rss",
@@ -616,28 +704,6 @@ const jsonData = [
     "content": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government."
   },
   {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261215/china-europe-g20-trade-tensions-tariffs/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "习近平警告欧洲：缓解贸易紧张局势的方法是加强贸易",
-    "link": "https://cn.nytimes.com/world/20261215/china-europe-g20-trade-tensions-tariffs/dual",
-    "pub_date": "2026-12-15 07:06:02",
-    "author": "",
-    "description": "DAVID PIERSON2026年12月15日周日，中国国家主席习近平在迈阿密会见欧盟两位最高官员安东尼奥·科斯塔和乌尔苏拉·冯德莱恩。 Xie Huanchi/Xinhua, via Agence France-Presse — Getty Images China’s top leader, Xi Jinping, warned Europe against efforts to reduce the region’s relia…",
-    "content": "DAVID PIERSON 2026年12月15日 周日，中国国家主席习近平在迈阿密会见欧盟两位最高官员安东尼奥·科斯塔和乌尔苏拉·冯德莱恩。 Xie Huanchi/Xinhua, via Agence France-Presse — Getty Images China’s top leader, Xi Jinping, warned Europe against efforts to reduce the region’s reliance on Chinese goods, arguing that mor…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Diplomacy and Trump branding collide at G20 summit",
-    "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 05:38:18",
-    "author": "",
-    "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-    "content": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -680,39 +746,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / G20峰会前席，一群华人民众站在路边迎接习近平。 中国国家主席习近平周日（12月13日）抵达美国佛罗里达州迈阿密，出席二十国集团（G20）峰会。与今年9月访美时不同，美国总统特朗普此次并未亲自前往机场迎接。 在习近平抵达前，白宫已提前降低外界对此次“习特会”取得重大突破的期待，表示不预期两国领导人的会晤会有任何事项宣布。 多位学者对BBC中文指出，特朗普未亲自接机不宜被过度解读。尽管中美双方仍希望透过领导人…",
     "content": "Getty Images / G20峰会前席，一群华人民众站在路边迎接习近平。 中国国家主席习近平周日（12月13日）抵达美国佛罗里达州迈阿密，出席二十国集团（G20）峰会。与今年9月访美时不同，美国总统特朗普此次并未亲自前往机场迎接。 在习近平抵达前，白宫已提前降低外界对此次“习特会”取得重大突破的期待，表示不预期两国领导人的会晤会有任何事项宣布。 多位学者对BBC中文指出，特朗普未亲自接机不宜被过度解读。尽管中美双方仍希望透过领导人会晤取得进展，但美国国内政治掣肘、双方尚未解决的政策分歧，以及北京对未来政治局势…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/china/20261214/china-earthquake-gansu/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "甘肃地震致至少61人死亡",
-    "link": "https://cn.nytimes.com/china/20261214/china-earthquake-gansu/dual",
-    "pub_date": "2026-12-14 15:06:02",
-    "author": "",
-    "description": "黄瑞黎, LI YOU2026年12月14日周一，地震发生后，白银市的救援人员正准备展开行动。 Gansu Fire and Rescue Corps/Xinhua, via Associated Press An earthquake struck China’s northwestern Gansu Province on Monday, killing at least 61 people and injuring 121 oth…",
-    "content": "黄瑞黎, LI YOU 2026年12月14日 周一，地震发生后，白银市的救援人员正准备展开行动。 Gansu Fire and Rescue Corps/Xinhua, via Associated Press An earthquake struck China’s northwestern Gansu Province on Monday, killing at least 61 people and injuring 121 others, according to Chinese state media.…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/technology/20261214/san-francisco-jensen-huang-look-alike-contest/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "流行文化偶像？旧金山举办黄仁勋模仿大赛",
-    "link": "https://cn.nytimes.com/technology/20261214/san-francisco-jensen-huang-look-alike-contest/dual",
-    "pub_date": "2026-12-14 13:36:01",
-    "author": "",
-    "description": "EMMY MARTIN2026年12月14日周六下午，黄仁勋撞脸大赛的参赛者在旧金山米申多洛雷斯公园排成一排。他们当然全都穿着皮夹克。 Heather Diehl for The New York Times By 2 p.m. on Saturday, leather jackets had taken over San Francisco’s Mission Dolores Park. 到周六下午2点时，皮夹克已经占领了旧金山的米申…",
-    "content": "EMMY MARTIN 2026年12月14日 周六下午，黄仁勋撞脸大赛的参赛者在旧金山米申多洛雷斯公园排成一排。他们当然全都穿着皮夹克。 Heather Diehl for The New York Times By 2 p.m. on Saturday, leather jackets had taken over San Francisco’s Mission Dolores Park. 到周六下午2点时，皮夹克已经占领了旧金山的米申多洛雷斯公园。 The park, a grassy hillside wh…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "中國甘肅地震致61人死亡 應急人員在嚴寒下搜救",
-    "link": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-14 13:18:31",
-    "author": "",
-    "description": "China's Ministry of Emergency Management / 当局已派出数百名人员展开救援行动 中国官方媒体报道，中国西北部甘肃省发生5.8级地震，造成至少61人死亡，超过120人受伤。 中国当局表示，地震发生在当地时间周一（12月14日）05:13（格林尼治标准时间21:13），震央位于白银市会宁县，震源深度10公里。 官方媒体报道，当局已派出数百名应急救援人员，但降雪天气及路面结冰令搜救行动变得复杂。 报道指…",
-    "content": "China's Ministry of Emergency Management / 当局已派出数百名人员展开救援行动 中国官方媒体报道，中国西北部甘肃省发生5.8级地震，造成至少61人死亡，超过120人受伤。 中国当局表示，地震发生在当地时间周一（12月14日）05:13（格林尼治标准时间21:13），震央位于白银市会宁县，震源深度10公里。 官方媒体报道，当局已派出数百名应急救援人员，但降雪天气及路面结冰令搜救行动变得复杂。 报道指，部分民众被困家中，另有一些人已从废墟中获救。 CCTV / 地震发生一刻。 A…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/simp?at_medium=RSS&at_campaign=rss",
@@ -792,17 +825,6 @@ const jsonData = [
     "content": "BBC 在中国，高等教育一直被视为通往稳定生活、“上岸”的敲门砖。然而，2026年高校毕业生人数创下历史新高，达到1270万，加上经济增长放缓，中国城镇青年失业率升至近19%。 BBC以一年多时间，近距离纪录两名在理想与现实之间挣扎的毕业生：22岁的小张毕业即失业，在北京求职百次失败后被迫搬回娘家；25岁的小晒，父母花费23万元人民币为他买来一份的“铁饭碗”国企工作，但发现自己陷入一场骗局而开始维权斗争。 在前业内人士的引导下，卧底记者进一步调查央国企招聘陷阱的幕后操盘人，该名女子自称是这个百万美元骗局的核心人物。…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "梁傑財遇害 為何引發中國網絡討伐谷愛凌等亞裔名人？",
-    "link": "https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-10 17:57:25",
-    "author": "",
-    "description": "Getty Images 纽约华人梁杰财（Liang Jiecai）在地铁遇害一事持续发酵，在中国社交媒体上，一场原本围绕案件本身的讨论，逐渐演变成对亚裔名人的舆论审判。 过去一周，大批中国网民涌入冬奥金牌得主谷爱凌（Eileen Gu）、单口喜剧演员欧阳万成（Jimmy O. Yang）、喜剧演员史蒂芬·何（Steven He O'Byrne，又称何嘉）等在华语世界具有知名度的亚裔人物的社交平台，追问他们为何尚未公开发声声援死者。其中…",
-    "content": "Getty Images 纽约华人梁杰财（Liang Jiecai）在地铁遇害一事持续发酵，在中国社交媒体上，一场原本围绕案件本身的讨论，逐渐演变成对亚裔名人的舆论审判。 过去一周，大批中国网民涌入冬奥金牌得主谷爱凌（Eileen Gu）、单口喜剧演员欧阳万成（Jimmy O. Yang）、喜剧演员史蒂芬·何（Steven He O'Byrne，又称何嘉）等在华语世界具有知名度的亚裔人物的社交平台，追问他们为何尚未公开发声声援死者。其中一些名人目前已经捐款。 谷爱凌受到的关注和批评看起来最为集中。中国社交媒体围绕她…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -823,17 +845,6 @@ const jsonData = [
     "author": "",
     "description": "CBS / 中国移民厨师梁杰财遇袭身亡案 表弟亲述：“他的生活正开始变好” 中国移民厨师梁杰财11月25日晚在纽约地铁遇袭重创，留医9天后不治。三名分别17、15及12岁的少年疑犯被控谋杀等罪。 其表弟受访时表示，梁杰财一直努力工作、偿还债务，“他的生活正开始变好，却被夺走了生命”。",
     "content": "CBS / 中国移民厨师梁杰财遇袭身亡案 表弟亲述：“他的生活正开始变好” 中国移民厨师梁杰财11月25日晚在纽约地铁遇袭重创，留医9天后不治。三名分别17、15及12岁的少年疑犯被控谋杀等罪。 其表弟受访时表示，梁杰财一直努力工作、偿还债务，“他的生活正开始变好，却被夺走了生命”。"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cx30g211574zo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
-    "link": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 16:03:08",
-    "author": "",
-    "description": "Getty Images 上海市委书记陈吉宁于11月24日被宣布落马后，不到两周，12月7日，中国官方任命国务院副总理张国清兼任上海市委书记。此时，距离中共“二十一大”召开不足一年。 由在任副总理兼任地方主官，过去几十年屈指可数。受访学者形容，这是一次“很特别”的安排，既着眼于稳定上海局面，也为“二十一大”前的高层人事布局留下想像空间。 张国清出身军工系统，直到2013年才转入政坛，此后辗转重庆、天津、辽宁三地。多位分析人士指出，他多次…",
-    "content": "Getty Images 上海市委书记陈吉宁于11月24日被宣布落马后，不到两周，12月7日，中国官方任命国务院副总理张国清兼任上海市委书记。此时，距离中共“二十一大”召开不足一年。 由在任副总理兼任地方主官，过去几十年屈指可数。受访学者形容，这是一次“很特别”的安排，既着眼于稳定上海局面，也为“二十一大”前的高层人事布局留下想像空间。 张国清出身军工系统，直到2013年才转入政坛，此后辗转重庆、天津、辽宁三地。多位分析人士指出，他多次在地方主要领导落马或换帅之后接手，是一位“收拾残局”的老手。 更有专家判断，这次…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm868d77yldlo/simp?at_medium=RSS&at_campaign=rss",
@@ -955,17 +966,6 @@ const jsonData = [
     "author": "",
     "description": "VCG/VCG via Getty Images / 2026年10月22日，一艘油轮正在中国山东省青岛港石油码头卸载进口原油。 多年来，中国的小型炼油厂一直是伊朗石油的主要买家之一。由于美国的制裁，伊朗石油以大幅低于市场价格的折扣出售。然而，美国海上封锁导致供应中断数月，迫使这些独立炼油企业寻找新的供应商。 这些被称为“茶壶炼油厂”（teapots）的小型炼油厂，许多位于中国东部沿海的山东省。它们购买大型国有企业普遍避开的低价伊朗石油…",
     "content": "VCG/VCG via Getty Images / 2026年10月22日，一艘油轮正在中国山东省青岛港石油码头卸载进口原油。 多年来，中国的小型炼油厂一直是伊朗石油的主要买家之一。由于美国的制裁，伊朗石油以大幅低于市场价格的折扣出售。然而，美国海上封锁导致供应中断数月，迫使这些独立炼油企业寻找新的供应商。 这些被称为“茶壶炼油厂”（teapots）的小型炼油厂，许多位于中国东部沿海的山东省。它们购买大型国有企业普遍避开的低价伊朗石油，帮助伊朗在制裁下维持石油出口。 如今，其他国家的供应商正进入这个市场。哥伦比亚…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "中美能源大戰如何影響你的帳單？",
-    "link": "https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-11-12 09:45:18",
-    "author": "",
-    "description": "BBC 一座位于北海（North Sea）的天然气钻井平台、一个位于美国德州（Texas）的油田，以及一家位于中国的太阳能板工厂，看似彼此毫不相关，但你的能源帐单却说明了一切。 根据能源供应商英国天然气公司（British Gas）、法国电力集团（EDF）和德国意昂集团（E.ON）最新预测，明年1月英国家庭能源帐单可能上升超过四分之一。以一般家庭计算，每年开支或增加约460英镑（620美元；4,500元人民币；1.87万元新台币）。 过…",
-    "content": "BBC 一座位于北海（North Sea）的天然气钻井平台、一个位于美国德州（Texas）的油田，以及一家位于中国的太阳能板工厂，看似彼此毫不相关，但你的能源帐单却说明了一切。 根据能源供应商英国天然气公司（British Gas）、法国电力集团（EDF）和德国意昂集团（E.ON）最新预测，明年1月英国家庭能源帐单可能上升超过四分之一。以一般家庭计算，每年开支或增加约460英镑（620美元；4,500元人民币；1.87万元新台币）。 过去四年来，已是第二次有数千公里以外的战争直接反映在英国民众收到的帐单上。 自美国…"
   },
   {
     "id": "国外-RFI 法国国际广播电台-https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261022-%E4%B8%AD%E5%9B%BD%E8%AD%A6%E6%96%B9%E9%80%9A%E8%BF%87%E4%B8%A4%E4%BA%BF%E9%83%A8%E6%89%8B%E6%9C%BA%E6%96%B0%E5%8F%8D%E8%AF%88%E7%A8%8B%E5%BA%8F%E8%AF%86%E5%88%AB%E7%9B%98%E9%97%AE%E6%B5%8F%E8%A7%88%E5%A2%99%E5%A4%96%E8%B4%A2%E7%BB%8F%E7%BD%91%E7%AB%99%E4%BA%BA%E5%91%98",
