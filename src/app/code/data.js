@@ -1,22 +1,154 @@
 const jsonData = [
   {
+    "id": "技术-Lobsters-https://projectzero.google/2026/12/linux-ip-concurrency.html",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+    "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+    "pub_date": "2026-12-19 19:09:47",
+    "author": "projectzero.google via fanf",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://blog.prosody.im/channel-binding/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "XMPP Channel Binding",
+    "link": "https://blog.prosody.im/channel-binding/",
+    "pub_date": "2026-12-19 18:50:04",
+    "author": "blog.prosody.im via raven",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://news.ycombinator.com/item?id=50962809",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "link": "https://news.ycombinator.com/item?id=50962809",
+    "pub_date": "2026-12-19 16:04:59",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "The internet didn't get worse, you just got old",
+    "link": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+    "pub_date": "2026-12-19 15:54:43",
+    "author": "seangoedecke.com via gerikson",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://mlnews.fyi/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Show HN: ML News – Hacker News for machine learning related content",
+    "link": "https://mlnews.fyi/",
+    "pub_date": "2026-12-19 15:25:36",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://www.youtube.com/watch?v=_qa5iWdfNKg",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Practical Pigment Mixing for Digital Painting",
+    "link": "https://www.youtube.com/watch?v=_qa5iWdfNKg",
+    "pub_date": "2026-12-19 15:07:07",
+    "author": "youtube.com via pgn",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Discord: Enabling Project Phoenix",
+    "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+    "pub_date": "2026-12-19 14:16:28",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://opendingo.com/research/2026-11-popular-websites",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+    "link": "https://opendingo.com/research/2026-11-popular-websites",
+    "pub_date": "2026-12-19 13:17:10",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Gitlab.com now supports post-quantum SSH keys",
+    "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "pub_date": "2026-12-19 11:32:27",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://news.ycombinator.com/item?id=50960937",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Ask HN: How can one help improve open models?",
+    "link": "https://news.ycombinator.com/item?id=50960937",
+    "pub_date": "2026-12-19 11:07:18",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://blog.cappnc.org/blog/alphafold-part-two/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "What Was AlphaFold?",
+    "link": "https://blog.cappnc.org/blog/alphafold-part-two/",
+    "pub_date": "2026-12-19 10:15:37",
+    "author": "blog.cappnc.org via FedericoSchonborn",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "OpenWrt: Changes to the Security Support Policy",
+    "link": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
+    "pub_date": "2026-12-19 10:05:49",
+    "author": "forum.openwrt.org via ahobson",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Expanding our safeguards on AI research",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "pub_date": "2026-12-19 09:45:19",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
     "id": "技术-Hacker News-https://weirdware.io/aurora/cyberpunk-performance.html",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
     "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
     "pub_date": "2026-12-19 09:31:44",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://dev.meta.ai/models/muse-video",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Muse Video 2",
-    "link": "https://dev.meta.ai/models/muse-video",
-    "pub_date": "2026-12-19 09:23:13",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -33,13 +165,13 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://avartha.ai/blog/cascaded-approach-to-duplex/",
+    "id": "技术-Lobsters-https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
     "feed_name": "Lobsters",
     "category": "技术",
-    "title": "A Cascaded Approach to Duplex Problems",
-    "link": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
-    "pub_date": "2026-12-19 07:29:52",
-    "author": "avartha.ai by 1ntEgr8",
+    "title": "I think City Wikis could make the internet kinda fun again",
+    "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "pub_date": "2026-12-19 07:51:53",
+    "author": "weirdgloop.org via wcedmisten",
     "description": "Comments",
     "content": "Comments"
   },
@@ -66,17 +198,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://arxiv.org/abs/2612.14168",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-    "link": "https://arxiv.org/abs/2612.14168",
-    "pub_date": "2026-12-19 07:14:46",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://arxiv.org/abs/2612.28930",
     "feed_name": "Hacker News",
     "category": "技术",
@@ -95,17 +216,6 @@ const jsonData = [
     "link": "https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/",
     "pub_date": "2026-12-19 06:11:08",
     "author": "xn--gckvb8fzb.com via zk",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://immich.app/blog/v4.0.0-release",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Immich v4.0",
-    "link": "https://immich.app/blog/v4.0.0-release",
-    "pub_date": "2026-12-19 05:51:46",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -154,17 +264,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://subjective.work/blog/piskuit/en.html",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-    "link": "https://subjective.work/blog/piskuit/en.html",
-    "pub_date": "2026-12-19 04:51:03",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://www.cockroachlabs.com/blog/source-code-protection/",
     "feed_name": "Hacker News",
     "category": "技术",
@@ -172,17 +271,6 @@ const jsonData = [
     "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
     "pub_date": "2026-12-19 04:50:26",
     "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://serjective.org/yugo/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "The Yugo Programming Language",
-    "link": "https://serjective.org/yugo/",
-    "pub_date": "2026-12-19 04:39:40",
-    "author": "serjective.org via Student",
     "description": "Comments",
     "content": "Comments"
   },
@@ -204,17 +292,6 @@ const jsonData = [
     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
     "link": "https://github.com/V3sr/chonk.cpp",
     "pub_date": "2026-12-19 03:57:18",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-    "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-    "pub_date": "2026-12-19 02:20:59",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -253,34 +330,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://rohan.padhye.org/posts/peer-review-is-broken.html",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-    "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-    "pub_date": "2026-12-19 00:48:29",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "Gemini Helium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "pub_date": "2026-12-19 00:33:12",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://news.ycombinator.com/item?id=50953555",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Ask HN: Intentional Typos on HN?",
-    "link": "https://news.ycombinator.com/item?id=50953555",
-    "pub_date": "2026-12-19 00:31:04",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -451,28 +506,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://murugappan.com/long-live-annas-archive/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Long Live Anna's Archive",
-    "link": "https://murugappan.com/long-live-annas-archive/",
-    "pub_date": "2026-12-18 21:33:32",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
-    "link": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
-    "pub_date": "2026-12-18 21:25:10",
-    "author": "tweedegolf.nl via arcade",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -517,17 +550,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://pooladkhay.com/posts/virtualization-research-on-microkernels/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Virtualization Research on Microkernels",
-    "link": "https://pooladkhay.com/posts/virtualization-research-on-microkernels/",
-    "pub_date": "2026-12-18 18:19:46",
-    "author": "pooladkhay.com via ema-pe",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -535,17 +557,6 @@ const jsonData = [
     "link": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
     "pub_date": "2026-12-18 17:03:12",
     "author": "crowdhailer.me via aggsol",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://hamel.dev/blog/posts/benchmarks/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "link": "https://hamel.dev/blog/posts/benchmarks/",
-    "pub_date": "2026-12-18 16:44:07",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -594,28 +605,6 @@ const jsonData = [
     "content": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做\"Awesome xxx\"，比如 Awesome Java、Awesom…"
   },
   {
-    "id": "技术-Lobsters-https://ploum.net/2026-12-17-5years-offpunk.html",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "5 years and 100Gb of offline web browsing",
-    "link": "https://ploum.net/2026-12-17-5years-offpunk.html",
-    "pub_date": "2026-12-18 06:07:05",
-    "author": "ploum.net via robalex",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://seriot.ch/security/macos_securityd_system.html",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "macOS securityd hands the System keychain master key to any process",
-    "link": "https://seriot.ch/security/macos_securityd_system.html",
-    "pub_date": "2026-12-18 06:02:08",
-    "author": "seriot.ch via videah",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://blog.magnolia-ca.eu/hello/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -645,17 +634,6 @@ const jsonData = [
     "link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
     "pub_date": "2026-12-18 01:19:20",
     "author": "phoronix.com via alemi",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://www.youtube.com/watch?v=LctBimd4ewk",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
-    "link": "https://www.youtube.com/watch?v=LctBimd4ewk",
-    "pub_date": "2026-12-18 00:31:14",
-    "author": "youtube.com via tumdum",
     "description": "Comments",
     "content": "Comments"
   },
@@ -770,34 +748,23 @@ const jsonData = [
     "content": "编辑推荐：作者给主题 pocket-hugo-theme 加了一个可选插件 pocket-studio，验证后能在 /admin/ 写正文、存草稿、传图片，再提交到仓库。这次改造用掉了 5 亿 Tokens，代码几乎都交给 Harness 来写。 原文：“每改一处，它就重新构建站点，用无头浏览器在浅色、深色和 Minimal 模式下截图” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-18.html"
   },
   {
-    "id": "技术-Lobsters-https://artingh.com/posts/introducing-htc/index.html",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Introducing HTC, The Haskell Typechecker",
-    "link": "https://artingh.com/posts/introducing-htc/index.html",
-    "pub_date": "2026-12-17 20:36:56",
-    "author": "artingh.com via abhin4v",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+    "id": "技术-Hacker News-https://trigger.dev/blog/deterministic-firecracker-vms",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
-    "link": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
-    "pub_date": "2026-12-17 15:04:24",
+    "title": "Making Firecracker Deterministic",
+    "link": "https://trigger.dev/blog/deterministic-firecracker-vms",
+    "pub_date": "2026-12-17 03:22:23",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+    "id": "技术-Hacker News-https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
-    "link": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
-    "pub_date": "2026-12-17 00:23:24",
+    "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+    "link": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
+    "pub_date": "2026-12-17 02:57:19",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -913,12 +880,23 @@ const jsonData = [
     "content": "编辑推荐：作者之前一直用 WorkBuddy 改 Office 文档，这回装了 GenOffice。同一份文档转 PDF，LibreOffice 把里面那张图压小了，GenOffice 输出的和原图完全一样。 原文：“我把手上的 Word、Excel、PDF 都丢给它试了一遍，然后把 WorkBuddy 卸了。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-17.html"
   },
   {
-    "id": "技术-Hacker News-https://github.com/Amon0x/noita-eyes",
+    "id": "技术-Hacker News-https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Solution for Noita's eye messages puzzle",
-    "link": "https://github.com/Amon0x/noita-eyes",
-    "pub_date": "2026-12-16 21:52:53",
+    "title": "What Happened to 3dfx",
+    "link": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+    "pub_date": "2026-12-16 22:28:00",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://mylesmarino.com/posts/ibm",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "The Missing IBM Slides",
+    "link": "https://mylesmarino.com/posts/ibm",
+    "pub_date": "2026-12-16 22:06:04",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -981,6 +959,28 @@ const jsonData = [
     "title": "Ultrasonic Investigations in Shopping Centres (2024)",
     "link": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
     "pub_date": "2026-12-16 14:12:51",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "PureDarwin 2026.12: A Fresh Start",
+    "link": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+    "pub_date": "2026-12-16 13:21:34",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "1970s Houseplants",
+    "link": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+    "pub_date": "2026-12-16 10:56:19",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -1094,17 +1094,6 @@ const jsonData = [
     "author": "",
     "description": "编辑推荐：《AI审判庭》里，用户补一句当时没说出口的话，两位律师接着交锋，判决后还能拿新材料上诉一次，结果真的改判。作者用 GPT-6.3 Astra 拆素材，三个小时做出可玩版本。 原文：“法官不能为了好看预设翻案，用户只补一句「你判错了」不许自动改判。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-16.html",
     "content": "编辑推荐：《AI审判庭》里，用户补一句当时没说出口的话，两位律师接着交锋，判决后还能拿新材料上诉一次，结果真的改判。作者用 GPT-6.3 Astra 拆素材，三个小时做出可玩版本。 原文：“法官不能为了好看预设翻案，用户只补一句「你判错了」不许自动改判。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-16.html"
-  },
-  {
-    "id": "技术-Hacker News-https://www.youtube.com/watch?v=qE5JRyqj7Ck",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "I Love APL and Tacit Programming [video]",
-    "link": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
-    "pub_date": "2026-12-15 20:00:26",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/73/170257/rss",
@@ -1529,6 +1518,17 @@ const jsonData = [
     "author": "",
     "description": "作者：Rishabh Das, Gerald Agendia, Douglas Bowie, Jibriel Adjei 原文链接：https://arxiv.org/pdf/2612.06728v1 摘要 状态化哈希签名（HBS）方案，如 LMS 和 XMSS，要求每个一次性签名（OTS）叶子最多只能对一条消息签名。冗余工业控制器使这一要求变得复杂，因为故障切换与恢复可能将签名权限转移给一个持有...",
     "content": "作者：Rishabh Das, Gerald Agendia, Douglas Bowie, Jibriel Adjei 原文链接：https://arxiv.org/pdf/2612.06728v1 摘要 状态化哈希签名（HBS）方案，如 LMS 和 XMSS，要求每个一次性签名（OTS）叶子最多只能对一条消息签名。冗余工业控制器使这一要求变得复杂，因为故障切换与恢复可能将签名权限转移给一个持有..."
+  },
+  {
+    "id": "技术-Seebug Paper-https://paper.seebug.org/3543",
+    "feed_name": "Seebug Paper",
+    "category": "技术",
+    "title": "基于全同态加密的计算高效非线性加密动态控制",
+    "link": "https://paper.seebug.org/3543",
+    "pub_date": "2026-12-07 16:26:42",
+    "author": "",
+    "description": "作者：Saebyul Jung, Taeseong Kim, Hanee Rhee, Yeongjun Jang, Junsoo Kim, Jung Hee Cheon 原文链接：https://arxiv.org/pdf/2612.06742v1 摘要 同态加密（HE）已在加密控制领域得到广泛研究。然而，尽管非线性是许多控制系统的固有特性，在加密数据上求值非线性动态控制器仍然颇具挑战，原因在于计...",
+    "content": "作者：Saebyul Jung, Taeseong Kim, Hanee Rhee, Yeongjun Jang, Junsoo Kim, Jung Hee Cheon 原文链接：https://arxiv.org/pdf/2612.06742v1 摘要 同态加密（HE）已在加密控制领域得到广泛研究。然而，尽管非线性是许多控制系统的固有特性，在加密数据上求值非线性动态控制器仍然颇具挑战，原因在于计..."
   }
 ];
 

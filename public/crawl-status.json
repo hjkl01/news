@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-19T01:50:52.466Z",
-  "ended_at": "2026-12-19T01:50:52.717Z",
-  "duration_ms": 251,
+  "started_at": "2026-12-19T11:17:01.935Z",
+  "ended_at": "2026-12-19T11:17:02.183Z",
+  "duration_ms": 248,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -21,8 +21,8 @@
     "failed_sources": 2,
     "circuit_open_sources": 2,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1644,
-    "total_items_after_retention": 1429,
+    "total_items_after_dedupe": 1640,
+    "total_items_after_retention": 1428,
     "build_blocked": false
   },
   "critical_failures": [],
