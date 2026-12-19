@@ -1,113 +1,333 @@
 const jsonData = [
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "“我们都是Jacky”：纽约人在悲痛与愤怒中送别梁杰财",
+    "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/dual",
+    "pub_date": "2026-12-19 09:36:04",
+    "author": "",
+    "description": "LIAM STACK2026年12月19日本月在地铁上遭暴力袭击后不幸身亡的梁杰财于周五安葬。 Lexi Parra/The New York Times Hundreds of mourners gathered in Brooklyn on Friday for the somber and emotional funeral of Liang Jiecai, the Chinese immigrant whose killing …",
+    "content": "LIAM STACK 2026年12月19日 本月在地铁上遭暴力袭击后不幸身亡的梁杰财于周五安葬。 Lexi Parra/The New York Times Hundreds of mourners gathered in Brooklyn on Friday for the somber and emotional funeral of Liang Jiecai, the Chinese immigrant whose killing on a subway platform last month unleas…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 08:33:50",
+    "author": "",
+    "description": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+    "content": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+    "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 08:28:59",
+    "author": "",
+    "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+    "content": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+    "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 08:16:22",
+    "author": "",
+    "description": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+    "content": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 08:12:39",
+    "author": "",
+    "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+    "content": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "A little boy's thank you letter takes this Indian film to Oscars",
+    "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 08:01:55",
+    "author": "",
+    "description": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+    "content": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 07:54:54",
+    "author": "",
+    "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "content": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
     "feed_name": "NPR News",
     "category": "国外",
-    "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-    "pub_date": "2026-12-18 19:00:00",
+    "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+    "pub_date": "2026-12-19 07:47:40",
     "author": "",
-    "description": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
-    "content": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month."
+    "description": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+    "content": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "现场图集：梁杰财葬礼在纽约举行",
+    "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/dual",
+    "pub_date": "2026-12-19 07:36:02",
+    "author": "",
+    "description": "CAITLYN FREEMAN, LEXI PARRA2026年12月19日 Lexi Parra/The New York Times Mourners poured into Brooklyn on Friday morning to grieve a man they never met but whose brutal beating on the subway and subsequent death resonated wi…",
+    "content": "CAITLYN FREEMAN, LEXI PARRA 2026年12月19日 Lexi Parra/The New York Times Mourners poured into Brooklyn on Friday morning to grieve a man they never met but whose brutal beating on the subway and subsequent death resonated with them. 周五上午，悼念者纷纷来到布鲁克林， 悼念 一名他们素未谋面的…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+    "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 07:01:59",
+    "author": "",
+    "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+    "content": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 18:55:10",
+    "pub_date": "2026-12-19 05:45:15",
     "author": "",
-    "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-    "content": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear."
+    "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "content": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 18:44:25",
+    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 05:18:24",
     "author": "",
-    "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "content": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+    "description": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+    "content": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
-    "link": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-    "pub_date": "2026-12-18 18:00:00",
+    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 03:57:35",
     "author": "",
-    "description": "Plus: How well do you know the Ten Commandments?",
-    "content": "Plus: How well do you know the Ten Commandments?"
+    "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+    "content": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-    "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-    "pub_date": "2026-12-18 18:00:00",
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 03:55:02",
     "author": "",
-    "description": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
-    "content": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories."
+    "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "content": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-    "pub_date": "2026-12-18 18:00:00",
+    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 03:09:26",
     "author": "",
-    "description": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
-    "content": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view."
+    "description": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+    "content": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-    "pub_date": "2026-12-18 18:00:00",
+    "title": "We have never seen this many cyber-attacks. This is why they're happening",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 00:25:48",
     "author": "",
-    "description": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
-    "content": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards."
+    "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "content": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-    "pub_date": "2026-12-18 18:00:00",
+    "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-19 00:24:32",
     "author": "",
-    "description": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
-    "content": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no."
+    "description": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+    "content": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
     "feed_name": "NPR News",
     "category": "国外",
-    "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-    "pub_date": "2026-12-18 18:00:00",
+    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+    "pub_date": "2026-12-18 23:53:15",
     "author": "",
-    "description": "The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation.",
-    "content": "The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation."
+    "description": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+    "content": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
+    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
     "feed_name": "NPR News",
     "category": "国外",
-    "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-    "pub_date": "2026-12-18 18:00:00",
+    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+    "pub_date": "2026-12-18 23:52:14",
     "author": "",
-    "description": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness.",
-    "content": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness."
+    "description": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+    "content": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "German states back commission to assess possible ban on far-right AfD",
+    "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-18 23:51:58",
+    "author": "",
+    "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+    "content": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+    "pub_date": "2026-12-18 23:26:52",
+    "author": "",
+    "description": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+    "content": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "US man who faced nine execution dates told by judge he can walk free from court",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-18 22:43:54",
+    "author": "",
+    "description": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+    "content": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+    "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-18 22:21:37",
+    "author": "",
+    "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+    "content": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+    "pub_date": "2026-12-18 22:15:36",
+    "author": "",
+    "description": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
+    "content": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+    "pub_date": "2026-12-18 22:01:47",
+    "author": "",
+    "description": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+    "content": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Remembering artist, writer and filmmaker Frank Miller",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+    "pub_date": "2026-12-18 21:12:39",
+    "author": "",
+    "description": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil. Originally broadcast in 2005.",
+    "content": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+    "pub_date": "2026-12-18 21:03:38",
+    "author": "",
+    "description": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
+    "content": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Justin Timberlake tells documentary he was abused as a toddler",
+    "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-18 20:49:23",
+    "author": "",
+    "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+    "content": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+    "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+    "pub_date": "2026-12-18 20:24:39",
+    "author": "",
+    "description": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
+    "content": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "How does parental leave affect consumption habits?",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+    "pub_date": "2026-12-18 20:00:00",
+    "author": "",
+    "description": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+    "content": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/simp?at_medium=RSS&at_campaign=rss",
@@ -119,61 +339,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images 美国人口增长率降至有纪录以来最低水平，离开美国的人数超过入境人数。 根据美国人口普查局（US Census Bureau）周四（12月17日）公布的估算，2025年7月至2026年7月间，美国人口仅增加约50.7万人，成长幅度相对偏低。 这段期间，正值美国总统唐纳·特朗普（Donald Trump；川普）大力收紧移民政策之际。全国净移民出现2.8万余人的流失，为数十年来首次。 若此趋势延续，美国明年可能出现19…",
     "content": "Getty Images 美国人口增长率降至有纪录以来最低水平，离开美国的人数超过入境人数。 根据美国人口普查局（US Census Bureau）周四（12月17日）公布的估算，2025年7月至2026年7月间，美国人口仅增加约50.7万人，成长幅度相对偏低。 这段期间，正值美国总统唐纳·特朗普（Donald Trump；川普）大力收紧移民政策之际。全国净移民出现2.8万余人的流失，为数十年来首次。 若此趋势延续，美国明年可能出现1900年开始有年度纪录以来，首次人口下降。 白宫发言人劳伦·比斯（Lauren B…"
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-    "pub_date": "2026-12-18 17:06:24",
-    "author": "",
-    "description": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
-    "content": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\""
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
-    "pub_date": "2026-12-18 17:01:41",
-    "author": "",
-    "description": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
-    "content": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 16:22:27",
-    "author": "",
-    "description": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-    "content": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 16:12:12",
-    "author": "",
-    "description": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-    "content": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 15:48:21",
-    "author": "",
-    "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-    "content": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/simp?at_medium=RSS&at_campaign=rss",
@@ -196,28 +361,6 @@ const jsonData = [
     "author": "",
     "description": "VCG via Getty Images / 中国汽车制造商给西方竞争对手施加了巨大压力。 美国国会通过法案，禁止中国车辆在美国销售至2042年。 这项名为《联网车辆安全法》（Connected Vehicle Security Act）的法案，获得共和党与民主党支持，将禁止进口、制造及销售中国汽车与相关技术。 此举被视为美国数十年来汽车产业最重要的立法之一，国会投票后送交美国总统特朗普（Donald Trump；川普）决定是否签署成为…",
     "content": "VCG via Getty Images / 中国汽车制造商给西方竞争对手施加了巨大压力。 美国国会通过法案，禁止中国车辆在美国销售至2042年。 这项名为《联网车辆安全法》（Connected Vehicle Security Act）的法案，获得共和党与民主党支持，将禁止进口、制造及销售中国汽车与相关技术。 此举被视为美国数十年来汽车产业最重要的立法之一，国会投票后送交美国总统特朗普（Donald Trump；川普）决定是否签署成为法律。 但这项措施在很大程度上仅具象征意义，因为高关税已使中国汽车实际上被排除在…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-    "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 15:06:04",
-    "author": "",
-    "description": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-    "content": "The tech giant is offering scientists up to $100m in grants to investigate its findings."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-    "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 15:05:36",
-    "author": "",
-    "description": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-    "content": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261218/jacky-liang-subway-attack-encounter/dual",
@@ -251,17 +394,6 @@ const jsonData = [
     "author": "",
     "description": "Reuters / 共和、民主两党国会议员发言抨击特朗普否决爱泼斯坦案。 （英文影片） 美国国会罕有发生跨党派谴责总统场面：参众两院推翻了唐纳德·特朗普（Donald Trump；川普）对一项法案的否决，该法案要求公开更多与已故性犯罪者杰里·爱泼斯坦（Jeffrey Epstein）相关的档案。 这次否决权推翻——特朗普第二任期以来的首次——由共和党主导的众议院与参议院完成，法案随即生效成为法律。周四（12月17日）的决议距离特朗普在签…",
     "content": "Reuters / 共和、民主两党国会议员发言抨击特朗普否决爱泼斯坦案。 （英文影片） 美国国会罕有发生跨党派谴责总统场面：参众两院推翻了唐纳德·特朗普（Donald Trump；川普）对一项法案的否决，该法案要求公开更多与已故性犯罪者杰里·爱泼斯坦（Jeffrey Epstein）相关的档案。 这次否决权推翻——特朗普第二任期以来的首次——由共和党主导的众议院与参议院完成，法案随即生效成为法律。周四（12月17日）的决议距离特朗普在签署法案生效期限的最后时刻行使否决权不到一天。 特朗普主张，这项法案会危及爱泼斯坦…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-    "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 11:13:59",
-    "author": "",
-    "description": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-    "content": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
@@ -319,17 +451,6 @@ const jsonData = [
     "content": "CECILIA KANG, DEVLIN BARRETT 2026年12月18日 商务部长霍华德·卢特尼克对国会议员表示，他预计“很快、很快”就会有刑事指控提出。 Haiyun Jiang/The New York Times Howard Lutnick, the commerce secretary, told lawmakers on Thursday that he expected the woman at the center of the Nvidia scandal to soon be indic…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 10:02:10",
-    "author": "",
-    "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-    "content": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/technology/20261218/chips-china-russia-nvidia/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -339,17 +460,6 @@ const jsonData = [
     "author": "",
     "description": "AARON KROLIK2026年12月18日英伟达首席执行官黄仁勋，摄于去年。该公司的芯片正处于美中围绕人工智能主导权展开的地缘政治较量的中心。 Eric Lee for The New York Times At a Senate hearing investigating why microchips kept falling into the hands of America’s adversaries, lawmakers l…",
     "content": "AARON KROLIK 2026年12月18日 英伟达首席执行官黄仁勋，摄于去年。该公司的芯片正处于美中围绕人工智能主导权展开的地缘政治较量的中心。 Eric Lee for The New York Times At a Senate hearing investigating why microchips kept falling into the hands of America’s adversaries, lawmakers laid out a laundry list of failures: ne…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-    "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 09:30:09",
-    "author": "",
-    "description": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-    "content": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/simp?at_medium=RSS&at_campaign=rss",
@@ -363,50 +473,6 @@ const jsonData = [
     "content": "BBC 警告：本文包含部分读者可能感到冒犯的内容。 近年来，网络游戏在非洲迅速普及，如今更成为一种赚钱途径。 “我几乎从出生起就在打游戏，”肯尼亚首都内罗毕的大学生罗伯特·伊萨博克（Robert Isaboke）告诉BBC。“是我父亲带我接触游戏的，所以打游戏已经融入我的血液。” 他不再只把打游戏当作消遣，而是找到方法，将自己的热情转化为收入。 伊萨博克正在攻读网络安全学士学位，同时兼职担任职业游戏玩家，为一家中国企业工作。这类企业被称为“游戏工作室”，专门聘请非洲年轻人，代替中国玩家玩《三角洲行动》（Delta …"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-    "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 08:34:48",
-    "author": "",
-    "description": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-    "content": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 08:32:48",
-    "author": "",
-    "description": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    "content": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 08:17:57",
-    "author": "",
-    "description": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-    "content": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Amazon versus Walmart – the race for faster delivery",
-    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 08:02:50",
-    "author": "",
-    "description": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-    "content": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?"
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -416,17 +482,6 @@ const jsonData = [
     "author": "",
     "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
     "content": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 06:13:02",
-    "author": "",
-    "description": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-    "content": "It comes as Vox continues talks on forming a potential coalition government as a junior partner."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/simp?at_medium=RSS&at_campaign=rss",
@@ -517,28 +572,6 @@ const jsonData = [
     "content": "SANTUL NERKAR, HURUBIE MEKO, ANDREA BARNES 2026年12月17日 纽约市警察局长杰西卡·蒂施与联邦官员共同宣布，就该市地铁系统的袭击案对两名男子提起指控。 Jefferson Siegel for The New York Times Federal prosecutors on Wednesday filed charges in two attacks in the New York City subway system, indicating the Trump a…"
   },
   {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261217/nvidia-investigation-jensen-huang-ai-attorney-general/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "纽约州总检察长对英伟达展开调查",
-    "link": "https://cn.nytimes.com/usa/20261217/nvidia-investigation-jensen-huang-ai-attorney-general/dual",
-    "pub_date": "2026-12-17 12:36:02",
-    "author": "",
-    "description": "HURUBIE MEKO, DANA RUBINSTEIN, MAGGIE HABERMAN, TRIPP MICKLE2026年12月17日 Letitia James, the attorney general of New York, has opened an investigation into Nvidia, the embattled chip manufacturer whose products are fueling…",
-    "content": "HURUBIE MEKO, DANA RUBINSTEIN, MAGGIE HABERMAN, TRIPP MICKLE 2026年12月17日 Letitia James, the attorney general of New York, has opened an investigation into Nvidia, the embattled chip manufacturer whose products are fueling the artificial intelligence boom, acco…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "北京对“习特会”高度评价，但现实情况更为复杂",
-    "link": "https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/dual",
-    "pub_date": "2026-12-17 10:06:03",
-    "author": "",
-    "description": "DAVID PIERSON2026年12月17日周二晚，中国国家主席习近平与特朗普总统在佛罗里达州多拉尔共进晚餐前。 Kenny Holston/The New York Times If China’s account of the dinner between President Xi Jinping and President Trump in Doral, Fla., on Tuesday were the only guide…",
-    "content": "DAVID PIERSON 2026年12月17日 周二晚，中国国家主席习近平与特朗普总统在佛罗里达州多拉尔共进晚餐前。 Kenny Holston/The New York Times If China’s account of the dinner between President Xi Jinping and President Trump in Doral, Fla., on Tuesday were the only guide to the state of relations between the…"
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -548,17 +581,6 @@ const jsonData = [
     "author": "",
     "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
     "content": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-    "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-17 08:30:57",
-    "author": "",
-    "description": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-    "content": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/simp?at_medium=RSS&at_campaign=rss",
@@ -581,28 +603,6 @@ const jsonData = [
     "author": "",
     "description": "BBC/ Emmanuel Lafont 我们许多人体内都带有来自母亲、祖母、在世手足，甚至“消失双胞胎”的细胞——这对健康有深远影响。 这本该是例行公事：2002年美国女子莉迪雅·费尔柴尔德（Lydia Fairchild）申请福利津贴，被要求证明她与两个孩子的亲属关系。然而，DNA亲子鉴定的结果却显示，她并非这两个孩子的生母。 “DNA是百分之百可靠的，”一名社工告诉莉迪雅。 “那你是谁？” 结果，她不仅拿不到需要的经济援助，还很快…",
     "content": "BBC/ Emmanuel Lafont 我们许多人体内都带有来自母亲、祖母、在世手足，甚至“消失双胞胎”的细胞——这对健康有深远影响。 这本该是例行公事：2002年美国女子莉迪雅·费尔柴尔德（Lydia Fairchild）申请福利津贴，被要求证明她与两个孩子的亲属关系。然而，DNA亲子鉴定的结果却显示，她并非这两个孩子的生母。 “DNA是百分之百可靠的，”一名社工告诉莉迪雅。 “那你是谁？” 结果，她不仅拿不到需要的经济援助，还很快被指控涉及精心诈欺。有关当局甚至要求将她的两个孩子交由社福机构照顾。直到她在法律…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-    "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-17 05:30:21",
-    "author": "",
-    "description": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-    "content": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-    "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-17 05:19:43",
-    "author": "",
-    "description": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-    "content": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/simp?at_medium=RSS&at_campaign=rss",
