@@ -1,5 +1,192 @@
 const jsonData = [
   {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 19:14:22",
+    "author": "",
+    "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "content": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Jordan executes three men over deadly church shooting",
+    "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 18:57:22",
+    "author": "",
+    "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+    "content": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "4 million Americans have no vote in Congress. Who represents them?",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+    "pub_date": "2026-12-20 18:00:00",
+    "author": "",
+    "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+    "content": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "What to know about Trump Accounts — and its $1,000 gift",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "pub_date": "2026-12-20 18:00:00",
+    "author": "",
+    "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+    "content": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Iran bans sale of GTA 6 over violence and nudity",
+    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 17:37:08",
+    "author": "",
+    "description": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    "content": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
+    "link": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 16:30:36",
+    "author": "",
+    "description": "Getty Images / 高市早苗向媒体表示，“日本周边的安全环境正不断变化，变得更加复杂和严峻。” 日本政府批准创纪录的国防开支增幅，旨在应对日益增加的“复杂和严峻”地区局势。 新的五年计划是日本全面改革国家安全战略的一部分，当中包括66.3万亿日圆（约4,110亿美元）的军事开支，较2022年现行预算增加54%。 日本首相高市早苗周五（12月18日）表示，这项计划源于“强烈的危机感”，并指现行战略“已无法在迅速变化的世界中保障日…",
+    "content": "Getty Images / 高市早苗向媒体表示，“日本周边的安全环境正不断变化，变得更加复杂和严峻。” 日本政府批准创纪录的国防开支增幅，旨在应对日益增加的“复杂和严峻”地区局势。 新的五年计划是日本全面改革国家安全战略的一部分，当中包括66.3万亿日圆（约4,110亿美元）的军事开支，较2022年现行预算增加54%。 日本首相高市早苗周五（12月18日）表示，这项计划源于“强烈的危机感”，并指现行战略“已无法在迅速变化的世界中保障日本的国家利益”。 计划指出，中国是日本“最大的战略挑战”。北京则回应指，东京威胁…"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+    "pub_date": "2026-12-20 16:27:10",
+    "author": "",
+    "description": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an indu…",
+    "content": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itse…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "美國擴大出口管制清單 台灣實體罕見入列",
+    "link": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 16:14:52",
+    "author": "",
+    "description": "Cheng Chia Huang/Getty Images 美国商务部周五（12月18日）宣布，在“实体清单”上新增47个企业及个人，分布于12个国家及地区。当中包括三间在香港设址的中国企业、Megaspeed在印尼的子公司，以及12个来自台湾的实体。 实体清单被认为是美国出口管制的“黑名单”，被列入的实体需要获得商务部颁发的许可证，才能购买美国技术。 上月，英伟达（Nvidia；辉达）行政总裁黄仁勋被揭与新加坡人工智能（AI；人工智慧…",
+    "content": "Cheng Chia Huang/Getty Images 美国商务部周五（12月18日）宣布，在“实体清单”上新增47个企业及个人，分布于12个国家及地区。当中包括三间在香港设址的中国企业、Megaspeed在印尼的子公司，以及12个来自台湾的实体。 实体清单被认为是美国出口管制的“黑名单”，被列入的实体需要获得商务部颁发的许可证，才能购买美国技术。 上月，英伟达（Nvidia；辉达）行政总裁黄仁勋被揭与新加坡人工智能（AI；人工智慧）公司Megaspeed前高层黄乐（Alice Huang）发展婚外情关系。 该…"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "pub_date": "2026-12-20 14:27:11",
+    "author": "",
+    "description": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities…",
+    "content": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest vio…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "以色列反政府示威演變成暴力衝突 數十人受傷",
+    "link": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 14:01:20",
+    "author": "",
+    "description": "BBC/Reuters / 观看：示威者走上特拉维夫街头，抗议新政府（英文影片） 数以千计右翼示威者周六（12月19日）走上特拉维夫（Tel Aviv）街头，投掷石块、纵火及燃放烟花，抗议以色列新任总理加迪·艾森科特（Gadi Eisenkot）。 警方表示，43名警员受伤。警方施放水炮及催泪气体控制人群，并拘捕45人。部分示威者被拍到踩踏艾森科特的照片，或高喊“阿拉伯人去死”。 以色列总理本雅明·内塔尼亚胡（Benjamin Neta…",
+    "content": "BBC/Reuters / 观看：示威者走上特拉维夫街头，抗议新政府（英文影片） 数以千计右翼示威者周六（12月19日）走上特拉维夫（Tel Aviv）街头，投掷石块、纵火及燃放烟花，抗议以色列新任总理加迪·艾森科特（Gadi Eisenkot）。 警方表示，43名警员受伤。警方施放水炮及催泪气体控制人群，并拘捕45人。部分示威者被拍到踩踏艾森科特的照片，或高喊“阿拉伯人去死”。 以色列总理本雅明·内塔尼亚胡（Benjamin Netanyahu）上周在国会表决后被罢免，他呼吁民众持续示威，直至艾森科特领导、在阿拉…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 13:26:43",
+    "author": "",
+    "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+    "content": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "電影《沙丘3》中國首映禮取消",
+    "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 12:22:20",
+    "author": "",
+    "description": "AFP via Getty Images 电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组表示，该片在中国的首映礼已取消。 该电影的服装设计师近日曾在接受访问时表示，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服装，灵感来自流亡藏人领袖达赖喇嘛。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动“因活动安排调整”而取…",
+    "content": "AFP via Getty Images 电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组表示，该片在中国的首映礼已取消。 该电影的服装设计师近日曾在接受访问时表示，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服装，灵感来自流亡藏人领袖达赖喇嘛。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动“因活动安排调整”而取消。中国多个城市的电影院也证实，该片的提前点映场次已取消，但目前仍可购买正式上映…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 12:15:07",
+    "author": "",
+    "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    "content": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "從農民工到零零後派對：「殺馬特」為何在中國重新流行？",
+    "link": "https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 12:02:13",
+    "author": "",
+    "description": "戴上颜色鲜豔、造型夸张的假发，年轻人们涌入城市的俱乐部，跟随世纪初的歌曲唱跳。一种诞生于20年前、名为“杀马特”的文化正在中国重新流行。 这是中国南方工厂青年在城市边缘创造出的流行文化——“杀马特”取自英文单词“Smart”的谐音，意为追求时髦、有型。在中国制造业迅速发展的千禧年代，他们从农村进入城市，每天在流水线工作超过12小时，闲时用发型确认身份。 但后来无论在现实或互联网上，“杀马特”被主流取笑和嘲讽，逐渐销声匿迹。一位曾经的“杀…",
+    "content": "戴上颜色鲜豔、造型夸张的假发，年轻人们涌入城市的俱乐部，跟随世纪初的歌曲唱跳。一种诞生于20年前、名为“杀马特”的文化正在中国重新流行。 这是中国南方工厂青年在城市边缘创造出的流行文化——“杀马特”取自英文单词“Smart”的谐音，意为追求时髦、有型。在中国制造业迅速发展的千禧年代，他们从农村进入城市，每天在流水线工作超过12小时，闲时用发型确认身份。 但后来无论在现实或互联网上，“杀马特”被主流取笑和嘲讽，逐渐销声匿迹。一位曾经的“杀马特”成员说，流水线没有历史，“杀马特”才有历史。 身处不同的时代，今天的年轻人…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cklyey56xq86o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "預訂假期時你的個人資料有多安全？我們請教了專家",
+    "link": "https://www.bbc.com/zhongwen/articles/cklyey56xq86o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 11:24:45",
+    "author": "",
+    "description": "Witthaya Prasongsin / Getty Images / 从护照号码到医疗资讯，预订假期可能令我们生活中一些出乎意料的私密资料面临外泄风险。 从超市、银行到政府机构，近期接连发生的网络攻击事件，令人对个人资料究竟有多安全产生严重疑虑。随着外界日益担忧人工智能（artificial intelligence, AI；人工智慧）可能加速这类攻击，有一个行业尤其值得关注：旅游业。 12月10日，新加坡樟宜机场（Changi A…",
+    "content": "Witthaya Prasongsin / Getty Images / 从护照号码到医疗资讯，预订假期可能令我们生活中一些出乎意料的私密资料面临外泄风险。 从超市、银行到政府机构，近期接连发生的网络攻击事件，令人对个人资料究竟有多安全产生严重疑虑。随着外界日益担忧人工智能（artificial intelligence, AI；人工智慧）可能加速这类攻击，有一个行业尤其值得关注：旅游业。 12月10日，新加坡樟宜机场（Changi Airport）披露，黑客窃取了约170万名旅客的个人资料，包括护照资讯。两星期前…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "亞馬遜對決沃爾瑪：一場送貨速度的競賽",
+    "link": "https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 10:01:47",
+    "author": "",
+    "description": "Bloomberg via Getty Images / 亚马逊和沃尔玛正积极推广各自的快速送货服务。 我正在等待一双节日趣味袜子送到。我比较了亚马逊（Amazon）和沃尔玛（Walmart）的网站，看看哪一家能最快送货，结果亚马逊胜出，这主要是因为我居住的地点。 我住在旧金山（San Francisco；三藩市）市中心，而市内没有任何沃尔玛门市。 我查询时，沃尔玛可以在明天把袜子寄给我；如果我愿意开车20英里（32公里）过去，也可以在…",
+    "content": "Bloomberg via Getty Images / 亚马逊和沃尔玛正积极推广各自的快速送货服务。 我正在等待一双节日趣味袜子送到。我比较了亚马逊（Amazon）和沃尔玛（Walmart）的网站，看看哪一家能最快送货，结果亚马逊胜出，这主要是因为我居住的地点。 我住在旧金山（San Francisco；三藩市）市中心，而市内没有任何沃尔玛门市。 我查询时，沃尔玛可以在明天把袜子寄给我；如果我愿意开车20英里（32公里）过去，也可以在一小时内备妥，让我自行领取。 相比之下，亚马逊承诺只要支付额外费用，就能在三小时…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Serbia seeks international help to investigate factory explosion",
+    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 10:00:53",
+    "author": "",
+    "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "content": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -31,6 +218,17 @@ const jsonData = [
     "author": "",
     "description": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
     "content": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+    "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 08:16:54",
+    "author": "",
+    "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+    "content": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
@@ -132,17 +330,6 @@ const jsonData = [
     "content": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\"."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-19 20:37:58",
-    "author": "",
-    "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-    "content": "Cinemas in several Chinese cities have also pulled advance screenings."
-  },
-  {
     "id": "国外-NPR News-https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
     "feed_name": "NPR News",
     "category": "国外",
@@ -187,28 +374,6 @@ const jsonData = [
     "content": "纽约市长马姆达尼：“Jacky本应得到更好的对待”（英文影片） 在周五（12月18日），数百人出席追悼会，悼念上月在纽约地铁遭暴力袭击身亡的中国厨师梁杰财（Liang 'Jacky' Jie Cai）。出席者包括他的家人、政府官员、其他移民，以及许多素未谋面的民众。 在布鲁克林举行的追悼会上，人们忆述42岁的梁杰财如何辛勤工作，努力养活在中国的家人。多名发言者呼吁当局采取行动，包括加强地铁安全。 11月25日，梁杰财下班乘搭地铁回家途中，在列车上与人发生冲突，其后据称在地铁月台遭两名少年袭击。他于12月4日伤重不治…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "《沙丘3》中國首映禮及多地點映取消",
-    "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-19 17:06:23",
-    "author": "",
-    "description": "AFP via Getty Images 电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组宣布，该片在中国的首映礼已取消。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动“因活动安排调整”而取消，但未进一步解释原因。 中国多个城市的电影院也证实，该片的提前点映场次已取消，但目前仍可购买正式上映后的电影票。 此前有报道指，这一决定与该片服装设计师…",
-    "content": "AFP via Getty Images 电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组宣布，该片在中国的首映礼已取消。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动“因活动安排调整”而取消，但未进一步解释原因。 中国多个城市的电影院也证实，该片的提前点映场次已取消，但目前仍可购买正式上映后的电影票。 此前有报道指，这一决定与该片服装设计师近日的言论有关。该设计师曾表示，男主角提摩西·查拉梅（Timothée Chal…"
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-    "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
-    "pub_date": "2026-12-19 15:29:05",
-    "author": "",
-    "description": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtaine…",
-    "content": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -218,17 +383,6 @@ const jsonData = [
     "author": "",
     "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
     "content": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-19 13:13:33",
-    "author": "",
-    "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "content": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
@@ -286,28 +440,6 @@ const jsonData = [
     "content": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-19 08:12:39",
-    "author": "",
-    "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-    "content": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-    "pub_date": "2026-12-19 07:47:40",
-    "author": "",
-    "description": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
-    "content": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women."
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -317,39 +449,6 @@ const jsonData = [
     "author": "",
     "description": "CAITLYN FREEMAN, LEXI PARRA2026年12月19日 Lexi Parra/The New York Times Mourners poured into Brooklyn on Friday morning to grieve a man they never met but whose brutal beating on the subway and subsequent death resonated wi…",
     "content": "CAITLYN FREEMAN, LEXI PARRA 2026年12月19日 Lexi Parra/The New York Times Mourners poured into Brooklyn on Friday morning to grieve a man they never met but whose brutal beating on the subway and subsequent death resonated with them. 周五上午，悼念者纷纷来到布鲁克林， 悼念 一名他们素未谋面的…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-    "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-19 07:01:59",
-    "author": "",
-    "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-    "content": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-    "pub_date": "2026-12-18 23:53:15",
-    "author": "",
-    "description": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
-    "content": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-    "pub_date": "2026-12-18 23:52:14",
-    "author": "",
-    "description": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-    "content": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
@@ -368,10 +467,21 @@ const jsonData = [
     "category": "国外",
     "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
     "link": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 17:26:22",
+    "pub_date": "2026-12-18 21:06:20",
     "author": "",
     "description": "Getty Images 美国人口增长率降至有纪录以来最低水平，离开美国的人数超过入境人数。 根据美国人口普查局（US Census Bureau）周四（12月17日）公布的估算，2025年7月至2026年7月间，美国人口仅增加约50.7万人，成长幅度相对偏低。 这段期间，正值美国总统唐纳·特朗普（Donald Trump；川普）大力收紧移民政策之际。全国净移民出现2.8万余人的流失，为数十年来首次。 若此趋势延续，美国明年可能出现19…",
     "content": "Getty Images 美国人口增长率降至有纪录以来最低水平，离开美国的人数超过入境人数。 根据美国人口普查局（US Census Bureau）周四（12月17日）公布的估算，2025年7月至2026年7月间，美国人口仅增加约50.7万人，成长幅度相对偏低。 这段期间，正值美国总统唐纳·特朗普（Donald Trump；川普）大力收紧移民政策之际。全国净移民出现2.8万余人的流失，为数十年来首次。 若此趋势延续，美国明年可能出现1900年开始有年度纪录以来，首次人口下降。 白宫发言人劳伦·比斯（Lauren B…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+    "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-18 16:45:45",
+    "author": "",
+    "description": "Reuters / 共和、民主两党国会议员发言抨击特朗普否决爱泼斯坦案。 （英文影片） 美国国会罕有发生跨党派谴责总统场面：参众两院推翻了唐纳德·特朗普（Donald Trump；川普）对一项法案的否决，该法案要求公开更多与已故性犯罪者杰里·爱泼斯坦（Jeffrey Epstein）相关的档案。 这次否决权推翻——特朗普第二任期以来的首次——由共和党主导的众议院与参议院完成，法案随即生效成为法律。周四（12月17日）的决议距离特朗普在签…",
+    "content": "Reuters / 共和、民主两党国会议员发言抨击特朗普否决爱泼斯坦案。 （英文影片） 美国国会罕有发生跨党派谴责总统场面：参众两院推翻了唐纳德·特朗普（Donald Trump；川普）对一项法案的否决，该法案要求公开更多与已故性犯罪者杰里·爱泼斯坦（Jeffrey Epstein）相关的档案。 这次否决权推翻——特朗普第二任期以来的首次——由共和党主导的众议院与参议院完成，法案随即生效成为法律。周四（12月17日）的决议距离特朗普在签署法案生效期限的最后时刻行使否决权不到一天。 特朗普主张，这项法案会危及爱泼斯坦…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/simp?at_medium=RSS&at_campaign=rss",
@@ -418,17 +528,6 @@ const jsonData = [
     "content": "MILES G. COHEN, NATE SCHWEBER, CHELSIA ROSE MARCIUS 2026年12月18日 庭审期间，抗议者多次聚集在布鲁克林家事法庭外，要求为梁杰财讨回公道。 Ryan Murphy for The New York Times A 15-year-old girl charged in the subway assault on Liang Jiecai was released by a Brooklyn family court judge on Thursday whi…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
-    "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 11:35:12",
-    "author": "",
-    "description": "Reuters / 共和、民主两党国会议员发言抨击特朗普否决爱泼斯坦案。 （英文影片） 美国国会罕有发生跨党派谴责总统场面：参众两院推翻了唐纳德·特朗普（Donald Trump；川普）对一项法案的否决，该法案要求公开更多与已故性犯罪者杰里·爱泼斯坦（Jeffrey Epstein）相关的档案。 这次否决权推翻——特朗普第二任期以来的首次——由共和党主导的众议院与参议院完成，法案随即生效成为法律。周四（12月17日）的决议距离特朗普在签…",
-    "content": "Reuters / 共和、民主两党国会议员发言抨击特朗普否决爱泼斯坦案。 （英文影片） 美国国会罕有发生跨党派谴责总统场面：参众两院推翻了唐纳德·特朗普（Donald Trump；川普）对一项法案的否决，该法案要求公开更多与已故性犯罪者杰里·爱泼斯坦（Jeffrey Epstein）相关的档案。 这次否决权推翻——特朗普第二任期以来的首次——由共和党主导的众议院与参议院完成，法案随即生效成为法律。周四（12月17日）的决议距离特朗普在签署法案生效期限的最后时刻行使否决权不到一天。 特朗普主张，这项法案会危及爱泼斯坦…"
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -438,17 +537,6 @@ const jsonData = [
     "author": "",
     "description": "ANA SWANSON2026年12月18日“是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。 Haiyun Jiang/The New York Times From the moment Howard Lutnick began his hourslong congressional grilling on Thursday, it was clear that the …",
     "content": "ANA SWANSON 2026年12月18日 “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。 Haiyun Jiang/The New York Times From the moment Howard Lutnick began his hourslong congressional grilling on Thursday, it was clear that the commerce secretary was not there to ap…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-    "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 10:31:07",
-    "author": "",
-    "description": "Anadolu via Getty Images / 梁杰财将于星期五出殡。 一名15岁少女因涉嫌参与纽约市地铁列车上残杀梁杰财（Liang 'Jacky' Jie Cai）的案件而被起诉。法官裁定，这名少女将获准离开拘留所。 这名少女面临企图袭击、恐吓及逃票等较轻罪名的指控，而涉及同一案件的另外两名少年则因被控谋杀罪，继续被拘留。 42岁的华裔厨师梁杰财于11月25日下班回家途中，据称遭到三名青少年袭击，最初在列车上遇袭，其后在月台上…",
-    "content": "Anadolu via Getty Images / 梁杰财将于星期五出殡。 一名15岁少女因涉嫌参与纽约市地铁列车上残杀梁杰财（Liang 'Jacky' Jie Cai）的案件而被起诉。法官裁定，这名少女将获准离开拘留所。 这名少女面临企图袭击、恐吓及逃票等较轻罪名的指控，而涉及同一案件的另外两名少年则因被控谋杀罪，继续被拘留。 42岁的华裔厨师梁杰财于11月25日下班回家途中，据称遭到三名青少年袭击，最初在列车上遇袭，其后在月台上再遭攻击。他于12月4日伤重不治。 这宗命案引发的公愤远远超出纽约，促使市政府官…"
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/dual",
@@ -487,7 +575,7 @@ const jsonData = [
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "中國企業為何聘請非洲年輕人打電子遊戲？",
+    "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
     "link": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-18 09:21:24",
     "author": "",
@@ -504,17 +592,6 @@ const jsonData = [
     "author": "",
     "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
     "content": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future."
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "因涉華提問威脅殺掉記者 新西蘭市長將接受衝突解決培訓",
-    "link": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-17 23:53:26",
-    "author": "",
-    "description": "Getty Images / 韦恩·布朗自2022年起担任奥克兰市长。 新西兰最大城市的市长表示，他将接受冲突调解培训。此前，一名记者就他早前的中国之行向他提问，他却威胁要杀死对方。 奥克兰市长韦恩·布朗（Wayne Brown）这番充斥粗言秽语的言论，被记者安娜·菲菲尔德（Anna Fifield）记录下来。她在 Substack 平台上撰文表示，当时她在一场活动上走近布朗，询问他最近访问中国的事。 布朗上个月访华后，宣称“民主的时代…",
-    "content": "Getty Images / 韦恩·布朗自2022年起担任奥克兰市长。 新西兰最大城市的市长表示，他将接受冲突调解培训。此前，一名记者就他早前的中国之行向他提问，他却威胁要杀死对方。 奥克兰市长韦恩·布朗（Wayne Brown）这番充斥粗言秽语的言论，被记者安娜·菲菲尔德（Anna Fifield）记录下来。她在 Substack 平台上撰文表示，当时她在一场活动上走近布朗，询问他最近访问中国的事。 布朗上个月访华后，宣称“民主的时代已经过去”，并赞扬中国的一党制度，引发争议。 布朗星期四（11月17日）向当地媒…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/simp?at_medium=RSS&at_campaign=rss",
@@ -539,28 +616,6 @@ const jsonData = [
     "content": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president."
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "Nvidia黃仁勳國會承認與更多外籍人士有過性關係，包含一名台灣女性",
-    "link": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-17 14:51:36",
-    "author": "",
-    "description": "Reuters / 《纽约时报》与路透社均引述熟悉证词的消息人士报导，黄仁勋承认曾与多位外籍人士发生性关系。一名熟悉程序的消息人士向BBC证实，这些报导属实。 据英国广播公司（BBC）了解，辉达（Nvidia，英伟达）执行长黄仁勋上周在一场机密国会听证会中，承认自己与更多外籍人士发生性关系。 这项消息很可能会加剧外界对黄仁勋的审视。 数周前，黄先生才刚因与一名疑似中国间谍的女性有染而辞职，随后又恢复担任辉达的执行长。 这些新的婚外性关系…",
-    "content": "Reuters / 《纽约时报》与路透社均引述熟悉证词的消息人士报导，黄仁勋承认曾与多位外籍人士发生性关系。一名熟悉程序的消息人士向BBC证实，这些报导属实。 据英国广播公司（BBC）了解，辉达（Nvidia，英伟达）执行长黄仁勋上周在一场机密国会听证会中，承认自己与更多外籍人士发生性关系。 这项消息很可能会加剧外界对黄仁勋的审视。 数周前，黄先生才刚因与一名疑似中国间谍的女性有染而辞职，随后又恢复担任辉达的执行长。 这些新的婚外性关系最早由《纽约时报》披露，随后其他美国媒体与英媒路透社也相继跟进。 但这些关系的时…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckge339501dvo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "「身體在說不」：減肥針如何改變聖誕節",
-    "link": "https://www.bbc.com/zhongwen/articles/ckge339501dvo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-17 14:43:14",
-    "author": "",
-    "description": "Getty Images 对愈来愈多服用“猛健乐”（Mounjaro；满健乐）和“周纤达”（Wegovy）等减重药物的人来说，今年这个充满美食的节日季节将会大不相同。 40岁的尼克·夏农（Nick Shannon）说：“你不太会想到食物，因为你根本不怎么觉得饿。”他今年1月透过英国国民保健服务（NHS）获处方“猛健乐”注射剂。 至今，他已减重60公斤，而他并非个别例子。 根据YouGov为食品基金会（The Food Foundatio…",
-    "content": "Getty Images 对愈来愈多服用“猛健乐”（Mounjaro；满健乐）和“周纤达”（Wegovy）等减重药物的人来说，今年这个充满美食的节日季节将会大不相同。 40岁的尼克·夏农（Nick Shannon）说：“你不太会想到食物，因为你根本不怎么觉得饿。”他今年1月透过英国国民保健服务（NHS）获处方“猛健乐”注射剂。 至今，他已减重60公斤，而他并非个别例子。 根据YouGov为食品基金会（The Food Foundation）进行的调查，目前有4%的英国成年人（约220万人）正在使用减重药物。伦敦大学…"
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261217/sf-road-rage-shooting-dashcam-olivia-quinn/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -581,17 +636,6 @@ const jsonData = [
     "author": "",
     "description": "SANTUL NERKAR, HURUBIE MEKO, ANDREA BARNES2026年12月17日纽约市警察局长杰西卡·蒂施与联邦官员共同宣布，就该市地铁系统的袭击案对两名男子提起指控。 Jefferson Siegel for The New York Times Federal prosecutors on Wednesday filed charges in two attacks in the New York City…",
     "content": "SANTUL NERKAR, HURUBIE MEKO, ANDREA BARNES 2026年12月17日 纽约市警察局长杰西卡·蒂施与联邦官员共同宣布，就该市地铁系统的袭击案对两名男子提起指控。 Jefferson Siegel for The New York Times Federal prosecutors on Wednesday filed charges in two attacks in the New York City subway system, indicating the Trump a…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Two catchy songs, one familiar tune and a $10m dispute",
-    "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-17 09:51:07",
-    "author": "",
-    "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-    "content": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/simp?at_medium=RSS&at_campaign=rss",
@@ -630,7 +674,7 @@ const jsonData = [
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+    "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市對華表態等六大看點",
     "link": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-16 14:17:12",
     "author": "",
@@ -726,17 +770,6 @@ const jsonData = [
     "content": "Getty Images / G20峰会前席，一群华人民众站在路边迎接习近平。 中国国家主席习近平周日（12月13日）抵达美国佛罗里达州迈阿密，出席二十国集团（G20）峰会。与今年9月访美时不同，美国总统特朗普此次并未亲自前往机场迎接。 在习近平抵达前，白宫已提前降低外界对此次“习特会”取得重大突破的期待，表示不预期两国领导人的会晤会有任何事项宣布。 多位学者对BBC中文指出，特朗普未亲自接机不宜被过度解读。尽管中美双方仍希望透过领导人会晤取得进展，但美国国内政治掣肘、双方尚未解决的政策分歧，以及北京对未来政治局势…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c920xj07mp13o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "為何擁抱獨處有助改善心理健康",
-    "link": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-13 18:07:17",
-    "author": "",
-    "description": "Getty Images “孤独网红”推崇独处时与思绪相伴的时光。科学显示，他们的观点或许有其道理——前提是你抱持着正确的心态。 很少有事情比独处更让我沮丧。我属于那种需要与人相伴才能充满活力的人，因此即便只是短暂的独处，对我来说也难以忍受。不过，或许我该转换一下心态。 根据一系列最新研究，我们对独处的看法可能会演变成自我实现的预言，进而对我们的精神健康产生重大影响。 这些研究结果出炉之际，全球估计约有16%的人感到孤独。虽然这些研究未…",
-    "content": "Getty Images “孤独网红”推崇独处时与思绪相伴的时光。科学显示，他们的观点或许有其道理——前提是你抱持着正确的心态。 很少有事情比独处更让我沮丧。我属于那种需要与人相伴才能充满活力的人，因此即便只是短暂的独处，对我来说也难以忍受。不过，或许我该转换一下心态。 根据一系列最新研究，我们对独处的看法可能会演变成自我实现的预言，进而对我们的精神健康产生重大影响。 这些研究结果出炉之际，全球估计约有16%的人感到孤独。虽然这些研究未必能解决长期孤立所带来的后果，但却为那些在独处时感到挣扎的人，提供了一种新的应对…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -779,17 +812,6 @@ const jsonData = [
     "author": "",
     "description": "BBC / BBC中文在台北专访前中国官媒主播成蕾 曾在中国央视与中国环球电视网（CGTN）任职财经主播多年，澳籍华裔的成蕾一度相信能在体制之内发挥影响力，却在2020年因涉嫌“为境外非法提供国家秘密罪”遭北京当局关押逾三年。 成蕾透露，她被指控以手机把官方文件在限定宣布时间前几分钟对外分享，当局指她被捕后“认罪认罚”。 成蕾从中国获释返回澳洲后，她把这段经历写成回忆录《如果墙能说话：她在国安牢狱的1154天》。成蕾在11月下旬到访台北…",
     "content": "BBC / BBC中文在台北专访前中国官媒主播成蕾 曾在中国央视与中国环球电视网（CGTN）任职财经主播多年，澳籍华裔的成蕾一度相信能在体制之内发挥影响力，却在2020年因涉嫌“为境外非法提供国家秘密罪”遭北京当局关押逾三年。 成蕾透露，她被指控以手机把官方文件在限定宣布时间前几分钟对外分享，当局指她被捕后“认罪认罚”。 成蕾从中国获释返回澳洲后，她把这段经历写成回忆录《如果墙能说话：她在国安牢狱的1154天》。成蕾在11月下旬到访台北期间接受了BBC中文的专访，回忆这段经历如何改变了她的人生轨迹。 在中国出生，十…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」",
-    "link": "https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 17:53:21",
-    "author": "",
-    "description": "CBS / 中国移民厨师梁杰财遇袭身亡案 表弟亲述：“他的生活正开始变好” 中国移民厨师梁杰财11月25日晚在纽约地铁遇袭重创，留医9天后不治。三名分别17、15及12岁的少年疑犯被控谋杀等罪。 其表弟受访时表示，梁杰财一直努力工作、偿还债务，“他的生活正开始变好，却被夺走了生命”。",
-    "content": "CBS / 中国移民厨师梁杰财遇袭身亡案 表弟亲述：“他的生活正开始变好” 中国移民厨师梁杰财11月25日晚在纽约地铁遇袭重创，留医9天后不治。三名分别17、15及12岁的少年疑犯被控谋杀等罪。 其表弟受访时表示，梁杰财一直努力工作、偿还债务，“他的生活正开始变好，却被夺走了生命”。"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm868d77yldlo/simp?at_medium=RSS&at_campaign=rss",
