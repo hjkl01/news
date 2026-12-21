@@ -1,14 +1,135 @@
 const jsonData = [
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "我讓AI替我打電話，發現了什麼？",
+    "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-21 08:20:43",
+    "author": "",
+    "description": "Getty Images “目前来电量较大，请稍候。” 多年来，这段预先录制的讯息一直是客服电话线上的标准开场白，令不少等候接听、感到沮丧的来电者无可奈何。 但现在，大大小小的人工智能（AI；人工智慧）公司都推出了聊天机械人，代替我们拨打这些电话，而且已有数百万人开始使用。 人们只需输入几项简单指示，人工智能便会开始工作。 它会代为拨打电话，以合成语音进行通话，并迅速分析电话另一端真人的说话内容，判断如何回应；整个过程都会按照用户最初提…",
+    "content": "Getty Images “目前来电量较大，请稍候。” 多年来，这段预先录制的讯息一直是客服电话线上的标准开场白，令不少等候接听、感到沮丧的来电者无可奈何。 但现在，大大小小的人工智能（AI；人工智慧）公司都推出了聊天机械人，代替我们拨打这些电话，而且已有数百万人开始使用。 人们只需输入几项简单指示，人工智能便会开始工作。 它会代为拨打电话，以合成语音进行通话，并迅速分析电话另一端真人的说话内容，判断如何回应；整个过程都会按照用户最初提供的指示进行。 保安公司Pindrop表示，单在美国，自7月以来，它监测的企业已…"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "pub_date": "2026-12-21 08:08:55",
+    "author": "",
+    "description": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+    "content": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-20 19:14:22",
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-21 06:19:15",
     "author": "",
-    "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-    "content": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+    "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "content": "Services across the bridge have been suspended as officials inspect the structure for damage."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-21 01:57:08",
+    "author": "",
+    "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "content": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-21 01:12:28",
+    "author": "",
+    "description": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+    "content": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\"."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+    "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+    "pub_date": "2026-12-21 01:02:00",
+    "author": "",
+    "description": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+    "content": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-21 00:23:27",
+    "author": "",
+    "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+    "content": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 23:29:13",
+    "author": "",
+    "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+    "content": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+    "pub_date": "2026-12-20 23:23:20",
+    "author": "",
+    "description": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+    "content": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "pub_date": "2026-12-20 22:12:40",
+    "author": "",
+    "description": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+    "content": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "pub_date": "2026-12-20 21:41:34",
+    "author": "",
+    "description": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+    "content": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+    "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 21:11:23",
+    "author": "",
+    "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+    "content": "Its government releases documents dating back to the 16th Century it says support the historic claim."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
@@ -16,10 +137,21 @@ const jsonData = [
     "category": "国外",
     "title": "Jordan executes three men over deadly church shooting",
     "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-20 18:57:22",
+    "pub_date": "2026-12-20 19:32:25",
     "author": "",
     "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
     "content": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-20 19:14:22",
+    "author": "",
+    "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "content": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
@@ -36,7 +168,7 @@ const jsonData = [
     "id": "国外-NPR News-https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
     "feed_name": "NPR News",
     "category": "国外",
-    "title": "What to know about Trump Accounts — and its $1,000 gift",
+    "title": "What to know about Trump Accounts — and their $1,000 gift",
     "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
     "pub_date": "2026-12-20 18:00:00",
     "author": "",
@@ -130,17 +262,6 @@ const jsonData = [
     "author": "",
     "description": "AFP via Getty Images 电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组表示，该片在中国的首映礼已取消。 该电影的服装设计师近日曾在接受访问时表示，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服装，灵感来自流亡藏人领袖达赖喇嘛。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动“因活动安排调整”而取…",
     "content": "AFP via Getty Images 电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组表示，该片在中国的首映礼已取消。 该电影的服装设计师近日曾在接受访问时表示，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服装，灵感来自流亡藏人领袖达赖喇嘛。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动“因活动安排调整”而取消。中国多个城市的电影院也证实，该片的提前点映场次已取消，但目前仍可购买正式上映…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Vance calls out hecklers as he's booed at conservative conference",
-    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-20 12:15:07",
-    "author": "",
-    "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-    "content": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/simp?at_medium=RSS&at_campaign=rss",
@@ -242,39 +363,6 @@ const jsonData = [
     "content": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-    "pub_date": "2026-12-20 06:31:42",
-    "author": "",
-    "description": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
-    "content": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-    "pub_date": "2026-12-20 05:00:36",
-    "author": "",
-    "description": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
-    "content": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-20 04:38:17",
-    "author": "",
-    "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-    "content": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -284,17 +372,6 @@ const jsonData = [
     "author": "",
     "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
     "content": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-    "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-20 03:07:20",
-    "author": "",
-    "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-    "content": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -308,61 +385,6 @@ const jsonData = [
     "content": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-19 23:59:59",
-    "author": "",
-    "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-    "content": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-    "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-19 21:01:23",
-    "author": "",
-    "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-    "content": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\"."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "As in-laws take their property, these widows have no time to mourn",
-    "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-    "pub_date": "2026-12-19 19:58:09",
-    "author": "",
-    "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-    "content": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "High fuel costs are eating into city budgets, which has a domino effect",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-    "pub_date": "2026-12-19 19:00:00",
-    "author": "",
-    "description": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-    "content": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-    "pub_date": "2026-12-19 18:00:00",
-    "author": "",
-    "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-    "content": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -372,28 +394,6 @@ const jsonData = [
     "author": "",
     "description": "纽约市长马姆达尼：“Jacky本应得到更好的对待”（英文影片） 在周五（12月18日），数百人出席追悼会，悼念上月在纽约地铁遭暴力袭击身亡的中国厨师梁杰财（Liang 'Jacky' Jie Cai）。出席者包括他的家人、政府官员、其他移民，以及许多素未谋面的民众。 在布鲁克林举行的追悼会上，人们忆述42岁的梁杰财如何辛勤工作，努力养活在中国的家人。多名发言者呼吁当局采取行动，包括加强地铁安全。 11月25日，梁杰财下班乘搭地铁回家途中…",
     "content": "纽约市长马姆达尼：“Jacky本应得到更好的对待”（英文影片） 在周五（12月18日），数百人出席追悼会，悼念上月在纽约地铁遭暴力袭击身亡的中国厨师梁杰财（Liang 'Jacky' Jie Cai）。出席者包括他的家人、政府官员、其他移民，以及许多素未谋面的民众。 在布鲁克林举行的追悼会上，人们忆述42岁的梁杰财如何辛勤工作，努力养活在中国的家人。多名发言者呼吁当局采取行动，包括加强地铁安全。 11月25日，梁杰财下班乘搭地铁回家途中，在列车上与人发生冲突，其后据称在地铁月台遭两名少年袭击。他于12月4日伤重不治…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "US says thousands of Somali refugees could be deported",
-    "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-19 15:27:23",
-    "author": "",
-    "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-    "content": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-19 12:47:47",
-    "author": "",
-    "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-    "content": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
@@ -583,17 +583,6 @@ const jsonData = [
     "content": "BBC 警告：本文包含部分读者可能感到冒犯的内容。 近年来，网络游戏在非洲迅速普及，如今更成为一种赚钱途径。 “我几乎从出生起就在打游戏，”肯尼亚首都内罗毕的大学生罗伯特·伊萨博克（Robert Isaboke）告诉BBC。“是我父亲带我接触游戏的，所以打游戏已经融入我的血液。” 他不再只把打游戏当作消遣，而是找到方法，将自己的热情转化为收入。 伊萨博克正在攻读网络安全学士学位，同时兼职担任职业游戏玩家，为一家中国企业工作。这类企业被称为“游戏工作室”，专门聘请非洲年轻人，代替中国玩家玩《三角洲行动》（Delta …"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Watch: Why is the US population growing at its lowest rate in history?",
-    "link": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-18 06:41:04",
-    "author": "",
-    "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
-    "content": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -757,17 +746,6 @@ const jsonData = [
     "author": "",
     "description": "BBC/supplied / 为何马来西亚法院裁定杀害女学生的少年谋杀罪名不成立？（英文影片） 在马来西亚首都吉隆坡郊区的新公寓里，黄丽萍（Aapple Wong）细心地整理着女儿的房间。 书桌上放着叶芯嫙的润唇膏和手机，旁边是一张装裱好的照片，照片中16岁的她在学校运动会上戴着奖牌留影。床上整齐地摆放着她的毛绒玩具和Hello Kitty毛毯。 这间卧室完全按照芯嫙的心意布置，由她亲自设计。然而，她从未有机会入住。 就在一家人搬进新居…",
     "content": "BBC/supplied / 为何马来西亚法院裁定杀害女学生的少年谋杀罪名不成立？（英文影片） 在马来西亚首都吉隆坡郊区的新公寓里，黄丽萍（Aapple Wong）细心地整理着女儿的房间。 书桌上放着叶芯嫙的润唇膏和手机，旁边是一张装裱好的照片，照片中16岁的她在学校运动会上戴着奖牌留影。床上整齐地摆放着她的毛绒玩具和Hello Kitty毛毯。 这间卧室完全按照芯嫙的心意布置，由她亲自设计。然而，她从未有机会入住。 就在一家人搬进新居之前，芯嫙遭一名14岁男生持刀杀害。 案件的审讯备受全国关注。法院最终裁定，男生…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
-    "link": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-14 15:16:12",
-    "author": "",
-    "description": "Getty Images / G20峰会前席，一群华人民众站在路边迎接习近平。 中国国家主席习近平周日（12月13日）抵达美国佛罗里达州迈阿密，出席二十国集团（G20）峰会。与今年9月访美时不同，美国总统特朗普此次并未亲自前往机场迎接。 在习近平抵达前，白宫已提前降低外界对此次“习特会”取得重大突破的期待，表示不预期两国领导人的会晤会有任何事项宣布。 多位学者对BBC中文指出，特朗普未亲自接机不宜被过度解读。尽管中美双方仍希望透过领导人…",
-    "content": "Getty Images / G20峰会前席，一群华人民众站在路边迎接习近平。 中国国家主席习近平周日（12月13日）抵达美国佛罗里达州迈阿密，出席二十国集团（G20）峰会。与今年9月访美时不同，美国总统特朗普此次并未亲自前往机场迎接。 在习近平抵达前，白宫已提前降低外界对此次“习特会”取得重大突破的期待，表示不预期两国领导人的会晤会有任何事项宣布。 多位学者对BBC中文指出，特朗普未亲自接机不宜被过度解读。尽管中美双方仍希望透过领导人会晤取得进展，但美国国内政治掣肘、双方尚未解决的政策分歧，以及北京对未来政治局势…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/simp?at_medium=RSS&at_campaign=rss",
