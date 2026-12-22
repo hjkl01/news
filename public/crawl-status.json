@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-22T03:40:06.730Z",
-  "ended_at": "2026-12-22T03:40:06.977Z",
-  "duration_ms": 247,
+  "started_at": "2026-12-22T13:15:22.409Z",
+  "ended_at": "2026-12-22T13:15:22.692Z",
+  "duration_ms": 283,
   "config": {
     "concurrency": 16,
     "cache_enabled": true,
@@ -17,12 +17,12 @@
   "summary": {
     "total_sources": 62,
     "fetched_sources": 0,
-    "cache_hit_sources": 59,
-    "failed_sources": 3,
-    "circuit_open_sources": 3,
+    "cache_hit_sources": 60,
+    "failed_sources": 2,
+    "circuit_open_sources": 2,
     "critical_failures": 0,
-    "total_items_after_dedupe": 1646,
-    "total_items_after_retention": 1444,
+    "total_items_after_dedupe": 1665,
+    "total_items_after_retention": 1453,
     "build_blocked": false
   },
   "critical_failures": [],
@@ -31,12 +31,6 @@
       "title": "极客公园",
       "url": "https://www.geekpark.net/rss",
       "reason": "HTTP 403",
-      "skippedByCircuit": true
-    },
-    {
-      "title": "Epic Game",
-      "url": "https://www.epicbundle.com/feed/",
-      "reason": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >",
       "skippedByCircuit": true
     },
     {
@@ -51,11 +45,6 @@
       "title": "极客公园",
       "url": "https://www.geekpark.net/rss",
       "reason": "HTTP 403"
-    },
-    {
-      "title": "Epic Game",
-      "url": "https://www.epicbundle.com/feed/",
-      "reason": "Unexpected close tag\nLine: 92\nColumn: 7\nChar: >"
     },
     {
       "title": "机器之心",
