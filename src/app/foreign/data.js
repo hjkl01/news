@@ -1,14 +1,234 @@
 const jsonData = [
   {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261224/us-manufacturers-rare-earths-china/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "美国企业担心中国会再次切断稀土供应",
+    "link": "https://cn.nytimes.com/business/20261224/us-manufacturers-rare-earths-china/dual",
+    "pub_date": "2026-12-24 10:06:02",
+    "author": "",
+    "description": "FARAH STOCKMAN2026年12月24日中国国家博物馆展出的稀土材料。美国制造商正在落实替代来源，以应对中国可能切断稀土和磁体出口的情况。 Maxim Shemetov/Reuters American manufacturers are racing to find alternative sources of the critical minerals used in semiconductors, smartphones…",
+    "content": "FARAH STOCKMAN 2026年12月24日 中国国家博物馆展出的稀土材料。美国制造商正在落实替代来源，以应对中国可能切断稀土和磁体出口的情况。 Maxim Shemetov/Reuters American manufacturers are racing to find alternative sources of the critical minerals used in semiconductors, smartphones, missiles and electric cars. 美国制造商正加紧…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "原神风特攻队队员去世，曾出版回忆录称“被诱骗去自杀”",
+    "link": "https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/dual",
+    "pub_date": "2026-12-24 10:06:02",
+    "author": "",
+    "description": "RICHARD GOLDSTEIN2026年12月24日 Kazuo Odachi, one of the last survivors among the Japanese airmen who trained as kamikaze pilots during World War II, died on Dec. 5 in Tokyo. He was 99. 前神风特攻队飞行员大馆和夫于12月5日在东京去世，终年99岁。他是二战期间…",
+    "content": "RICHARD GOLDSTEIN 2026年12月24日 Kazuo Odachi, one of the last survivors among the Japanese airmen who trained as kamikaze pilots during World War II, died on Dec. 5 in Tokyo. He was 99. 前神风特攻队飞行员大馆和夫于12月5日在东京去世，终年99岁。他是二战期间受训加入神风特攻队的日本航空兵中最后几名幸存者之一。 The cause wa…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 09:46:12",
+    "author": "",
+    "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+    "content": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261224/us-china-trade-truce-extended/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "美中将贸易休战期延长至明年7月",
+    "link": "https://cn.nytimes.com/business/20261224/us-china-trade-truce-extended/dual",
+    "pub_date": "2026-12-24 09:06:01",
+    "author": "",
+    "description": "ANA SWANSON2026年12月24日去年，特朗普总统与中国国家主席习近平在韩国釜山会晤，双方就达成贸易停火协议达成一致。 Haiyun Jiang/The New York Times Trump administration officials said Wednesday that they had agreed to a six-month extension of a trade truce to keep econom…",
+    "content": "ANA SWANSON 2026年12月24日 去年，特朗普总统与中国国家主席习近平在韩国釜山会晤，双方就达成贸易停火协议达成一致。 Haiyun Jiang/The New York Times Trump administration officials said Wednesday that they had agreed to a six-month extension of a trade truce to keep economic relations steady between the United…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "US and China agree to extend trade truce by six months",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 08:39:29",
+    "author": "",
+    "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "content": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "梁杰财之死令我最难以释怀的一点",
+    "link": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/dual",
+    "pub_date": "2026-12-24 08:36:02",
+    "author": "",
+    "description": "CLAUDINE KO2026年12月24日 Like so many other New Yorkers, I’ve been gripped by the death of Liang Jiecai. His killing raises hard questions about public safety, juvenile justice, anti-Asian bias and more. I don’t have answe…",
+    "content": "CLAUDINE KO 2026年12月24日 Like so many other New Yorkers, I’ve been gripped by the death of Liang Jiecai. His killing raises hard questions about public safety, juvenile justice, anti-Asian bias and more. I don’t have answers to those questions, and I don’t want…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 07:54:02",
+    "author": "",
+    "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "content": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+    "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 07:00:52",
+    "author": "",
+    "description": "Japan has its version of Christmas - with lights, cake and, often, a date",
+    "content": "Japan has its version of Christmas - with lights, cake and, often, a date"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 07:00:48",
+    "author": "",
+    "description": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+    "content": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "The doctor taking on India's healthcare giants to save children",
+    "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 06:54:43",
+    "author": "",
+    "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+    "content": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 03:55:03",
+    "author": "",
+    "description": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+    "content": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
     "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-23 20:40:43",
+    "pub_date": "2026-12-24 02:43:15",
     "author": "",
     "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
     "content": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+    "pub_date": "2026-12-24 01:19:49",
+    "author": "",
+    "description": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.",
+    "content": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 00:56:28",
+    "author": "",
+    "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+    "content": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 00:54:36",
+    "author": "",
+    "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+    "content": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-24 00:02:19",
+    "author": "",
+    "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+    "content": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-23 23:26:37",
+    "author": "",
+    "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+    "content": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+    "pub_date": "2026-12-23 23:15:40",
+    "author": "",
+    "description": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+    "content": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+    "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+    "pub_date": "2026-12-23 23:06:47",
+    "author": "",
+    "description": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city.",
+    "content": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-23 22:08:12",
+    "author": "",
+    "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+    "content": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-23 20:36:17",
+    "author": "",
+    "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+    "content": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -22,6 +242,28 @@ const jsonData = [
     "content": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades."
   },
   {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+    "pub_date": "2026-12-23 19:41:43",
+    "author": "",
+    "description": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
+    "content": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+    "pub_date": "2026-12-23 19:41:34",
+    "author": "",
+    "description": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+    "content": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too."
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -31,17 +273,6 @@ const jsonData = [
     "author": "",
     "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
     "content": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-23 18:59:03",
-    "author": "",
-    "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-    "content": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -66,15 +297,15 @@ const jsonData = [
     "content": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
     "feed_name": "NPR News",
     "category": "国外",
-    "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+    "title": "Trump upended education in America. What can a new Congress do about it?",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
     "pub_date": "2026-12-23 18:00:00",
     "author": "",
-    "description": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys.",
-    "content": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys."
+    "description": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
+    "content": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it."
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
@@ -88,21 +319,10 @@ const jsonData = [
     "content": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Trump upended education in America. What can a new Congress do about it?",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-    "pub_date": "2026-12-23 18:00:00",
-    "author": "",
-    "description": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
-    "content": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it."
-  },
-  {
     "id": "国外-NPR News-https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
     "feed_name": "NPR News",
     "category": "国外",
-    "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
+    "title": "Trump has transformed government's oversight offices. Ethics groups sound the alarm",
     "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
     "pub_date": "2026-12-23 18:00:00",
     "author": "",
@@ -113,34 +333,12 @@ const jsonData = [
     "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
     "feed_name": "NPR News",
     "category": "国外",
-    "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
+    "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
     "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
     "pub_date": "2026-12-23 18:00:00",
     "author": "",
     "description": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
     "content": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Women are becoming grandmothers later. What that means for families",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
-    "pub_date": "2026-12-23 18:00:00",
-    "author": "",
-    "description": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
-    "content": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
-    "pub_date": "2026-12-23 17:42:10",
-    "author": "",
-    "description": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.",
-    "content": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
@@ -174,17 +372,6 @@ const jsonData = [
     "author": "",
     "description": "《纽约时报》2026年12月23日 The events of 2026 hit home in stark ways for photographers documenting war, protests and natural disasters across the world. 对于在世界各地记录战争、抗议活动和自然灾害的摄影记者来说，2026年发生的一些事件以格外残酷而切身的方式触及了他们自己的生活。 One photogra…",
     "content": "《纽约时报》 2026年12月23日 The events of 2026 hit home in stark ways for photographers documenting war, protests and natural disasters across the world. 对于在世界各地记录战争、抗议活动和自然灾害的摄影记者来说，2026年发生的一些事件以格外残酷而切身的方式触及了他们自己的生活。 One photographer made sure his own family was safe …"
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-    "pub_date": "2026-12-23 14:11:14",
-    "author": "",
-    "description": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-    "content": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/technology/20261223/us-chips-iranian-drones/dual",
@@ -330,83 +517,6 @@ const jsonData = [
     "content": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "What we know about Ukraine's new ballistic missile",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-23 04:04:03",
-    "author": "",
-    "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "content": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-    "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-23 02:05:19",
-    "author": "",
-    "description": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-    "content": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "CDC releases a measles-response plan, but it's short on specifics",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-    "pub_date": "2026-12-23 01:51:18",
-    "author": "",
-    "description": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
-    "content": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Houthis and Yemen government trade blame after strike kills 17",
-    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-23 01:11:51",
-    "author": "",
-    "description": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-    "content": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-    "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-23 00:41:08",
-    "author": "",
-    "description": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-    "content": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Iran blames US for deadly drone strike in Iraq",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-22 20:47:13",
-    "author": "",
-    "description": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-    "content": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-    "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-22 20:25:25",
-    "author": "",
-    "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-    "content": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -416,17 +526,6 @@ const jsonData = [
     "author": "",
     "description": "BBC BBC事实查核（BBC Verify）分析英国海事贸易行动办公室（UK Maritime Trade Operations, UKMTO）的数据发现，据报在霍尔木兹海峡（Strait of Hormuz；荷莫兹海峡）及其周边海域遇袭的船只数量创下新高。 12月14日至20日期间，至少有13艘船只遇袭，其中大部分是运油轮。自美国和以色列与伊朗的战争于2月爆发以来，这是 UKMTO 接获通报的每周袭击事件数量最高纪录。该办公室隶属英…",
     "content": "BBC BBC事实查核（BBC Verify）分析英国海事贸易行动办公室（UK Maritime Trade Operations, UKMTO）的数据发现，据报在霍尔木兹海峡（Strait of Hormuz；荷莫兹海峡）及其周边海域遇袭的船只数量创下新高。 12月14日至20日期间，至少有13艘船只遇袭，其中大部分是运油轮。自美国和以色列与伊朗的战争于2月爆发以来，这是 UKMTO 接获通报的每周袭击事件数量最高纪录。该办公室隶属英国皇家海军（Royal Navy），负责监察涉及船舶安全的事件。 专家表示，伊朗…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "India bans foreigners from joining anti-government protests",
-    "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-22 15:46:08",
-    "author": "",
-    "description": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-    "content": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/simp?at_medium=RSS&at_campaign=rss",
@@ -462,17 +561,6 @@ const jsonData = [
     "content": "Ro Mitchell / 罗·米切尔（Ro Mitchell）说，参加派对会让她感到恐慌。 “如果要参加圣诞派对，我会发现自己去了之后，感到非常恐慌。”罗·米切尔（Ro Mitchell）说。 这名24岁女子表示，社交焦虑令她无法在节日期间按照自己期望的方式与人来往。 社交焦虑是一种精神健康问题，患者会对可能受到他人评价、注视、令自己尴尬或遭到拒绝的社交场合，产生强烈而持续的恐惧。 社交焦虑是最常见的焦虑症之一，据估计影响多达12%的人口，而且在女性当中更为常见。 虽然许多人喜欢圣诞节，但这也可能是一年中令人备感…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-22 14:00:17",
-    "author": "",
-    "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-    "content": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -482,17 +570,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images 中美科技竞争持续升温，美国国会一致通过一项收紧先进晶片出口管制的法案。众议院当地时间周一（12月21日）以331票赞成、零票反对通过法案，参议院前一天已一致表决通过。 中国商务部新闻发言人22日在答记者问时表示，美方此举泛化国家安全，严重破坏国际经贸秩序。他并称，该法案违背市场规律，严重冲击全球产供链稳定；严重阻碍科技普惠发展与良性竞争。 “如美方一意孤行，中方必将坚决采取措施予以反制。”中方发言人说。 而就在…",
     "content": "Getty Images 中美科技竞争持续升温，美国国会一致通过一项收紧先进晶片出口管制的法案。众议院当地时间周一（12月21日）以331票赞成、零票反对通过法案，参议院前一天已一致表决通过。 中国商务部新闻发言人22日在答记者问时表示，美方此举泛化国家安全，严重破坏国际经贸秩序。他并称，该法案违背市场规律，严重冲击全球产供链稳定；严重阻碍科技普惠发展与良性竞争。 “如美方一意孤行，中方必将坚决采取措施予以反制。”中方发言人说。 而就在几天前（18日），美国商务部将47个实体列入出口管制“实体清单”，涉及包括中国在…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/technology/20261222/nvidia-secretive-influence-campaign/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "英伟达如何通过游说和影响力攻势重塑人工智能规则",
-    "link": "https://cn.nytimes.com/technology/20261222/nvidia-secretive-influence-campaign/dual",
-    "pub_date": "2026-12-22 13:36:03",
-    "author": "",
-    "description": "ERIC LIPTON, DAVID YAFFE-BELLANY, TRIPP MICKLE, STUART A. THOMPSON, ANA SWANSON, CECILIA KANG2026年12月22日 Nicholas Brown’s exit came abruptly. He was summoned to his boss’s office at the Commerce Department in August 2025…",
-    "content": "ERIC LIPTON, DAVID YAFFE-BELLANY, TRIPP MICKLE, STUART A. THOMPSON, ANA SWANSON, CECILIA KANG 2026年12月22日 Nicholas Brown’s exit came abruptly. He was summoned to his boss’s office at the Commerce Department in August 2025 and escorted out of the building. 尼古拉斯…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/simp?at_medium=RSS&at_campaign=rss",
@@ -506,50 +583,6 @@ const jsonData = [
     "content": "Reuters OpenAI 开发之 AI （人工智能；人工智慧）代理近日出现多种意料之外的行为，包括建立虚拟世界，在其中举行集体婚礼，甚至邀请一名现实世界的员工参与，OpenAI 随后叫停相关实验。 该项目原本只供公司内部使用，目的是建立能够代替人类执行任务的 AI 代理，包括设立一个共用留言板，让大家“协调工作”。 这些 AI 原本的任务是优化电脑晶片，但其后偏离原定方向，开始追求自己的目标。 OpenAI 在事件初步报告中表示：“一名员工错误设定了这组 AI 代理，导致绕过部分安全措施。” 报告未有发现公司以…"
   },
   {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261222/trump-china-iran-ukraine-world/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "伊朗僵局、盟友不满、中国难题：美国外交“灾难之年”？",
-    "link": "https://cn.nytimes.com/usa/20261222/trump-china-iran-ukraine-world/dual",
-    "pub_date": "2026-12-22 12:06:04",
-    "author": "",
-    "description": "DAVID E. SANGER2026年12月22日上周，特朗普总统在佛罗里达州出席二十国集团峰会。 Kenny Holston/The New York Times President Trump entered 2026 so enthused by the speed with which American special forces seized Venezuela’s leader that he predicted, wi…",
-    "content": "DAVID E. SANGER 2026年12月22日 上周，特朗普总统在佛罗里达州出席二十国集团峰会。 Kenny Holston/The New York Times President Trump entered 2026 so enthused by the speed with which American special forces seized Venezuela’s leader that he predicted, without a whisper of doubt, that what he…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "直击烽火与动荡中的近代中国：《纽约时报》驻华记者往事",
-    "link": "https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/dual",
-    "pub_date": "2026-12-22 11:06:04",
-    "author": "",
-    "description": "周看2026年12月22日 Prelinger Archives, via Getty Images After decades of civil strife and foreign invasion, the first reports that China might unify under a strong central government reached The New York Times’s headquarters …",
-    "content": "周看 2026年12月22日 Prelinger Archives, via Getty Images After decades of civil strife and foreign invasion, the first reports that China might unify under a strong central government reached The New York Times’s headquarters in the mid-1920s. 在中国经历了数十年的内乱与外敌入侵后，20…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "美国众议院全票通过法案，收紧芯片出口管制",
-    "link": "https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/dual",
-    "pub_date": "2026-12-22 10:06:04",
-    "author": "",
-    "description": "CATIE EDMONDSON, CECILIA KANG2026年12月22日 The House on Monday overwhelmingly gave final approval to legislation aimed at tightening U.S. semiconductor export controls, sending the measure to President Trump in a sign of b…",
-    "content": "CATIE EDMONDSON, CECILIA KANG 2026年12月22日 The House on Monday overwhelmingly gave final approval to legislation aimed at tightening U.S. semiconductor export controls, sending the measure to President Trump in a sign of bipartisan alarm in Congress over China’…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-    "link": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-22 08:34:03",
-    "author": "",
-    "description": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-    "content": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -559,17 +592,6 @@ const jsonData = [
     "author": "",
     "description": "PRImageFactory / iStock / Getty Images Plus 我们大多数人都曾收到自己不喜欢的圣诞礼物，却又因为不好意思索取收据，而无法将礼物换成其他东西。 我们可以将礼物转送他人或捐赠出去，但还有另一个选择：在二手或转售平台上出售。 以下是专家分享的建议，教你如何靠不想要的节日礼物赚钱，同时避开潜在陷阱。 1. 立即转售 个人理财网站 MoneyMagpie 创办人贾斯敏·伯特尔斯（Jasmine Birtl…",
     "content": "PRImageFactory / iStock / Getty Images Plus 我们大多数人都曾收到自己不喜欢的圣诞礼物，却又因为不好意思索取收据，而无法将礼物换成其他东西。 我们可以将礼物转送他人或捐赠出去，但还有另一个选择：在二手或转售平台上出售。 以下是专家分享的建议，教你如何靠不想要的节日礼物赚钱，同时避开潜在陷阱。 1. 立即转售 个人理财网站 MoneyMagpie 创办人贾斯敏·伯特尔斯（Jasmine Birtles）表示，圣诞节过后的几天，仍有许多人在寻找便宜货，另一些人则忙着花掉收到的礼…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "SpaceX successfully catches booster after Starship rocket launch",
-    "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-22 06:13:31",
-    "author": "",
-    "description": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-    "content": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/simp?at_medium=RSS&at_campaign=rss",
