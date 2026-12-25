@@ -1,14 +1,113 @@
 const jsonData = [
   {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+    "pub_date": "2026-12-25 20:21:37",
+    "author": "",
+    "description": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+    "content": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-25 20:09:52",
+    "author": "",
+    "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+    "content": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "How AI companies can avoid paying their fair share",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+    "pub_date": "2026-12-25 20:00:00",
+    "author": "",
+    "description": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+    "content": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+    "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "pub_date": "2026-12-25 18:56:42",
+    "author": "",
+    "description": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+    "content": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "How 'love thy neighbor' became a political rallying cry",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+    "pub_date": "2026-12-25 18:00:00",
+    "author": "",
+    "description": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+    "content": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+    "pub_date": "2026-12-25 17:47:36",
+    "author": "",
+    "description": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+    "content": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Woman recalls how she became an organ donor for a child",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+    "pub_date": "2026-12-25 17:46:32",
+    "author": "",
+    "description": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
+    "content": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "California encourages Colorado River states to follow its lead",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+    "pub_date": "2026-12-25 13:01:00",
+    "author": "",
+    "description": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+    "content": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?"
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-25 09:21:15",
     "author": "",
     "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
     "content": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-25 08:22:28",
+    "author": "",
+    "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "content": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
@@ -121,17 +220,6 @@ const jsonData = [
     "content": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-25 01:14:35",
-    "author": "",
-    "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-    "content": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -229,83 +317,6 @@ const jsonData = [
     "author": "",
     "description": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
     "content": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-    "pub_date": "2026-12-24 19:30:18",
-    "author": "",
-    "description": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-    "content": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-    "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-    "pub_date": "2026-12-24 19:13:06",
-    "author": "",
-    "description": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-    "content": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-    "pub_date": "2026-12-24 18:01:00",
-    "author": "",
-    "description": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situati…",
-    "content": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-    "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-    "pub_date": "2026-12-24 18:00:00",
-    "author": "",
-    "description": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-    "content": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-    "pub_date": "2026-12-24 18:00:00",
-    "author": "",
-    "description": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys. Originally broadcast in 2007.",
-    "content": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys . Originally broadcast in 2007."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Listen to NPR's favorite student podcasts from fourth graders",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-    "pub_date": "2026-12-24 18:00:00",
-    "author": "",
-    "description": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
-    "content": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-    "pub_date": "2026-12-24 18:00:00",
-    "author": "",
-    "description": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-    "content": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/dual",
