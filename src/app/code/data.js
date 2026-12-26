@@ -1,11 +1,143 @@
 const jsonData = [
   {
-    "id": "技术-Hacker News-https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+    "id": "技术-Hacker News-https://9mothers.com/careers",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-    "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-    "pub_date": "2026-12-26 09:55:21",
+    "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+    "link": "https://9mothers.com/careers",
+    "pub_date": "2026-12-26 20:00:09",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://10-411.com/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "10-411: Compilers for Machine Learning",
+    "link": "https://10-411.com/",
+    "pub_date": "2026-12-26 19:55:25",
+    "author": "10-411.com via ndr",
+    "description": "Instructor: George Hotz Comments",
+    "content": "Instructor: George Hotz Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "pub_date": "2026-12-26 19:10:31",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/MaxGramser/homeassistant_espscreen",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "pub_date": "2026-12-26 18:26:18",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Static site hosting, only slightly overengineered",
+    "link": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+    "pub_date": "2026-12-26 18:22:50",
+    "author": "overengineer.dev via janerik",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "C3 0.8.7 Released",
+    "link": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
+    "pub_date": "2026-12-26 17:41:11",
+    "author": "c3-lang.org via miro",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://hardenedvault.com/articles/sonicboom-v0-2-0",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+    "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+    "pub_date": "2026-12-26 15:02:46",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Happy Eyeballs v3 in Firefox",
+    "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "pub_date": "2026-12-26 14:49:32",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/resarytrew/bookworm",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Bookworm is a 3D PDF reader",
+    "link": "https://github.com/resarytrew/bookworm",
+    "pub_date": "2026-12-26 14:32:15",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "pub_date": "2026-12-26 14:21:09",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Handwritten Digit Recognition",
+    "link": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+    "pub_date": "2026-12-26 12:51:38",
+    "author": "code.jsoftware.com via veqq",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Comparing parallel functional array languages: Programming and performance",
+    "link": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+    "pub_date": "2026-12-26 12:50:51",
+    "author": "sciencedirect.com via veqq",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "In-browser STM32 bare metal Arduino-like IDE",
+    "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "pub_date": "2026-12-26 09:53:14",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -14,42 +146,9 @@ const jsonData = [
     "id": "技术-Hacker News-https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+    "title": "Thin NbP wires outperform copper in computer chips",
     "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
     "pub_date": "2026-12-26 08:39:14",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Dolphin Progress Release 2612",
-    "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-    "pub_date": "2026-12-26 08:37:41",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://ytimesy.com/blog/bash-only",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Bash is the only tool a coding agent needs",
-    "link": "https://ytimesy.com/blog/bash-only",
-    "pub_date": "2026-12-26 08:25:10",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Hardening Neural Networks for Space",
-    "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-    "pub_date": "2026-12-26 08:19:57",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -77,6 +176,17 @@ const jsonData = [
     "content": "Comments"
   },
   {
+    "id": "技术-Hacker News-https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "End of an Era",
+    "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "pub_date": "2026-12-26 05:29:57",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
     "id": "技术-Hacker News-https://github.com/daedlock/hyperbox",
     "feed_name": "Hacker News",
     "category": "技术",
@@ -99,34 +209,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://twitter.com/_sholtodouglas/status/2136543791209455758",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-    "pub_date": "2026-12-26 03:58:31",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://news.ycombinator.com/item?id=51053147",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "link": "https://news.ycombinator.com/item?id=51053147",
     "pub_date": "2026-12-26 03:53:20",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Hy4.1 Flash",
-    "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-    "pub_date": "2026-12-26 03:50:33",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -187,34 +275,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://github.com/italianconcerto/roguelm",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-    "link": "https://github.com/italianconcerto/roguelm",
-    "pub_date": "2026-12-26 01:48:18",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://www.youtube.com/watch?v=rytQgMhjh5I",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "Leonard Bernstein – What is a Melody? [video]",
     "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
     "pub_date": "2026-12-26 01:44:51",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-    "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-    "pub_date": "2026-12-26 01:35:19",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -227,17 +293,6 @@ const jsonData = [
     "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
     "pub_date": "2026-12-26 01:32:22",
     "author": "abhamra.com by aphaelion",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://rejigged.app/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-    "link": "https://rejigged.app/",
-    "pub_date": "2026-12-26 00:49:28",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -407,34 +462,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Found a backdoor on my NixOS laptop",
-    "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-    "pub_date": "2026-12-25 22:59:10",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "Post-Millennium Problem 1",
     "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
     "pub_date": "2026-12-25 22:11:51",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-    "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-    "pub_date": "2026-12-25 22:05:26",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -517,17 +550,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://status.zerotier.com/posts/details/PEAUZTB",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "ZeroTier data security incident",
-    "link": "https://status.zerotier.com/posts/details/PEAUZTB",
-    "pub_date": "2026-12-25 15:32:57",
-    "author": "status.zerotier.com via benoliver999",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://ircdocs.horse/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -594,17 +616,6 @@ const jsonData = [
     "content": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 成都新建成的一个社区公园，取名为\"墙墙猫公园\"，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏。（ via ） 数学末日 上周，网上出现了一个叫做\" 数学末日 \"的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题…"
   },
   {
-    "id": "技术-Lobsters-https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "New Floating Point Parsing/Formatting Implementation",
-    "link": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
-    "pub_date": "2026-12-25 07:47:34",
-    "author": "ziglang.org via FedericoSchonborn",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://arjunbajaj.com/roc-is-sans-io/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -634,28 +645,6 @@ const jsonData = [
     "link": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
     "pub_date": "2026-12-25 06:39:19",
     "author": "matrix.org by arathorn",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://www.youtube.com/watch?v=YgsgyhA4LpU",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "AI agents look a lot like malware",
-    "link": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-    "pub_date": "2026-12-25 06:23:47",
-    "author": "youtube.com via dgv",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://calif.io/research/airdrop",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "AirDrop Me If You Can",
-    "link": "https://calif.io/research/airdrop",
-    "pub_date": "2026-12-25 06:22:00",
-    "author": "calif.io via vaguelytagged",
     "description": "Comments",
     "content": "Comments"
   },
@@ -792,28 +781,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://gram-editor.com/posts/release-3.8.0/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Gram 3.8.0 released",
-    "link": "https://gram-editor.com/posts/release-3.8.0/",
-    "pub_date": "2026-12-24 21:23:53",
-    "author": "gram-editor.com via FedericoSchonborn",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://mgba.io/2026/12/23/mgba-0.11.0/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "mGBA 0.11.0",
-    "link": "https://mgba.io/2026/12/23/mgba-0.11.0/",
-    "pub_date": "2026-12-24 21:03:34",
-    "author": "mgba.io via FedericoSchonborn",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -873,6 +840,28 @@ const jsonData = [
     "author": " 安全客",
     "description": "",
     "content": ""
+  },
+  {
+    "id": "技术-Hacker News-https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "pub_date": "2026-12-24 03:17:45",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://eieio.games/shellvetica/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Shellvetica",
+    "link": "https://eieio.games/shellvetica/",
+    "pub_date": "2026-12-24 01:13:48",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/82/172437/rss",
@@ -1524,6 +1513,17 @@ const jsonData = [
     "author": " 安全客",
     "description": "",
     "content": ""
+  },
+  {
+    "id": "技术-Seebug Paper-https://paper.seebug.org/3547",
+    "feed_name": "Seebug Paper",
+    "category": "技术",
+    "title": "一种模型无法适配所有攻击：面向 IEEE 802.11 入侵检测的稀疏专家专业化",
+    "link": "https://paper.seebug.org/3547",
+    "pub_date": "2026-12-11 16:34:48",
+    "author": "",
+    "description": "作者：Salem Titouni, Massinissa Belazzoug, Boualem Hammache, Idris Messaoudene, Yassine Himeur, Shadi Atallah, Wathiq Mansoor 原文链接：https://arxiv.org/pdf/2612.07101v1 摘要 面向 IEEE 802.11 企业网络的无线入侵检测系统（WIDS）...",
+    "content": "作者：Salem Titouni, Massinissa Belazzoug, Boualem Hammache, Idris Messaoudene, Yassine Himeur, Shadi Atallah, Wathiq Mansoor 原文链接：https://arxiv.org/pdf/2612.07101v1 摘要 面向 IEEE 802.11 企业网络的无线入侵检测系统（WIDS）..."
   }
 ];
 
