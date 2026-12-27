@@ -1,5 +1,170 @@
 const jsonData = [
   {
+    "id": "技术-Hacker News-https://eprint.iacr.org/2026/3595",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "link": "https://eprint.iacr.org/2026/3595",
+    "pub_date": "2026-12-27 19:10:56",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://conflagrate.software",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "conflagrate.software",
+    "link": "https://conflagrate.software",
+    "pub_date": "2026-12-27 18:43:16",
+    "author": "conflagrate.software by jakehamilton",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://asahilinux.org/2026/12/progress-report-7-4/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "pub_date": "2026-12-27 18:13:54",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
+    "link": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+    "pub_date": "2026-12-27 17:41:57",
+    "author": "abhinavomprakash.com by abhinavomprakash",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://asahilinux.org/2026/12/progress-report-7-4/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Asahi Linux Progress Report: Linux 7.4",
+    "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "pub_date": "2026-12-27 17:33:17",
+    "author": "asahilinux.org via hugoarnal",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.nippon.com/en/articles/-/58275",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "link": "https://www.nippon.com/en/articles/-/58275",
+    "pub_date": "2026-12-27 17:16:39",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Rust’s LLM policy doesn’t work",
+    "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+    "pub_date": "2026-12-27 16:19:01",
+    "author": "txt.ltdk.xyz via herabit",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Dav1d 1.6.0 Concorde",
+    "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "pub_date": "2026-12-27 14:48:48",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://stryker-mutator.io/docs/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Stryker – What is mutation testing?",
+    "link": "https://stryker-mutator.io/docs/",
+    "pub_date": "2026-12-27 14:47:44",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "pub_date": "2026-12-27 12:46:00",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://tianxingwu.github.io/pages/WorldFlow/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+    "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "pub_date": "2026-12-27 12:36:46",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://osaidefense.org/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "OSAI Defense",
+    "link": "https://osaidefense.org/",
+    "pub_date": "2026-12-27 12:16:32",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://dither-lang.netlify.app/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Dither is a programming language for creative coding",
+    "link": "https://dither-lang.netlify.app/",
+    "pub_date": "2026-12-27 11:57:34",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+    "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "pub_date": "2026-12-27 11:47:52",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+    "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+    "pub_date": "2026-12-27 10:28:47",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
     "id": "技术-Lobsters-https://sic.pm/about/purpose/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -22,39 +187,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-    "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-    "pub_date": "2026-12-27 08:26:40",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "US bill would require identity checks to download certain AI models",
-    "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-    "pub_date": "2026-12-27 07:38:35",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "The Art of the Holzhausen",
-    "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-    "pub_date": "2026-12-27 07:19:56",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -72,17 +204,6 @@ const jsonData = [
     "title": "State of Obsidian 2026",
     "link": "https://obsidian.md/2026/",
     "pub_date": "2026-12-27 05:54:54",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Reflections on Gandhi (1949)",
-    "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-    "pub_date": "2026-12-27 05:38:21",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -110,12 +231,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://rysana.com/ftlc",
+    "id": "技术-Hacker News-https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "C/C++: Faster Than Light Compiler",
-    "link": "https://rysana.com/ftlc",
-    "pub_date": "2026-12-27 04:23:20",
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "pub_date": "2026-12-27 04:01:22",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -297,28 +418,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "If using Opus 5.6, check your projects and skills with a different provider",
-    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "pub_date": "2026-12-26 23:33:02",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://news.ycombinator.com/item?id=51061881",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Tell HN: Everyone is building something and no one is using anything",
-    "link": "https://news.ycombinator.com/item?id=51061881",
-    "pub_date": "2026-12-26 23:10:46",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -363,17 +462,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://namios.dev/#",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Simpler, Faster, Alternative to Nix",
-    "link": "https://namios.dev/#",
-    "pub_date": "2026-12-26 21:08:10",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://10-411.com/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -383,39 +471,6 @@ const jsonData = [
     "author": "10-411.com via ndr",
     "description": "Instructor: George Hotz Comments",
     "content": "Instructor: George Hotz Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "London's facial recognition cameras blur the lines between security and privacy",
-    "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-    "pub_date": "2026-12-26 19:10:31",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://en.wikipedia.org/wiki/Logic_Theorist",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Logic Theorist",
-    "link": "https://en.wikipedia.org/wiki/Logic_Theorist",
-    "pub_date": "2026-12-26 18:52:03",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://github.com/MaxGramser/homeassistant_espscreen",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-    "link": "https://github.com/MaxGramser/homeassistant_espscreen",
-    "pub_date": "2026-12-26 18:26:18",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-Lobsters-https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
@@ -436,28 +491,6 @@ const jsonData = [
     "link": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
     "pub_date": "2026-12-26 17:41:11",
     "author": "c3-lang.org via miro",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://moonotype.jross.dev/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Moonotype: A font that runs Lua",
-    "link": "https://moonotype.jross.dev/",
-    "pub_date": "2026-12-26 16:22:22",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "pub_date": "2026-12-26 14:21:09",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -506,45 +539,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://arxiv.org/abs/1507.05724",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
-    "link": "https://arxiv.org/abs/1507.05724",
-    "pub_date": "2026-12-26 06:33:15",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://roughlyhere.com/",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "Roughly Here: Finds where you are from network delay alone",
     "link": "https://roughlyhere.com/",
     "pub_date": "2026-12-26 04:55:43",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://cosyai.org/cooperative-self-hosting/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "CosyAI: Cooperative Self-Hosting",
-    "link": "https://cosyai.org/cooperative-self-hosting/",
-    "pub_date": "2026-12-26 03:23:56",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://github.com/bazelbuild/bazel/issues/32824",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-    "link": "https://github.com/bazelbuild/bazel/issues/32824",
-    "pub_date": "2026-12-26 03:02:26",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -559,17 +559,6 @@ const jsonData = [
     "author": "youtube.com by janiczek",
     "description": "Hey all! I'm excited to announce Dev Mystery Hunt! It is a set of eight leisurely programming puzzles set in a silly retro MMO world, which you can solve in any programming language you want, in any order you want. Diffi…",
     "content": "Hey all! I'm excited to announce Dev Mystery Hunt! It is a set of eight leisurely programming puzzles set in a silly retro MMO world, which you can solve in any programming language you want, in any order you want. Difficulty: I hand-crafted the puzzles to be …"
-  },
-  {
-    "id": "技术-Lobsters-https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "What are you doing this weekend?",
-    "link": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
-    "pub_date": "2026-12-26 00:41:37",
-    "author": " by caius",
-    "description": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
-    "content": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!"
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/84/172881/rss",
@@ -704,28 +693,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Ruby 4.1.0 Released",
-    "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-    "pub_date": "2026-12-25 21:56:29",
-    "author": "ruby-lang.org via thomas0",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://ratspace.io/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Rethinking the Linux desktop as a terminal multiplexer",
-    "link": "https://ratspace.io/",
-    "pub_date": "2026-12-25 16:42:21",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -737,23 +704,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://ircdocs.horse/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "IRC docs and links",
-    "link": "https://ircdocs.horse/",
-    "pub_date": "2026-12-25 13:03:31",
-    "author": "ircdocs.horse via FedericoSchonborn",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://scheme-index.aartaka.me/r7rs_all.html",
+    "id": "技术-Hacker News-https://classictraffic.fyi/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Scheme Index (R7RS Large and SRFIs)",
-    "link": "https://scheme-index.aartaka.me/r7rs_all.html",
-    "pub_date": "2026-12-25 12:02:39",
+    "title": "ClassicTraffic – traffic camera timelapses from across the United States",
+    "link": "https://classictraffic.fyi/",
+    "pub_date": "2026-12-25 08:23:52",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -891,23 +847,56 @@ const jsonData = [
     "content": "编辑推荐：Keepalived 只负责 VIP 落在哪台机器上，后端坏没坏，交给每台代理各自去查。HAProxy 在没有业务请求时也照样主动探测；Nginx 开放版没有独立的探测流量，只在真实请求失败时记账。 原文：“备机如果平时不接业务流量，失败计数也不会自动积累，刚接管时并不知道哪台后端已经坏了。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-25.html"
   },
   {
-    "id": "技术-Lobsters-https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Happy Holidays to you and all of your folks",
-    "link": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
-    "pub_date": "2026-12-24 23:44:49",
-    "author": " by freddyb",
-    "description": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why…",
-    "content": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)"
-  },
-  {
-    "id": "技术-Hacker News-https://theamericanscholar.org/along-the-river-run/",
+    "id": "技术-Hacker News-https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Along the River Run",
-    "link": "https://theamericanscholar.org/along-the-river-run/",
-    "pub_date": "2026-12-24 12:28:16",
+    "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+    "link": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
+    "pub_date": "2026-12-24 20:03:17",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://sylvestre.dev/blog/human-mouse-movement",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "I spent 4 days trying to fake a human mouse",
+    "link": "https://sylvestre.dev/blog/human-mouse-movement",
+    "pub_date": "2026-12-24 18:27:21",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+    "pub_date": "2026-12-24 17:07:27",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Unraveling the Iridescence of Bird Feathers",
+    "link": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+    "pub_date": "2026-12-24 15:08:17",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.pcjs.org/blog/2026/12/21/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Revisiting Windows NT circa April 1991",
+    "link": "https://www.pcjs.org/blog/2026/12/21/",
+    "pub_date": "2026-12-24 13:09:37",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -974,12 +963,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://vincecoppola.substack.com/p/midnight-in-hanoi",
+    "id": "技术-Hacker News-https://github.com/yuvadm/shrincs",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Midnight in Hanoi",
-    "link": "https://vincecoppola.substack.com/p/midnight-in-hanoi",
-    "pub_date": "2026-12-24 00:02:12",
+    "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+    "link": "https://github.com/yuvadm/shrincs",
+    "pub_date": "2026-12-24 02:42:58",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -1071,6 +1060,17 @@ const jsonData = [
     "author": "",
     "description": "编辑推荐：清霜辰改了 Hindsight 的一个开关，让 schema 只写进 prompt，不再发 response_format。retain 这类 JSON 抽取请求的中位耗时，从 63.2 秒降到了 21.0 秒。 原文：“5～6 个并发请求并不是真的并行，而是在分同一份约 77 tok/s 的额度” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-24.html",
     "content": "编辑推荐：清霜辰改了 Hindsight 的一个开关，让 schema 只写进 prompt，不再发 response_format。retain 这类 JSON 抽取请求的中位耗时，从 63.2 秒降到了 21.0 秒。 原文：“5～6 个并发请求并不是真的并行，而是在分同一份约 77 tok/s 的额度” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-24.html"
+  },
+  {
+    "id": "技术-Hacker News-https://www.youtube.com/watch?v=C0heNYbhG3s",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+    "link": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+    "pub_date": "2026-12-23 22:53:05",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
   },
   {
     "id": "技术-Seebug Paper-https://paper.seebug.org/3553",
