@@ -1,5 +1,170 @@
 const jsonData = [
   {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261229/us-cuba-blockade/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "美国是如何试图推翻古巴政府的",
+    "link": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/dual",
+    "pub_date": "2026-12-29 11:36:04",
+    "author": "",
+    "description": "《纽约时报》2026年12月29日上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。 Yamil Lage/Agence France-Presse — Getty Images The U.S. military struck a naval shipyard in Havana on Monday, in the most significant American military action against Cuba sin…",
+    "content": "《纽约时报》 2026年12月29日 上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。 Yamil Lage/Agence France-Presse — Getty Images The U.S. military struck a naval shipyard in Havana on Monday, in the most significant American military action against Cuba since the failed Bay of Pigs invasion in …"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 10:58:07",
+    "author": "",
+    "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "content": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "关于美国对古巴的军事打击，你需要了解些什么",
+    "link": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/dual",
+    "pub_date": "2026-12-29 10:06:04",
+    "author": "",
+    "description": "CLAIRE MOSES, VICTOR MATHER2026年12月29日周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。 Adalberto Roque/Agence France-Presse — Getty Images The United States launched military strikes on Cuba, President Trump said on Monday. The attack was a s…",
+    "content": "CLAIRE MOSES, VICTOR MATHER 2026年12月29日 周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。 Adalberto Roque/Agence France-Presse — Getty Images The United States launched military strikes on Cuba, President Trump said on Monday. The attack was a significant escalation of Washington’s …"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "新加坡检方对Megaspeed提起刑事诉讼",
+    "link": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/dual",
+    "pub_date": "2026-12-29 09:36:04",
+    "author": "",
+    "description": "黄瑞黎2026年12月29日周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。 Danial Hakim/Associated Press Prosecutors in Singapore filed criminal charges on Monday against Megaspeed, the company at the center of a global scandal involving Nvidia,…",
+    "content": "黄瑞黎 2026年12月29日 周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。 Danial Hakim/Associated Press Prosecutors in Singapore filed criminal charges on Monday against Megaspeed, the company at the center of a global scandal involving Nvidia, its chief executive Jensen Huang and …"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+    "link": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/dual",
+    "pub_date": "2026-12-29 08:36:05",
+    "author": "",
+    "description": "郭莉莉2026年12月29日本月早些时候，中国领导人习近平与特朗普总统举行会晤。分析人士指出，尽管中美两国在争夺技术霸权，但双方仍试图避免爆发全面经济战。 Kenny Holston/The New York Times Taiwan on Monday criticized President Trump’s characterization of the island democracy as part of China, call…",
+    "content": "郭莉莉 2026年12月29日 本月早些时候，中国领导人习近平与特朗普总统举行会晤。分析人士指出，尽管中美两国在争夺技术霸权，但双方仍试图避免爆发全面经济战。 Kenny Holston/The New York Times Taiwan on Monday criticized President Trump’s characterization of the island democracy as part of China, calling such remarks “erroneous” and “unhe…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cr15534dyvejo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
+    "link": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 08:27:11",
+    "author": "",
+    "description": "Getty Images / 台湾今年四年一度的地方选举掀起热潮，结果也牵动2028年总统大选。 2026年元旦，台湾总统赖清德发表新年谈话。被问及北京未来一年对台动武的可能性时，他强调台湾“必须做最坏的打算”。 这一年，中国未公布举行大型围台军演，但持续透过灰色地带行动对台施压。台湾则持续强化防卫准备，并首次实施行动网路降速演练。 尽管两岸关系持续面临安全风险，沟通管道受限，台湾经济在AI（人工智慧；人工智能）及半导体需求带动下，迎来…",
+    "content": "Getty Images / 台湾今年四年一度的地方选举掀起热潮，结果也牵动2028年总统大选。 2026年元旦，台湾总统赖清德发表新年谈话。被问及北京未来一年对台动武的可能性时，他强调台湾“必须做最坏的打算”。 这一年，中国未公布举行大型围台军演，但持续透过灰色地带行动对台施压。台湾则持续强化防卫准备，并首次实施行动网路降速演练。 尽管两岸关系持续面临安全风险，沟通管道受限，台湾经济在AI（人工智慧；人工智能）及半导体需求带动下，迎来近半世纪罕见的高速成长。 此外，今年台湾也举行四年一度的九合一选举，选举结果牵动…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "美國對古巴策動「精準打擊」後 會發生甚麼事？",
+    "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 08:26:45",
+    "author": "",
+    "description": "AFP via Getty Images / 特朗普称，在针对古巴“完全成功的行动”中，所有“进攻性武器”均已被“清除”。 唐纳德·特朗普（Donald Trump；川普）总统表示，美国已对古巴实施了“精确打击”，摧毁了位于哈瓦那港的一处军事设施和一座海军造船厂。 特朗普在“真实社交”（Truth Social）平台上发文警告称，如果古巴采取报复行动，美国将以“更强大、更严厉的攻击”予以回击。 国务卿马可·卢比奥（Marco Rubio…",
+    "content": "AFP via Getty Images / 特朗普称，在针对古巴“完全成功的行动”中，所有“进攻性武器”均已被“清除”。 唐纳德·特朗普（Donald Trump；川普）总统表示，美国已对古巴实施了“精确打击”，摧毁了位于哈瓦那港的一处军事设施和一座海军造船厂。 特朗普在“真实社交”（Truth Social）平台上发文警告称，如果古巴采取报复行动，美国将以“更强大、更严厉的攻击”予以回击。 国务卿马可·卢比奥（Marco Rubio，鲁比奥／鲁比欧）——一位父母来自古巴的强硬派人士——在社交平台X上表示，此次打…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "How Canada is turning its cultural hits into a soft power play",
+    "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 08:08:40",
+    "author": "",
+    "description": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+    "content": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 08:02:30",
+    "author": "",
+    "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+    "content": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+    "pub_date": "2026-12-29 07:12:47",
+    "author": "",
+    "description": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bri…",
+    "content": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Cuba vows defiance after U.S. military strikes",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+    "pub_date": "2026-12-29 05:59:07",
+    "author": "",
+    "description": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+    "content": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+    "pub_date": "2026-12-29 05:56:21",
+    "author": "",
+    "description": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+    "content": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+    "pub_date": "2026-12-29 03:34:09",
+    "author": "",
+    "description": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+    "content": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+    "pub_date": "2026-12-29 03:30:58",
+    "author": "",
+    "description": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
+    "content": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+    "pub_date": "2026-12-29 00:42:44",
+    "author": "",
+    "description": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+    "content": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana."
+  },
+  {
     "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
     "feed_name": "NPR News",
     "category": "国外",
@@ -7,8 +172,8 @@ const jsonData = [
     "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
     "pub_date": "2026-12-28 23:00:24",
     "author": "",
-    "description": "From US ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-    "content": "From US ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight."
+    "description": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+    "content": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
@@ -20,17 +185,6 @@ const jsonData = [
     "author": "",
     "description": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
     "content": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 22:23:43",
-    "author": "",
-    "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "content": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
@@ -86,83 +240,6 @@ const jsonData = [
     "author": "",
     "description": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
     "content": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 18:58:53",
-    "author": "",
-    "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-    "content": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-    "pub_date": "2026-12-28 18:00:00",
-    "author": "",
-    "description": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
-    "content": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy"
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-    "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-    "pub_date": "2026-12-28 18:00:00",
-    "author": "",
-    "description": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
-    "content": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "How botched executions and a firing squad defined the death penalty in 2026",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-    "pub_date": "2026-12-28 18:00:00",
-    "author": "",
-    "description": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.",
-    "content": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-    "pub_date": "2026-12-28 18:00:00",
-    "author": "",
-    "description": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
-    "content": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-    "pub_date": "2026-12-28 18:00:00",
-    "author": "",
-    "description": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
-    "content": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
-    "pub_date": "2026-12-28 17:49:54",
-    "author": "",
-    "description": "President Trump says the U.S. launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister.",
-    "content": "President Trump says the U.S. launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
@@ -223,7 +300,7 @@ const jsonData = [
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Japan executes man who stabbed 19 people in a care home",
+    "title": "Japan executes man who stabbed 19 people to death in a care home",
     "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-28 15:15:27",
     "author": "",
@@ -245,12 +322,12 @@ const jsonData = [
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "喜馬拉雅山區降雪及降雨量創新高 雪崩、山體滑坡風險增加",
+    "title": "喜馬拉雅山區降雪及降雨量創新高 雪崩、山泥傾瀉風險增加",
     "link": "https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 14:19:55",
+    "pub_date": "2026-12-28 14:15:45",
     "author": "",
-    "description": "Getty Images 印度气象官员表示，喜马拉雅山脉西部部分地区录得破纪录降雪及降雨，引发雪崩和山体滑坡（山泥倾泻），造成至少12人死亡，交通亦受到阻碍。 印控克什米尔（Indian-administered Kashmir；印控喀什米尔）部分地区近日积雪深达6至9英尺（1.8至2.7米），另有三个气象站在过去24小时录得破纪录降雨量，其中最高达126.6毫米。 根据印度气象局（India Meteorological Depart…",
-    "content": "Getty Images 印度气象官员表示，喜马拉雅山脉西部部分地区录得破纪录降雪及降雨，引发雪崩和山体滑坡（山泥倾泻），造成至少12人死亡，交通亦受到阻碍。 印控克什米尔（Indian-administered Kashmir；印控喀什米尔）部分地区近日积雪深达6至9英尺（1.8至2.7米），另有三个气象站在过去24小时录得破纪录降雨量，其中最高达126.6毫米。 根据印度气象局（India Meteorological Department）数据，今次降雪量已超过过去十年间任何一个冬季录得的总降雪量，预计降雪仍…"
+    "description": "Getty Images 印度气象官员表示，喜马拉雅山脉西部部分地区录得破纪录降雪及降雨，引发雪崩和山泥倾泻，造成至少12人死亡，交通亦受到阻碍。 印控克什米尔（Indian-administered Kashmir；印控喀什米尔）部分地区近日积雪深达6至9英尺（1.8至2.7米），另有三个气象站在过去24小时录得破纪录降雨量，其中最高达126.6毫米。 根据印度气象局（India Meteorological Department）数…",
+    "content": "Getty Images 印度气象官员表示，喜马拉雅山脉西部部分地区录得破纪录降雪及降雨，引发雪崩和山泥倾泻，造成至少12人死亡，交通亦受到阻碍。 印控克什米尔（Indian-administered Kashmir；印控喀什米尔）部分地区近日积雪深达6至9英尺（1.8至2.7米），另有三个气象站在过去24小时录得破纪录降雨量，其中最高达126.6毫米。 根据印度气象局（India Meteorological Department）数据，今次降雪量已超过过去十年间任何一个冬季录得的总降雪量，预计降雪仍将持续。 这…"
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/china/20261228/taiwan-chips-spies-smuggling-china-nvidia/dual",
@@ -583,17 +660,6 @@ const jsonData = [
     "content": "Reuters / 韩国最高法院院长遭弹劾掀学运 五千名学生游行至国会 “二、三十岁的人并非不关心政治”，参加游行的大学生说道。 约五千名韩国大学生周三（23日）走上首尔街头，抗议国会弹劾最高法院院长曹喜大。 主办方指，来自20多间大学的五千人从新村出发，游行前往国会。 执政的共同民主党指曹喜大在前总统尹锡悦戒严案中，未能维护司法权威为由提出弹劾。学生们批评弹劾威胁民主与法治。 曹喜大否认有任何不当行为，他目前已被停职，案件将由宪法法院审理。"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
-    "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-25 15:43:37",
-    "author": "",
-    "description": "AFP via Getty Images / 中国的圣诞节庆祝活动近年屡遭打压。 12月24日是许多国家庆祝平安夜的日子，但在中国，当局却提醒民众它还有一个更值得铭记的名字——长津湖战役胜利纪念日。 包括新华社、中央电视台在内的中国官方媒体纷纷在当日发文，强调76年前的同日，中国部队在韩战（朝鲜战争）战场上对美军取得了一场关键胜利。 与此同时，中国还延续了对圣诞节庆活动的打压。尽管没有全国层面的公开禁令，但多地都传出商场圣诞树被拆除、圣…",
-    "content": "AFP via Getty Images / 中国的圣诞节庆祝活动近年屡遭打压。 12月24日是许多国家庆祝平安夜的日子，但在中国，当局却提醒民众它还有一个更值得铭记的名字——长津湖战役胜利纪念日。 包括新华社、中央电视台在内的中国官方媒体纷纷在当日发文，强调76年前的同日，中国部队在韩战（朝鲜战争）战场上对美军取得了一场关键胜利。 与此同时，中国还延续了对圣诞节庆活动的打压。尽管没有全国层面的公开禁令，但多地都传出商场圣诞树被拆除、圣诞主题活动被取消的消息。 学者对BBC中文表示，在中美竞争加剧下，西方节日在部分…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -614,61 +680,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images 中国上海公布新修订的出租车规定，首次将计程车与网约车纳入同一法规规管，重点清退无证网约车，惩治平台违规派单等行为。 新规定于12月20日实施，引发社会间两极意见。受网约车竞争影响的出租车司机表示近期日收入破千元人民币，终于迎来“春天”。但有市民反映叫车相当困难，严重影响出行，也有人关注被清退的网约车司机生计。 上海交通部门公布的数据显示，新例实施后，网约车在线车辆比同期下降一成许，估计约清退逾一万辆无牌网约车，…",
     "content": "Getty Images 中国上海公布新修订的出租车规定，首次将计程车与网约车纳入同一法规规管，重点清退无证网约车，惩治平台违规派单等行为。 新规定于12月20日实施，引发社会间两极意见。受网约车竞争影响的出租车司机表示近期日收入破千元人民币，终于迎来“春天”。但有市民反映叫车相当困难，严重影响出行，也有人关注被清退的网约车司机生计。 上海交通部门公布的数据显示，新例实施后，网约车在线车辆比同期下降一成许，估计约清退逾一万辆无牌网约车，平均接驾时间增加28%。 有学者向BBC中文指出，在经济下行的大环境下，网约车行…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "The Nairobi roundabout home to 50 churches",
-    "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-25 08:09:13",
-    "author": "",
-    "description": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-    "content": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future."
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "美国接管委内瑞拉：“准殖民”、交易和被遗忘的民主",
-    "link": "https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/dual",
-    "pub_date": "2026-12-24 14:36:02",
-    "author": "",
-    "description": "TYLER PAGER, ANATOLY KURMANAEV2026年12月24日今年早些时候，委内瑞拉代理总统德尔西·罗德里格斯在米拉弗洛雷斯宫。 Todd Heisler/The New York Times When Delcy Rodríguez, the interim president of Venezuela, walked into her first meeting with President Donald Tru…",
-    "content": "TYLER PAGER, ANATOLY KURMANAEV 2026年12月24日 今年早些时候，委内瑞拉代理总统德尔西·罗德里格斯在米拉弗洛雷斯宫。 Todd Heisler/The New York Times When Delcy Rodríguez, the interim president of Venezuela, walked into her first meeting with President Donald Trump at the Lotte New York Palace earlie…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/travel/20261224/best-places-trips-vacations-2026/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "时报旅行版编辑部精选：2026年最爱旅游目的地",
-    "link": "https://cn.nytimes.com/travel/20261224/best-places-trips-vacations-2026/dual",
-    "pub_date": "2026-12-24 13:06:02",
-    "author": "",
-    "description": "《纽约时报》2026年12月24日我们夏季旅行中的风景：意大利里维埃拉的韦尔纳扎、优胜美地国家公园的半圆丘、连接奥斯陆市的水道。 “So where did you go this year?” “那你今年去了哪里？” There is perhaps no question New York Times Travel journalists hear more often than this one. Friends and coll…",
-    "content": "《纽约时报》 2026年12月24日 我们夏季旅行中的风景：意大利里维埃拉的韦尔纳扎、优胜美地国家公园的半圆丘、连接奥斯陆市的水道。 “So where did you go this year?” “那你今年去了哪里？” There is perhaps no question New York Times Travel journalists hear more often than this one. Friends and colleagues are often eager for an insider …"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261224/us-manufacturers-rare-earths-china/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "美国企业担心中国会再次切断稀土供应",
-    "link": "https://cn.nytimes.com/business/20261224/us-manufacturers-rare-earths-china/dual",
-    "pub_date": "2026-12-24 10:06:02",
-    "author": "",
-    "description": "FARAH STOCKMAN2026年12月24日中国国家博物馆展出的稀土材料。美国制造商正在落实替代来源，以应对中国可能切断稀土和磁体出口的情况。 Maxim Shemetov/Reuters American manufacturers are racing to find alternative sources of the critical minerals used in semiconductors, smartphones…",
-    "content": "FARAH STOCKMAN 2026年12月24日 中国国家博物馆展出的稀土材料。美国制造商正在落实替代来源，以应对中国可能切断稀土和磁体出口的情况。 Maxim Shemetov/Reuters American manufacturers are racing to find alternative sources of the critical minerals used in semiconductors, smartphones, missiles and electric cars. 美国制造商正加紧…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "原神风特攻队队员去世，曾出版回忆录称“被诱骗去自杀”",
-    "link": "https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/dual",
-    "pub_date": "2026-12-24 10:06:02",
-    "author": "",
-    "description": "RICHARD GOLDSTEIN2026年12月24日 Kazuo Odachi, one of the last survivors among the Japanese airmen who trained as kamikaze pilots during World War II, died on Dec. 5 in Tokyo. He was 99. 前神风特攻队飞行员大馆和夫于12月5日在东京去世，终年99岁。他是二战期间…",
-    "content": "RICHARD GOLDSTEIN 2026年12月24日 Kazuo Odachi, one of the last survivors among the Japanese airmen who trained as kamikaze pilots during World War II, died on Dec. 5 in Tokyo. He was 99. 前神风特攻队飞行员大馆和夫于12月5日在东京去世，终年99岁。他是二战期间受训加入神风特攻队的日本航空兵中最后几名幸存者之一。 The cause wa…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/simp?at_medium=RSS&at_campaign=rss",
@@ -746,17 +757,6 @@ const jsonData = [
     "author": "",
     "description": "Reuters 中国正在向数以百万计的大学学生和老师开放“国际学术资源访问通道”，允许其透过校园网络访问谷歌（Google）、维基百科（Wikipedia）等长期在中国大陆遭屏蔽的网站。 包括东南大学、南京航空航天大学在内的大学在本月发布通知，称学校正式向全校师生开放“国际学术资源访问通道”，允许学生合规访问一系列白名单上的网站。 BBC中文看到的网页截屏显示，可访问的网站包括Google搜索、Google邮箱服务Gmail、Googl…",
     "content": "Reuters 中国正在向数以百万计的大学学生和老师开放“国际学术资源访问通道”，允许其透过校园网络访问谷歌（Google）、维基百科（Wikipedia）等长期在中国大陆遭屏蔽的网站。 包括东南大学、南京航空航天大学在内的大学在本月发布通知，称学校正式向全校师生开放“国际学术资源访问通道”，允许学生合规访问一系列白名单上的网站。 BBC中文看到的网页截屏显示，可访问的网站包括Google搜索、Google邮箱服务Gmail、Google翻译和维基百科等网站。资源列表一栏则包括YouTube。 根据多所大学发布的通…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6744j0029n3o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "在人工智能時代，還能公平地評核學生嗎？",
-    "link": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-21 12:49:45",
-    "author": "",
-    "description": "BBC/Getty Images “这令人沮丧，因为他们没有付出应有的努力，却取得了那些成绩。” 与许多人一样，李奎珉（Lee Gyu Min，音译）在上个月参加韩国大学修学能力考试（Suneung）前感到焦虑。这场以严苛著称、长达九小时的大学入学考试，被视为韩国人一生中最重要的考试之一。 但今年，考试的公平性引发了额外忧虑，因为在考试前几星期，有多名学生被发现在其他考试中偷偷携带人工智能（AI；人工智慧）眼镜。 就在考试前几天，今年税…",
-    "content": "BBC/Getty Images “这令人沮丧，因为他们没有付出应有的努力，却取得了那些成绩。” 与许多人一样，李奎珉（Lee Gyu Min，音译）在上个月参加韩国大学修学能力考试（Suneung）前感到焦虑。这场以严苛著称、长达九小时的大学入学考试，被视为韩国人一生中最重要的考试之一。 但今年，考试的公平性引发了额外忧虑，因为在考试前几星期，有多名学生被发现在其他考试中偷偷携带人工智能（AI；人工智慧）眼镜。 就在考试前几天，今年税务会计师资格考试的最高分考生承认作弊，利用微型摄影机拍下试题，再将题目传送至生成…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/simp?at_medium=RSS&at_campaign=rss",
