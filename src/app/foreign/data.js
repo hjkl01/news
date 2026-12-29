@@ -1,5 +1,258 @@
 const jsonData = [
   {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "跨黨派施壓後 貝安德稱英國「不能支持」美國轟炸古巴",
+    "link": "https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 21:59:03",
+    "author": "",
+    "description": "Press Association / 安迪·伯纳姆称，英国政府尚未看到足以证明美国采取军事行动有正当理由的证据。 美国星期一（12月28日）对古巴首都哈瓦那的一座基地发动打击后，英国首相安迪·伯纳姆（Andy Burnham）表示，英国“尚未看到足以证明美国对古巴采取行动有正当理由的证据，因此不能支持有关行动”。 安迪·伯纳姆在社交媒体发文表示，政府正“致力缓和局势及推动外交”，并“与美国及合作伙伴保持联系”。 美国总统特朗普（Don…",
+    "content": "Press Association / 安迪·伯纳姆称，英国政府尚未看到足以证明美国采取军事行动有正当理由的证据。 美国星期一（12月28日）对古巴首都哈瓦那的一座基地发动打击后，英国首相安迪·伯纳姆（Andy Burnham）表示，英国“尚未看到足以证明美国对古巴采取行动有正当理由的证据，因此不能支持有关行动”。 安迪·伯纳姆在社交媒体发文表示，政府正“致力缓和局势及推动外交”，并“与美国及合作伙伴保持联系”。 美国总统特朗普（Donald Trump；川普）表示，星期一的袭击旨在摧毁古巴的“攻击性无人机及导弹”…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 21:52:30",
+    "author": "",
+    "description": "One survivor was recovered after the plane came down on Monday, authorities say.",
+    "content": "One survivor was recovered after the plane came down on Monday, authorities say."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+    "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+    "pub_date": "2026-12-29 20:28:58",
+    "author": "",
+    "description": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+    "content": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 19:22:35",
+    "author": "",
+    "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+    "content": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+    "pub_date": "2026-12-29 19:20:54",
+    "author": "",
+    "description": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+    "content": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 19:19:52",
+    "author": "",
+    "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+    "content": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwj33nj21v55o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "2026兩岸四地回顧：習特四度會晤、軍方高層整肅、重大國安判刑、九合一選舉",
+    "link": "https://www.bbc.com/zhongwen/articles/cwj33nj21v55o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 19:05:52",
+    "author": "",
+    "description": "2026年的中国大陆、台湾、香港、澳门，有哪些大事与瞬间让你印象深刻？ 这一年，中美领导人前所未有地四度会面，中国军政高层剧烈洗牌；港澳的法庭写下多个《国安法》下的关键判决；宏福苑大火过后，人们在伤痕中持续寻找公义。与此同时，也有台股创新高、港产太空人专家升空与中国动画《牛来》意外爆红的振奋时刻。",
+    "content": "2026年的中国大陆、台湾、香港、澳门，有哪些大事与瞬间让你印象深刻？ 这一年，中美领导人前所未有地四度会面，中国军政高层剧烈洗牌；港澳的法庭写下多个《国安法》下的关键判决；宏福苑大火过后，人们在伤痕中持续寻找公义。与此同时，也有台股创新高、港产太空人专家升空与中国动画《牛来》意外爆红的振奋时刻。"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+    "pub_date": "2026-12-29 18:00:00",
+    "author": "",
+    "description": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+    "content": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "In Memoriam 2026: The Musicians We Lost",
+    "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+    "pub_date": "2026-12-29 18:00:00",
+    "author": "",
+    "description": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
+    "content": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "What the first Muslim U.S. senator will mean to these American Muslims",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+    "pub_date": "2026-12-29 18:00:00",
+    "author": "",
+    "description": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate.",
+    "content": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+    "pub_date": "2026-12-29 18:00:00",
+    "author": "",
+    "description": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+    "content": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+    "pub_date": "2026-12-29 18:00:00",
+    "author": "",
+    "description": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+    "content": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+    "pub_date": "2026-12-29 17:44:54",
+    "author": "",
+    "description": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+    "content": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
+    "link": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
+    "pub_date": "2026-12-29 17:44:50",
+    "author": "",
+    "description": "Former New Orleans Saint player Steve Gleason is defying the odds of ALS, collaborating with leading musicians on a new album celebrating life and the city he loves.",
+    "content": "Former New Orleans Saint player Steve Gleason is defying the odds of ALS, collaborating with leading musicians on a new album celebrating life and the city he loves."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq9vvygp8vp9o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "中國越野跑選手因沒有充電線被褫奪100公里賽冠軍頭銜",
+    "link": "https://www.bbc.com/zhongwen/articles/cq9vvygp8vp9o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 17:09:55",
+    "author": "",
+    "description": "Chen Lin/Instagram / 陈霖今年较早前参加环绕阿尔卑斯山勃朗峰（Mont Blanc）举行的一场赛事。 一名中国越野跑选手在一场艰苦的100公里赛事中夺冠后，因随身携带的行动电源（充电宝）没有配备充电线，而被褫夺冠军头衔。 职业越野跑选手陈霖上周末在深圳举行的赛事中，以11小时19分6秒的成绩率先冲过终点，但随后被告知，由于她没有携带被列为强制装备的充电线，因此被取消比赛资格。 35岁的陈霖正对取消资格的决定提出异议，…",
+    "content": "Chen Lin/Instagram / 陈霖今年较早前参加环绕阿尔卑斯山勃朗峰（Mont Blanc）举行的一场赛事。 一名中国越野跑选手在一场艰苦的100公里赛事中夺冠后，因随身携带的行动电源（充电宝）没有配备充电线，而被褫夺冠军头衔。 职业越野跑选手陈霖上周末在深圳举行的赛事中，以11小时19分6秒的成绩率先冲过终点，但随后被告知，由于她没有携带被列为强制装备的充电线，因此被取消比赛资格。 35岁的陈霖正对取消资格的决定提出异议，称她此前已通过三次装备检查，包括起跑线上的一次，以及比赛期间的两次，均没有出现问…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "特朗普選擇有限度空襲古巴，但下一步行動仍不明朗",
+    "link": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 16:16:03",
+    "author": "",
+    "description": "Getty Images / 古巴总统米格尔·迪亚斯—卡内尔与美国总统特朗普 美国总统特朗普（Donald Trump；川普）在夜间对古巴发动空袭，再次押注军事力量，相信自己可以藉此迫使对方服从其意愿。 但目前仍不清楚特朗普究竟希望在古巴达成甚么目标；而他为这次攻击提出的理据可能比他对伊朗开战时更难说服心存疑虑的美国民众。 特朗普周一（12月28日）以国家安全为理由为空袭辩护。他声称，古巴正在研发无人机和导弹，对美国构成“全新而致命的威…",
+    "content": "Getty Images / 古巴总统米格尔·迪亚斯—卡内尔与美国总统特朗普 美国总统特朗普（Donald Trump；川普）在夜间对古巴发动空袭，再次押注军事力量，相信自己可以藉此迫使对方服从其意愿。 但目前仍不清楚特朗普究竟希望在古巴达成甚么目标；而他为这次攻击提出的理据可能比他对伊朗开战时更难说服心存疑虑的美国民众。 特朗普周一（12月28日）以国家安全为理由为空袭辩护。他声称，古巴正在研发无人机和导弹，对美国构成“全新而致命的威胁”。 特朗普在佛罗里达州海湖庄园（Mar-a-Lago, Florida）向记…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "音樂劇《漢密爾頓》中國巡演未獲批，談推翻專制成禁忌？",
+    "link": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 15:34:51",
+    "author": "",
+    "description": "Getty Images 纽约百老汇（Broadway）知名音乐剧《汉密尔顿》（Hamilton；汉弥尔顿／咸美顿）正在全球巡演，原计划明年赴中国北京、上海、香港等城市，但剧组日前宣布中国大陆演出未获批，香港档期亦被取消。当局未有告知原因。 剧组公关向BBC中文确认有关消息。制作人杰佛瑞·塞勒（Jeffrey Seller）发声明指，巡演计画中“有相当大的一部分”围绕中国场次规划，对无法成行感到“非常遗憾”。 《汉密尔顿》讲述美国革命建…",
+    "content": "Getty Images 纽约百老汇（Broadway）知名音乐剧《汉密尔顿》（Hamilton；汉弥尔顿／咸美顿）正在全球巡演，原计划明年赴中国北京、上海、香港等城市，但剧组日前宣布中国大陆演出未获批，香港档期亦被取消。当局未有告知原因。 剧组公关向BBC中文确认有关消息。制作人杰佛瑞·塞勒（Jeffrey Seller）发声明指，巡演计画中“有相当大的一部分”围绕中国场次规划，对无法成行感到“非常遗憾”。 《汉密尔顿》讲述美国革命建国史，曾获中国官方媒体形容为“我们这一代最好的音乐剧”。BBC中文向原订租出剧场…"
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+    "pub_date": "2026-12-29 14:57:28",
+    "author": "",
+    "description": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violati…",
+    "content": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "特朗普拒簽晶片管制法案：對北京示好，還是把台灣當籌碼？",
+    "link": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 13:47:49",
+    "author": "",
+    "description": "Getty Images 美国总统特朗普（Donald Trump；川普）27日在Truth Social发文，拒绝签署国会几乎全票通过的《2026年出口管制现代化法案》，却又不愿动用否决权，意图让法案自动成为法律。 这种“不签也不否决”的态度在全球金融科技圈及美国政坛引发争议。 特朗普批评这项两党罕见高度共识的立法“没有必要”、“充满敌意与侮辱性”，会严重损害美中关系，并让美国农民付出“巨大代价”。而就在几天前，特朗普还曾表示会签署这…",
+    "content": "Getty Images 美国总统特朗普（Donald Trump；川普）27日在Truth Social发文，拒绝签署国会几乎全票通过的《2026年出口管制现代化法案》，却又不愿动用否决权，意图让法案自动成为法律。 这种“不签也不否决”的态度在全球金融科技圈及美国政坛引发争议。 特朗普批评这项两党罕见高度共识的立法“没有必要”、“充满敌意与侮辱性”，会严重损害美中关系，并让美国农民付出“巨大代价”。而就在几天前，特朗普还曾表示会签署这项法案。 此外，根据美媒《华尔街日报》，白宫还在耶诞假期期间私下向部分共和党议员…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "在深圳华强北，一个中国梦和一个美国难题",
+    "link": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/dual",
+    "pub_date": "2026-12-29 13:36:04",
+    "author": "",
+    "description": "PAUL SONNE2026年12月29日深圳华强北电子市场见证了许多中国劳动者的抱负与坚韧。而在批评者眼中，这里是敏感技术贸易失控的象征。 Qilai Shen for The New York Times At a small stall in an enormous electronics market in the southern Chinese city of Shenzhen, Tina Cheng was adverti…",
+    "content": "PAUL SONNE 2026年12月29日 深圳华强北电子市场见证了许多中国劳动者的抱负与坚韧。而在批评者眼中，这里是敏感技术贸易失控的象征。 Qilai Shen for The New York Times At a small stall in an enormous electronics market in the southern Chinese city of Shenzhen, Tina Cheng was advertising products containing powerful chip…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm622zq01ljno/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
+    "link": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 13:23:31",
+    "author": "",
+    "description": "US Government via Truth Social / 分析人士：特朗普分享的古巴无人机照片“乏善可陈”。（英语影片） 特朗普政府指控古巴推行一项“先进”且危险的无人机计划，并表示这足以成为美国星期一（12月28日）凌晨发动军事打击的理由。 据美国总统特朗普（Donald Trump；川普）表示，该计划涉及空中无人机、“具威胁性”的导弹、无人船、鱼雷及其他潜水载具，可能对美军、航运路线及美国本土构成威胁。 这些武器系统的具体型…",
+    "content": "US Government via Truth Social / 分析人士：特朗普分享的古巴无人机照片“乏善可陈”。（英语影片） 特朗普政府指控古巴推行一项“先进”且危险的无人机计划，并表示这足以成为美国星期一（12月28日）凌晨发动军事打击的理由。 据美国总统特朗普（Donald Trump；川普）表示，该计划涉及空中无人机、“具威胁性”的导弹、无人船、鱼雷及其他潜水载具，可能对美军、航运路线及美国本土构成威胁。 这些武器系统的具体型号、来源及性能目前仍不清楚。 然而，一些分析人士质疑，古巴军方是否有能力对美国目…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 13:18:53",
+    "author": "",
+    "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "content": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261229/trump-taiwan-china/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "特朗普涉台言论暗示重大政策转变？",
+    "link": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/dual",
+    "pub_date": "2026-12-29 13:06:04",
+    "author": "",
+    "description": "黄安伟2026年12月29日台北的天际线。特朗普关于台湾的言论及其今年的举动与中国专制领导人习近平所推动的议程一致。 Ann Wang/Reuters President Trump has frozen a $14 billion sale of American arms to Taiwan. He has criticized the democratic island’s president. Now he has taken …",
+    "content": "黄安伟 2026年12月29日 台北的天际线。特朗普关于台湾的言论及其今年的举动与中国专制领导人习近平所推动的议程一致。 Ann Wang/Reuters President Trump has frozen a $14 billion sale of American arms to Taiwan. He has criticized the democratic island’s president. Now he has taken the most notable step yet in siding wi…"
+  },
+  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261229/us-cuba-blockade/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -11,15 +264,15 @@ const jsonData = [
     "content": "《纽约时报》 2026年12月29日 上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。 Yamil Lage/Agence France-Presse — Getty Images The U.S. military struck a naval shipyard in Havana on Monday, in the most significant American military action against Cuba since the failed Bay of Pigs invasion in …"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-29 10:58:07",
+    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 10:49:28",
     "author": "",
-    "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "content": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+    "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+    "content": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/dual",
@@ -33,6 +286,17 @@ const jsonData = [
     "content": "CLAIRE MOSES, VICTOR MATHER 2026年12月29日 周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。 Adalberto Roque/Agence France-Presse — Getty Images The United States launched military strikes on Cuba, President Trump said on Monday. The attack was a significant escalation of Washington’s …"
   },
   {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 09:41:10",
+    "author": "",
+    "description": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+    "content": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+  },
+  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -42,6 +306,17 @@ const jsonData = [
     "author": "",
     "description": "黄瑞黎2026年12月29日周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。 Danial Hakim/Associated Press Prosecutors in Singapore filed criminal charges on Monday against Megaspeed, the company at the center of a global scandal involving Nvidia,…",
     "content": "黄瑞黎 2026年12月29日 周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。 Danial Hakim/Associated Press Prosecutors in Singapore filed criminal charges on Monday against Megaspeed, the company at the center of a global scandal involving Nvidia, its chief executive Jensen Huang and …"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+    "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 09:01:47",
+    "author": "",
+    "description": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+    "content": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/dual",
@@ -99,81 +374,37 @@ const jsonData = [
     "content": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-    "pub_date": "2026-12-29 07:12:47",
+    "title": "Putin admits Russian cruise missile entered Finnish airspace",
+    "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 04:03:17",
     "author": "",
-    "description": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bri…",
-    "content": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government."
+    "description": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+    "content": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "Cuba vows defiance after U.S. military strikes",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-    "pub_date": "2026-12-29 05:59:07",
+    "title": "How we got here: 7 moments that explain US-Cuba relations",
+    "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 03:52:02",
     "author": "",
-    "description": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
-    "content": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires."
+    "description": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+    "content": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
-    "feed_name": "NPR News",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
     "category": "国外",
-    "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
-    "pub_date": "2026-12-29 05:56:21",
+    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-29 03:00:14",
     "author": "",
-    "description": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
-    "content": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-    "pub_date": "2026-12-29 03:34:09",
-    "author": "",
-    "description": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
-    "content": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-    "pub_date": "2026-12-29 03:30:58",
-    "author": "",
-    "description": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
-    "content": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-    "pub_date": "2026-12-29 00:42:44",
-    "author": "",
-    "description": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
-    "content": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-    "pub_date": "2026-12-28 23:00:24",
-    "author": "",
-    "description": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-    "content": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight."
+    "description": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+    "content": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
@@ -187,6 +418,17 @@ const jsonData = [
     "content": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared."
   },
   {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
+    "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-28 22:43:16",
+    "author": "",
+    "description": "AFP via Getty Images / 美国证实对古巴采取军事行动后，首都哈瓦那一座古巴海军基地内的仓库冒出滚滚浓烟。 美国总统特朗普（Donald Trump；川普）称，美军已按照其指示，对古巴策动攻击。 特朗普于美东时间星期一（12月28日）凌晨在“真相社交”（TRUTH Social）发文称：“美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的攻击性无人机及导弹计划。”特朗普声称行动“彻底成功”，而如今哈瓦那…",
+    "content": "AFP via Getty Images / 美国证实对古巴采取军事行动后，首都哈瓦那一座古巴海军基地内的仓库冒出滚滚浓烟。 美国总统特朗普（Donald Trump；川普）称，美军已按照其指示，对古巴策动攻击。 特朗普于美东时间星期一（12月28日）凌晨在“真相社交”（TRUTH Social）发文称：“美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的攻击性无人机及导弹计划。”特朗普声称行动“彻底成功”，而如今哈瓦那已准备好与华府对话。 古共中央委员会第一书记，古巴总统米格尔·迪亚斯—卡内尔（M…"
+  },
+  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -198,59 +440,15 @@ const jsonData = [
     "content": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-    "feed_name": "NPR News",
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-    "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-    "pub_date": "2026-12-28 20:24:34",
+    "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+    "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-28 16:43:50",
     "author": "",
-    "description": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-    "content": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-    "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 20:07:00",
-    "author": "",
-    "description": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-    "content": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-    "pub_date": "2026-12-28 19:48:20",
-    "author": "",
-    "description": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
-    "content": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Remembering the actors, writers and artists we lost in 2026",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
-    "pub_date": "2026-12-28 19:00:00",
-    "author": "",
-    "description": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
-    "content": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-    "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 17:35:35",
-    "author": "",
-    "description": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-    "content": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat."
+    "description": "Vernon Yuen/Nexpher Images via Getty Images 自2026年年末，香港多个机构接连出现个人资料外泄事故，涉及数十间公私营机构、数百万的个人资料遭到外泄。 资料显示，接获通报的外泄事故较去年同期增加逾五成，有接近一半涉及黑客入侵。 专家向BBC中文分析，自人工智能代理（AI Agent，又称AI智能体）于今年开始盛行后，使用者只需要下达简单指令，便可自动执行网络攻击的工作，使成本急剧降低。 有专家警…",
+    "content": "Vernon Yuen/Nexpher Images via Getty Images 自2026年年末，香港多个机构接连出现个人资料外泄事故，涉及数十间公私营机构、数百万的个人资料遭到外泄。 资料显示，接获通报的外泄事故较去年同期增加逾五成，有接近一半涉及黑客入侵。 专家向BBC中文分析，自人工智能代理（AI Agent，又称AI智能体）于今年开始盛行后，使用者只需要下达简单指令，便可自动执行网络攻击的工作，使成本急剧降低。 有专家警告，目前的资料外泄浪潮只属第一波攻击，未来或会出现针对金融机构的第二波攻势。除了…"
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261228/heres-the-latest/dual",
@@ -264,17 +462,6 @@ const jsonData = [
     "content": "JAMES C. MCKINLEY JR. 2026年12月28日 本月早些时候，古巴和美国国旗在哈瓦那的美国大使馆附近飘扬。 Norlys Perez/Reuters President Trump said on Monday that the United States had launched a military strike on Cuba, a dramatic escalation of his administration’s campaign to topple the Communist go…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 16:29:23",
-    "author": "",
-    "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-    "content": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -284,17 +471,6 @@ const jsonData = [
     "author": "",
     "description": "Jukupop/Rebecca Collins / 丽贝卡·柯林斯（右）花了约 600 英镑，致力于“搜罗”一些最稀有、独特的软软玩具（squishies）。 去年夏天，当丽贝卡·柯林斯（Rebecca Collins）五岁的女儿艾拉（Ella）首次提起软胶玩具（Squishies，又称“捏捏乐”，即按压后慢回弹的柔软纾压玩具）时，她完全不明白这些玩具有甚么值得大惊小怪。 但几个月后，柯林斯却发现自己要在半夜设定闹钟，查看美国亚马逊（A…",
     "content": "Jukupop/Rebecca Collins / 丽贝卡·柯林斯（右）花了约 600 英镑，致力于“搜罗”一些最稀有、独特的软软玩具（squishies）。 去年夏天，当丽贝卡·柯林斯（Rebecca Collins）五岁的女儿艾拉（Ella）首次提起软胶玩具（Squishies，又称“捏捏乐”，即按压后慢回弹的柔软纾压玩具）时，她完全不明白这些玩具有甚么值得大惊小怪。 但几个月后，柯林斯却发现自己要在半夜设定闹钟，查看美国亚马逊（Amazon）网站上最抢手的款式是否补货。 到了圣诞节前夕，她用自己的话说，已经“…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "特朗普：美國對古巴發動攻擊",
-    "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 15:24:34",
-    "author": "",
-    "description": "BBC 美国总统特朗普（Donald Trump；川普）称，美军已按照其指示，对古巴策动攻击。 特朗普在“真相社交”（TRUTH Social）发文称：“美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的攻击性无人机及导弹计划。” BBC中文将尽快更新此最新消息。",
-    "content": "BBC 美国总统特朗普（Donald Trump；川普）称，美军已按照其指示，对古巴策动攻击。 特朗普在“真相社交”（TRUTH Social）发文称：“美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的攻击性无人机及导弹计划。” BBC中文将尽快更新此最新消息。"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
@@ -319,17 +495,6 @@ const jsonData = [
     "content": "ADAM SATARIANO, SELAM GEBREKIDAN, ANA SWANSON 2026年12月28日 For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. 30年来，英伟达与超微电脑在硅谷并肩发展壮大。 Jensen Huang founded Nvidia in April 1993. Charles Liang started Super Micro that year in a garage …"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "喜馬拉雅山區降雪及降雨量創新高 雪崩、山泥傾瀉風險增加",
-    "link": "https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 14:15:45",
-    "author": "",
-    "description": "Getty Images 印度气象官员表示，喜马拉雅山脉西部部分地区录得破纪录降雪及降雨，引发雪崩和山泥倾泻，造成至少12人死亡，交通亦受到阻碍。 印控克什米尔（Indian-administered Kashmir；印控喀什米尔）部分地区近日积雪深达6至9英尺（1.8至2.7米），另有三个气象站在过去24小时录得破纪录降雨量，其中最高达126.6毫米。 根据印度气象局（India Meteorological Department）数…",
-    "content": "Getty Images 印度气象官员表示，喜马拉雅山脉西部部分地区录得破纪录降雪及降雨，引发雪崩和山泥倾泻，造成至少12人死亡，交通亦受到阻碍。 印控克什米尔（Indian-administered Kashmir；印控喀什米尔）部分地区近日积雪深达6至9英尺（1.8至2.7米），另有三个气象站在过去24小时录得破纪录降雨量，其中最高达126.6毫米。 根据印度气象局（India Meteorological Department）数据，今次降雪量已超过过去十年间任何一个冬季录得的总降雪量，预计降雪仍将持续。 这…"
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/china/20261228/taiwan-chips-spies-smuggling-china-nvidia/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -339,28 +504,6 @@ const jsonData = [
     "author": "",
     "description": "储百亮2026年12月28日台积电位于台湾西北部新竹的办公楼。这家全球芯片巨头制造由英伟达和其他科技公司设计的先进半导体。 Lam Yik Fei for The New York Times America designs cutting-edge chips that keep it ahead of China in the artificial intelligence race, but it doesn’t make man…",
     "content": "储百亮 2026年12月28日 台积电位于台湾西北部新竹的办公楼。这家全球芯片巨头制造由英伟达和其他科技公司设计的先进半导体。 Lam Yik Fei for The New York Times America designs cutting-edge chips that keep it ahead of China in the artificial intelligence race, but it doesn’t make many of them. For that, it relies on Taiw…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
-    "link": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 12:43:25",
-    "author": "",
-    "description": "AFP via Getty Images / 超速国际（Megaspeed）在新加坡本是家寂寂无名的公司。 新加坡已对科技公司超速国际（Megaspeed）提出刑事起诉。该公司正处于 Nvidia（辉达／英伟达） 丑闻持续发酵的风暴中心。 Megaspeed 原本是一家总部设于新加坡、鲜为人知的公司，直到今年10月，Nvidia 行政总裁黄仁勋（Jensen Huang）被揭发曾与 Megaspeed 一名前高层有婚外情，而该名前高层被…",
-    "content": "AFP via Getty Images / 超速国际（Megaspeed）在新加坡本是家寂寂无名的公司。 新加坡已对科技公司超速国际（Megaspeed）提出刑事起诉。该公司正处于 Nvidia（辉达／英伟达） 丑闻持续发酵的风暴中心。 Megaspeed 原本是一家总部设于新加坡、鲜为人知的公司，直到今年10月，Nvidia 行政总裁黄仁勋（Jensen Huang）被揭发曾与 Megaspeed 一名前高层有婚外情，而该名前高层被怀疑是中国政府的间谍。 星期一（12月28日），Megaspeed 被控两项违反…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 11:37:58",
-    "author": "",
-    "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-    "content": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
@@ -385,28 +528,6 @@ const jsonData = [
     "content": "MAGGIE HABERMAN, ANA SWANSON, MICHAEL GOLD 2026年12月28日 Eric Lee for The New York Times President Trump said on Sunday that he would not sign a bipartisan bill aimed at tightening controls around the sale of advanced A.I. chips to China and other countries. But…"
   },
   {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/culture/20261228/hamilton-china-miranda-seller/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "音乐剧《汉密尔顿》中国巡演未获批",
-    "link": "https://cn.nytimes.com/culture/20261228/hamilton-china-miranda-seller/dual",
-    "pub_date": "2026-12-28 11:06:02",
-    "author": "",
-    "description": "MICHAEL PAULSON2026年12月28日原计划在中国多地巡演的音乐剧《汉密尔顿》目前正在韩国釜山上演。 Justine Matthew The musical “Hamilton,” a Broadway juggernaut about America’s revolutionary founding, has been staged in Abu Dhabi and Auckland, Calgary and Cardi…",
-    "content": "MICHAEL PAULSON 2026年12月28日 原计划在中国多地巡演的音乐剧《汉密尔顿》目前正在韩国釜山上演。 Justine Matthew The musical “Hamilton,” a Broadway juggernaut about America’s revolutionary founding, has been staged in Abu Dhabi and Auckland, Calgary and Cardiff, Singapore and Sydney. 音乐剧《汉密尔顿》(Ha…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯",
-    "link": "https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 10:59:53",
-    "author": "",
-    "description": "Reuters 乌克兰总统泽连斯基（Volodymyr Zelensky）表示，乌克兰首次完全使用国产巡航导弹及弹道导弹，对俄罗斯境内目标发动打击。 他补充说，这次“重要”行动的目标，是位于俄罗斯布良斯克州（Bryansk）卡拉齐夫（Karachev）的Elektrodetal工厂。该厂为俄罗斯导弹供应电子零件，距离乌克兰边境约75英里（120公里）。 俄乌双方首轮短暂停火于周五结束后，战斗随即恢复。双方此前同意进行三轮短暂停火。周日，…",
-    "content": "Reuters 乌克兰总统泽连斯基（Volodymyr Zelensky）表示，乌克兰首次完全使用国产巡航导弹及弹道导弹，对俄罗斯境内目标发动打击。 他补充说，这次“重要”行动的目标，是位于俄罗斯布良斯克州（Bryansk）卡拉齐夫（Karachev）的Elektrodetal工厂。该厂为俄罗斯导弹供应电子零件，距离乌克兰边境约75英里（120公里）。 俄乌双方首轮短暂停火于周五结束后，战斗随即恢复。双方此前同意进行三轮短暂停火。周日，乌克兰各地再传出造成死亡的袭击事件。 泽连斯基警告，俄罗斯可能在除夕前发动“大规…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cvj665w798g7o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -414,8 +535,8 @@ const jsonData = [
     "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-28 10:55:28",
     "author": "",
-    "description": "Reuters 美国总统唐纳德·特朗普（Donald Trump；川普）表示，他不会签署一项将进一步收紧（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，称这项法案“没有必要”，并认为它将对美中关系造成“严重损害”。 他补充说，他将允许这项法案在没有他签署的情况下继续推进。 特朗普星期日（12月27日）的声明推翻了他本星期较早前的立场。当时他表示，将签署国会在12月通过的这项法案。 《出口管…",
-    "content": "Reuters 美国总统唐纳德·特朗普（Donald Trump；川普）表示，他不会签署一项将进一步收紧（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，称这项法案“没有必要”，并认为它将对美中关系造成“严重损害”。 他补充说，他将允许这项法案在没有他签署的情况下继续推进。 特朗普星期日（12月27日）的声明推翻了他本星期较早前的立场。当时他表示，将签署国会在12月通过的这项法案。 《出口管制现代化法案》（Export Controls Modernization Ac…"
+    "description": "Reuters 美国总统唐纳德·特朗普（Donald Trump；川普）表示，他不会签署一项将进一步收紧人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，称这项法案“没有必要”，并认为它将对美中关系造成“严重损害”。 他补充说，他将允许这项法案在没有他签署的情况下继续推进。 特朗普星期日（12月27日）的声明推翻了他本星期较早前的立场。当时他表示，将签署国会在12月通过的这项法案。 …",
+    "content": "Reuters 美国总统唐纳德·特朗普（Donald Trump；川普）表示，他不会签署一项将进一步收紧人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，称这项法案“没有必要”，并认为它将对美中关系造成“严重损害”。 他补充说，他将允许这项法案在没有他签署的情况下继续推进。 特朗普星期日（12月27日）的声明推翻了他本星期较早前的立场。当时他表示，将签署国会在12月通过的这项法案。 《出口管制现代化法案》（Export Controls Modernizatio…"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
@@ -427,17 +548,6 @@ const jsonData = [
     "author": "",
     "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
     "content": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261228/chip-crackdown-congress-china/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "美国加强芯片管制预计将扩大对华AI领先优势",
-    "link": "https://cn.nytimes.com/usa/20261228/chip-crackdown-congress-china/dual",
-    "pub_date": "2026-12-28 09:06:02",
-    "author": "",
-    "description": "JULIAN E. BARNES, DUSTIN VOLZ2026年12月28日7月，在上海举行的世界人工智能大会上，人们参观中国人工智能领军企业之一阿里巴巴的展台。 Go Nakamura/Reuters The overwhelming support in Congress for tougher export controls on artificial intelligence tools is likely to exten…",
-    "content": "JULIAN E. BARNES, DUSTIN VOLZ 2026年12月28日 7月，在上海举行的世界人工智能大会上，人们参观中国人工智能领军企业之一阿里巴巴的展台。 Go Nakamura/Reuters The overwhelming support in Congress for tougher export controls on artificial intelligence tools is likely to extend America’s lead over China by more th…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/simp?at_medium=RSS&at_campaign=rss",
@@ -460,28 +570,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images 2026年，中国在内政与外交上经历多重变化。 国内，国家主席习近平持续推进反腐运动，整肃深入军队及地方高层；经济方面，中国出口和高技术产业保持韧性，房地产和内需疲弱、青年就业压力仍然突出。 外交上，习近平与美国总统特朗普（Donald Trump；川普）四度会晤，中美关系在缓和与竞争之间拉锯，在关税、芯片及台湾等问题上仍存在分歧。 2026年是“十五五”规划开局之年，北京加快推动科技自主及产业升级，寻找新的经济…",
     "content": "Getty Images 2026年，中国在内政与外交上经历多重变化。 国内，国家主席习近平持续推进反腐运动，整肃深入军队及地方高层；经济方面，中国出口和高技术产业保持韧性，房地产和内需疲弱、青年就业压力仍然突出。 外交上，习近平与美国总统特朗普（Donald Trump；川普）四度会晤，中美关系在缓和与竞争之间拉锯，在关税、芯片及台湾等问题上仍存在分歧。 2026年是“十五五”规划开局之年，北京加快推动科技自主及产业升级，寻找新的经济增长动力。 这一年，前总理朱镕基逝世、尼泊尔-西藏发生严重泥石流，以及北京“中国…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
-    "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 08:24:43",
-    "author": "",
-    "description": "Vernon Yuen/Nexpher Images via Getty Images 自2026年年末，香港多个机构接连出现个人资料外泄事故，涉及数十间公私营机构、数百万的个人资料遭到外泄。 资料显示，接获通报的外泄事故较去年同期增加逾五成，有接近一半涉及黑客入侵。 专家向BBC中文分析，自人工智能代理（AI Agent，又称AI智能体）于今年开始盛行后，使用者只需要下达简单指令，便可自动执行网络攻击的工作，使成本急剧降低。 有专家警…",
-    "content": "Vernon Yuen/Nexpher Images via Getty Images 自2026年年末，香港多个机构接连出现个人资料外泄事故，涉及数十间公私营机构、数百万的个人资料遭到外泄。 资料显示，接获通报的外泄事故较去年同期增加逾五成，有接近一半涉及黑客入侵。 专家向BBC中文分析，自人工智能代理（AI Agent，又称AI智能体）于今年开始盛行后，使用者只需要下达简单指令，便可自动执行网络攻击的工作，使成本急剧降低。 有专家警告，目前的资料外泄浪潮只属第一波攻击，未来或会出现针对金融机构的第二波攻势。除了…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-28 07:05:52",
-    "author": "",
-    "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-    "content": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
@@ -528,17 +616,6 @@ const jsonData = [
     "content": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-27 20:01:12",
-    "author": "",
-    "description": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-    "content": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -570,17 +647,6 @@ const jsonData = [
     "author": "",
     "description": "iStock / Getty Images Plus 我沿着日本九州南部别府市铁轮地区（Kannawa）一条以石头铺成的小路前行，蒸气从石缝间缓缓升起，仿佛大地正在悄悄呼吸。路旁的公共浴场传来肥皂的气味和人们的笑声。不远处，一只黑白猫懒洋洋地躺在一块地面上，享受从地底传来的暖意。 我正前往双叶庄——一间以“贷间”形式经营的传统旅馆。旅客可以在这里租住简单的房间，体验日本延续数百年的温泉疗养习俗“汤治”。 “是第二次来了吧？那你应该知道怎…",
     "content": "iStock / Getty Images Plus 我沿着日本九州南部别府市铁轮地区（Kannawa）一条以石头铺成的小路前行，蒸气从石缝间缓缓升起，仿佛大地正在悄悄呼吸。路旁的公共浴场传来肥皂的气味和人们的笑声。不远处，一只黑白猫懒洋洋地躺在一块地面上，享受从地底传来的暖意。 我正前往双叶庄——一间以“贷间”形式经营的传统旅馆。旅客可以在这里租住简单的房间，体验日本延续数百年的温泉疗养习俗“汤治”。 “是第二次来了吧？那你应该知道怎样使用地狱蒸厨房了。”82岁的双叶庄老板娘伊东麻子（伊东アサ子）一边说，一边带我…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwj33034r0epo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
-    "link": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-27 11:19:38",
-    "author": "",
-    "description": "BBC / BBC记者尝试烹调传统韩国料理（英文影片） 当李有利（Lee Yu-ree，音译）从姨母手中接过一家经营了43年、主打传统韩式定食的餐厅时，她欣然迎接挑战，希望延续家族的传统。 此前，她曾成功经营一家印度餐厅，因此对自己充满信心。然而，没过多久，她便开始后悔这个决定。 “所有人都劝我不要做韩国料理。”她在位于首尔市中心的“银盛韩定食”（Eunseong Hanjeongsik）接受BBC采访时说。餐厅内挂满画作和签名，还摆放…",
-    "content": "BBC / BBC记者尝试烹调传统韩国料理（英文影片） 当李有利（Lee Yu-ree，音译）从姨母手中接过一家经营了43年、主打传统韩式定食的餐厅时，她欣然迎接挑战，希望延续家族的传统。 此前，她曾成功经营一家印度餐厅，因此对自己充满信心。然而，没过多久，她便开始后悔这个决定。 “所有人都劝我不要做韩国料理。”她在位于首尔市中心的“银盛韩定食”（Eunseong Hanjeongsik）接受BBC采访时说。餐厅内挂满画作和签名，还摆放着一个乌龟标本。 “如果当时就知道现在的情况，我根本不会接手。” 她说，问题接踵…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cj5yygng5021o/simp?at_medium=RSS&at_campaign=rss",
@@ -619,7 +685,7 @@ const jsonData = [
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
+    "title": "從企鵝到昆蟲：認識2026年前不為人知的物種",
     "link": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-26 13:21:50",
     "author": "",
@@ -627,21 +693,10 @@ const jsonData = [
     "content": "Fernando Faciole/National Geographic / 宝拉·诺加莱斯－阿斯库兰兹（Paola Nogales-Ascarrunz）领导了一项研究，确认 Tigrino 为一种独立的虎猫物种。 一只家养小猫愈来愈顽皮，令主人一家难以招架，决定将牠送到野生动物庇护中心。 这只小猫的体型与一般家猫无异。当初一家人在玻利维亚的森林发现牠时，还以为牠只是一只迷路的小猫，于是替牠取名为蒂格里诺（Tigrino）。后来，他们怀疑牠其实是一只野生猫科动物。 但他们万万没想到，差不多十年后，这只曾经的家庭宠物…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-    "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-26 10:46:24",
-    "author": "",
-    "description": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-    "content": "Here are some of the memes, personalities and moments that defined the Indian internet this year."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
+    "title": "遊客談「海參崴是中國領土」遭俄罰款：一座城市的歷史與現實",
     "link": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-25 18:08:52",
     "author": "",
@@ -713,17 +768,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images 在中国城市街头，穿梭车流、争分夺秒送餐的外卖骑手随处可见。这支庞大的送餐队伍中，近月出现了一批身份特殊的人：政府官员。 在山东、河南、浙江、江苏等多个省份，政府部门安排地区街道干部、市场监管人员，换上外卖平台制服，以普通骑手的身份亲自接单、取餐和送餐。有人力资源和社会保障部门的副局长甚至身先士卒做示范。 这些官员被形容为“卧底”，他们的任务不是单纯送餐，而是代表政府了解民情。 《人民日报》近日一篇社评披露出这一…",
     "content": "Getty Images 在中国城市街头，穿梭车流、争分夺秒送餐的外卖骑手随处可见。这支庞大的送餐队伍中，近月出现了一批身份特殊的人：政府官员。 在山东、河南、浙江、江苏等多个省份，政府部门安排地区街道干部、市场监管人员，换上外卖平台制服，以普通骑手的身份亲自接单、取餐和送餐。有人力资源和社会保障部门的副局长甚至身先士卒做示范。 这些官员被形容为“卧底”，他们的任务不是单纯送餐，而是代表政府了解民情。 《人民日报》近日一篇社评披露出这一现象，并将这类活动称为“体验式调研”，目的是“切身感受群众尚未说出口的一些痛点”…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cme33wpz2v4no/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "新疆 MERS 三病例的未解疑團",
-    "link": "https://www.bbc.com/zhongwen/articles/cme33wpz2v4no/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-23 13:37:04",
-    "author": "",
-    "description": "Getty Images / 新疆三例 MERS 病例目前仍不清楚其感染源头。 科学家警告，查明中国三宗中东呼吸综合徵（MERS）病例的感染源头是当务之急。这三宗由呼吸道病毒引起的病例中，有一人死亡。 中国上星期五（12月17日）向联合国世界卫生组织（WHO）通报了新疆这三宗经实验室确诊的感染病例，是中国十多年来首次出现这种病毒的感染病例。 然而，感染源头至今仍然不明。三名感染者之间似乎没有任何关联，无论是密切接触、旅行，还是接触通常带…",
-    "content": "Getty Images / 新疆三例 MERS 病例目前仍不清楚其感染源头。 科学家警告，查明中国三宗中东呼吸综合徵（MERS）病例的感染源头是当务之急。这三宗由呼吸道病毒引起的病例中，有一人死亡。 中国上星期五（12月17日）向联合国世界卫生组织（WHO）通报了新疆这三宗经实验室确诊的感染病例，是中国十多年来首次出现这种病毒的感染病例。 然而，感染源头至今仍然不明。三名感染者之间似乎没有任何关联，无论是密切接触、旅行，还是接触通常带有这种病毒的骆驼，都未发现共同之处。 世卫组织表示，将根据中国正在进行的调查结果…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/simp?at_medium=RSS&at_campaign=rss",
@@ -801,28 +845,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images 美国总统特朗普（Donald Trump，川普）与中国国家主席习近平在迈阿密举行的二十国集团（G20）峰会期间再次会面。从特朗普公开表达对习近平的尊重，到两人举行私人晚宴，双方在峰会期间展现友好姿态。 不过，观点普遍认为， 这次会面没有实现重大突破，双边关系的不确定性仍高。 受访学者对BBC中文指出，这次会面反映双方有意愿保持沟通，但两国之间的结构性竞争并未因此化解。特朗普虽然希望稳定对华关系，但其个人外交能否…",
     "content": "Getty Images 美国总统特朗普（Donald Trump，川普）与中国国家主席习近平在迈阿密举行的二十国集团（G20）峰会期间再次会面。从特朗普公开表达对习近平的尊重，到两人举行私人晚宴，双方在峰会期间展现友好姿态。 不过，观点普遍认为， 这次会面没有实现重大突破，双边关系的不确定性仍高。 受访学者对BBC中文指出，这次会面反映双方有意愿保持沟通，但两国之间的结构性竞争并未因此化解。特朗普虽然希望稳定对华关系，但其个人外交能否转化为具体的政策，仍存在疑问。 这是特朗普与习近平今年第四次见面，当前正值两国就…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "Nvidia醜聞會否讓競爭對手得利？",
-    "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-16 08:16:16",
-    "author": "",
-    "description": "Getty Images / Nvidia行政总裁黄仁勋因丑闻被美国国会传召，接受议员质询。 在 Nvidia（辉达／英伟达）领导层卷入的丑闻风波背后，这家公司在用于训练和运行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市场上，仍然占据主导地位。 研究公司 Yole Group 的半导体分析师雨果·安托万（Hugo Antoine）指出，由黄仁勋（Jensen Huang）共同创办并领导的 …",
-    "content": "Getty Images / Nvidia行政总裁黄仁勋因丑闻被美国国会传召，接受议员质询。 在 Nvidia（辉达／英伟达）领导层卷入的丑闻风波背后，这家公司在用于训练和运行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市场上，仍然占据主导地位。 研究公司 Yole Group 的半导体分析师雨果·安托万（Hugo Antoine）指出，由黄仁勋（Jensen Huang）共同创办并领导的 Nvidia，占据人工智能芯片市场超过76%的份额。 初创企业和竞争对手都渴望从…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓",
-    "link": "https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-15 23:02:48",
-    "author": "",
-    "description": "Getty Images / G20峰会：特朗普习近平今年第四次会面 普京遭多国领袖施压 G20峰会在美国佛罗里达州拉开帷幕。美国总统特朗普与中国国家主席习近平在多个场合并肩站立。这是他们一年来的第四次会见。 与此同时，G20领袖与俄罗斯总统普京展开了交锋。普京应特朗普之邀，透过视讯连线向G20峰会发表演说。 普京声称，俄罗斯对乌克兰发动的战争“并非入侵”，他抨击欧洲国家对俄实施制裁。他的言论随即遭到欧洲及其他G20领袖的驳斥。英国首相…",
-    "content": "Getty Images / G20峰会：特朗普习近平今年第四次会面 普京遭多国领袖施压 G20峰会在美国佛罗里达州拉开帷幕。美国总统特朗普与中国国家主席习近平在多个场合并肩站立。这是他们一年来的第四次会见。 与此同时，G20领袖与俄罗斯总统普京展开了交锋。普京应特朗普之邀，透过视讯连线向G20峰会发表演说。 普京声称，俄罗斯对乌克兰发动的战争“并非入侵”，他抨击欧洲国家对俄实施制裁。他的言论随即遭到欧洲及其他G20领袖的驳斥。英国首相安迪·伯纳姆称，俄罗斯对乌克兰进行了“非法入侵”，并强调：“现在只有一个人能终结…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/simp?at_medium=RSS&at_campaign=rss",
