@@ -1,25 +1,421 @@
 const jsonData = [
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Google says cutting-edge AI code stolen in Christmas hack",
-    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 11:05:57",
+    "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 21:27:36",
     "author": "",
-    "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-    "content": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+    "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+    "content": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 21:14:06",
+    "author": "",
+    "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+    "content": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 21:03:45",
+    "author": "",
+    "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+    "content": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "A Ukrainian's double life as a stage director and air defence volunteer",
+    "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 21:02:34",
+    "author": "",
+    "description": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+    "content": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+    "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+    "pub_date": "2026-12-30 20:46:19",
+    "author": "",
+    "description": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+    "content": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "pub_date": "2026-12-30 20:19:32",
+    "author": "",
+    "description": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+    "content": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+    "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
     "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 10:28:36",
+    "pub_date": "2026-12-30 20:01:59",
     "author": "",
-    "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-    "content": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
+    "description": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+    "content": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "In 2026, filmmaking turned to the artifice of storytelling",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+    "pub_date": "2026-12-30 20:00:00",
+    "author": "",
+    "description": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all.",
+    "content": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 19:56:25",
+    "author": "",
+    "description": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+    "content": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Corsican crime figure shot dead in French Riviera",
+    "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 19:50:23",
+    "author": "",
+    "description": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+    "content": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "What reasons are US leaders giving for Cuba strikes?",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 19:43:44",
+    "author": "",
+    "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "content": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Resident investigated after eight killed in German building collapse",
+    "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 19:30:30",
+    "author": "",
+    "description": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+    "content": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 18:47:35",
+    "author": "",
+    "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "content": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Five moments that defined the U.S.-Cuba relationship",
+    "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+    "pub_date": "2026-12-30 18:45:00",
+    "author": "",
+    "description": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+    "content": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+    "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 18:28:38",
+    "author": "",
+    "description": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+    "content": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+    "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+    "pub_date": "2026-12-30 18:00:00",
+    "author": "",
+    "description": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
+    "content": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+    "pub_date": "2026-12-30 18:00:00",
+    "author": "",
+    "description": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
+    "content": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "How the social safety net has shrunk under Trump",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+    "pub_date": "2026-12-30 18:00:00",
+    "author": "",
+    "description": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+    "content": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+    "pub_date": "2026-12-30 18:00:00",
+    "author": "",
+    "description": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
+    "content": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+    "pub_date": "2026-12-30 18:00:00",
+    "author": "",
+    "description": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
+    "content": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
+    "pub_date": "2026-12-30 17:43:23",
+    "author": "",
+    "description": "Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives.",
+    "content": "Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cw077z4n8kgvo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "特朗普下令空襲古巴：古巴民眾如何看待美國的軍事行動？",
+    "link": "https://www.bbc.com/zhongwen/articles/cw077z4n8kgvo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 17:42:54",
+    "author": "",
+    "description": "Reuters / 特朗普下令空袭古巴：古巴民众如何看待美国的军事行动？ 美国周一（28日）对古巴发动空袭，最新卫星影像显示，首都哈瓦那港内的造船厂受损。 美国总统特朗普称，古巴对美国构成“直接威胁”，指军事行动旨在摧毁无人机及其他武器，但古巴政府否认拥有用于攻击美国的进攻性武器，并谴责美国的军事行动。 空袭引发不同反应。有哈瓦那居民担心局势进一步升级，也有民众表示不会屈服。在美国迈阿密，部分古巴流亡人士希望美国的行动能促成古巴政治变革…",
+    "content": "Reuters / 特朗普下令空袭古巴：古巴民众如何看待美国的军事行动？ 美国周一（28日）对古巴发动空袭，最新卫星影像显示，首都哈瓦那港内的造船厂受损。 美国总统特朗普称，古巴对美国构成“直接威胁”，指军事行动旨在摧毁无人机及其他武器，但古巴政府否认拥有用于攻击美国的进攻性武器，并谴责美国的军事行动。 空袭引发不同反应。有哈瓦那居民担心局势进一步升级，也有民众表示不会屈服。在美国迈阿密，部分古巴流亡人士希望美国的行动能促成古巴政治变革。"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "「極度失望」還是「充滿期待」：美國民眾如何看待轟炸古巴？",
+    "link": "https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 17:40:54",
+    "author": "",
+    "description": "BBC / BBC记者在迈阿密小哈瓦那区现场，直击古巴人庆祝的情况。（英语影片） 美国总统唐纳德·特朗普（Donald Trump；川普）对位于加勒比海、与美国南方相邻的古巴发动军事打击，引发美国民众不同看法。 一些人欢迎周一（12月28日）早晨的军事行动，另一些人则担心美国再次卷入冲突，并质疑总统发动攻击的理由。 BBC访问了来自美国各地的多名民众，了解他们对这次行动的看法。以下是他们的说法。 BBC 吉姆·沙利文（Jim Sulli…",
+    "content": "BBC / BBC记者在迈阿密小哈瓦那区现场，直击古巴人庆祝的情况。（英语影片） 美国总统唐纳德·特朗普（Donald Trump；川普）对位于加勒比海、与美国南方相邻的古巴发动军事打击，引发美国民众不同看法。 一些人欢迎周一（12月28日）早晨的军事行动，另一些人则担心美国再次卷入冲突，并质疑总统发动攻击的理由。 BBC访问了来自美国各地的多名民众，了解他们对这次行动的看法。以下是他们的说法。 BBC 吉姆·沙利文（Jim Sullivan），55岁，印第安纳州 这名共和党支持者对特朗普今年稍早联手以色列攻击伊朗…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "譚秦東去世：八年前因質疑鴻茅藥酒遭跨省拘捕，舊案再引中國網民悼念與反思",
+    "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 17:24:05",
+    "author": "",
+    "description": "Hu Dingfeng / 取保候审走出看守所后，谭秦东说自己一度被吓得快要小便失禁。此事再次引发了对滥用警权的争议。 中国广东医生谭秦东于周一（12月28日）去世，享年47岁。他曾因公开质疑中国知名的“鸿茅药酒”而遭到警方跨省抓捕，该事件在当年备受瞩目。 其妻子刘璇于微博上发文，指谭秦东于本月上旬因心衰引发全身多个器官衰竭，周一凌晨心脏骤停、经医院抢救八小时后终告不治。 谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入鸿茅药…",
+    "content": "Hu Dingfeng / 取保候审走出看守所后，谭秦东说自己一度被吓得快要小便失禁。此事再次引发了对滥用警权的争议。 中国广东医生谭秦东于周一（12月28日）去世，享年47岁。他曾因公开质疑中国知名的“鸿茅药酒”而遭到警方跨省抓捕，该事件在当年备受瞩目。 其妻子刘璇于微博上发文，指谭秦东于本月上旬因心衰引发全身多个器官衰竭，周一凌晨心脏骤停、经医院抢救八小时后终告不治。 谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被讨论。 鸿茅药酒的网站于谭秦东…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "美國突襲委內瑞拉經驗為何難以沿用到古巴？",
+    "link": "https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 16:37:24",
+    "author": "",
+    "description": "Getty Images / 古巴总统迪亚斯—卡内尔（左）和委内瑞拉总统马杜罗是亲密盟友 美国周一（12月28日）凌晨对古巴的攻击，在委内瑞拉引发似曾相识的感觉。 针对古巴的行动中，哈瓦那一处军事设施与一艘海军船坞遭打击，几乎正好在美国部队突袭委内瑞拉首都加拉加斯一年后发生。 在那场改变委内瑞拉政治走向的军事行动中，他们逮捕了其领导人尼古拉斯·马杜罗（Nicolás Maduro），华府指控他贩运毒品与武器。 两次事件有明显相似之处，例…",
+    "content": "Getty Images / 古巴总统迪亚斯—卡内尔（左）和委内瑞拉总统马杜罗是亲密盟友 美国周一（12月28日）凌晨对古巴的攻击，在委内瑞拉引发似曾相识的感觉。 针对古巴的行动中，哈瓦那一处军事设施与一艘海军船坞遭打击，几乎正好在美国部队突袭委内瑞拉首都加拉加斯一年后发生。 在那场改变委内瑞拉政治走向的军事行动中，他们逮捕了其领导人尼古拉斯·马杜罗（Nicolás Maduro），华府指控他贩运毒品与武器。 两次事件有明显相似之处，例如两次攻击都发生在清晨，美国事前在加勒比海大规模部署军力，并有报导称领导人曾获提…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+    "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 16:25:19",
+    "author": "",
+    "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+    "content": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 15:34:28",
+    "author": "",
+    "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+    "content": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 15:09:20",
+    "author": "",
+    "description": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+    "content": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c9p88v0k23neo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "教宗良十四世迎來華北鬆獅犬進駐梵蒂岡",
+    "link": "https://www.bbc.com/zhongwen/articles/c9p88v0k23neo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 14:54:00",
+    "author": "",
+    "description": "VaticanMedia / 这只六个月大的幼犬将由教宗府邸的人员照顾。 罗马天主教教宗良十四世（Pope Leo XIV）欢迎一头名叫麦克斯（Max）的松狮犬幼犬来到梵蒂冈。 据官方梵蒂冈新闻网报导，这头六个月大的幼犬原本是一名匿名捐赠者准备送给教宗的礼物，目前已交由教宗府邸的人员照顾。 意大利媒体拍摄到一只狗随教宗车队出行后，这头幼犬的到来引起广泛关注。 圣座（The Holy See）的新闻网站表示，希望澄清“多篇不准确的报导”以…",
+    "content": "VaticanMedia / 这只六个月大的幼犬将由教宗府邸的人员照顾。 罗马天主教教宗良十四世（Pope Leo XIV）欢迎一头名叫麦克斯（Max）的松狮犬幼犬来到梵蒂冈。 据官方梵蒂冈新闻网报导，这头六个月大的幼犬原本是一名匿名捐赠者准备送给教宗的礼物，目前已交由教宗府邸的人员照顾。 意大利媒体拍摄到一只狗随教宗车队出行后，这头幼犬的到来引起广泛关注。 圣座（The Holy See）的新闻网站表示，希望澄清“多篇不准确的报导”以及并非麦克斯真实照片的图片，并指出这头幼犬并非教宗的私人宠物，也没有违反梵蒂冈长…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 14:10:02",
+    "author": "",
+    "description": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+    "content": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'The space mission that's kept me awake at night'",
+    "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 14:05:25",
+    "author": "",
+    "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+    "content": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261230/cuba-russia-china-trump/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "打击古巴为抗衡俄中影响力？特朗普外交政策混乱矛盾",
+    "link": "https://cn.nytimes.com/usa/20261230/cuba-russia-china-trump/dual",
+    "pub_date": "2026-12-30 13:36:01",
+    "author": "",
+    "description": "ANTON TROIANOVSKI, 黄安伟2026年12月30日上月，特朗普总统与俄罗斯总统弗拉基米尔·V·普京、中国国家主席习近平在中国深圳。 Doug Mills/The New York Times President Trump said he attacked Cuba because it had become “a landing base for the adversaries or potential adversa…",
+    "content": "ANTON TROIANOVSKI, 黄安伟 2026年12月30日 上月，特朗普总统与俄罗斯总统弗拉基米尔·V·普京、中国国家主席习近平在中国深圳。 Doug Mills/The New York Times President Trump said he attacked Cuba because it had become “a landing base for the adversaries or potential adversaries.” 特朗普总统表示，他打击古巴是因为该国已成为“对手或潜在对手的登…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 13:02:01",
+    "author": "",
+    "description": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+    "content": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "中俄在聯合國譴責美國空襲古巴，美方為行動辯護",
+    "link": "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 12:14:16",
+    "author": "",
+    "description": "Getty Images / 联合国秘书长安东尼奥·古特雷斯（Antonio Guterres）表示，美国对古巴的攻击违反了国际法 （英语影片） 美国在联合国遭多国代表猛烈批评、各方敦促美方暂停进一步空袭古巴后，坚称古巴构成“日益加剧的进攻性军事威胁”。 俄罗斯在联合国安理会紧急会议上表示，美国周一对哈瓦那（Havana；夏湾拿）一座造船厂发动的袭击“完全没有根据，并且违反国际法”，并强调有关行动“没有任何正当理由”。 中国亦谴责这次袭…",
+    "content": "Getty Images / 联合国秘书长安东尼奥·古特雷斯（Antonio Guterres）表示，美国对古巴的攻击违反了国际法 （英语影片） 美国在联合国遭多国代表猛烈批评、各方敦促美方暂停进一步空袭古巴后，坚称古巴构成“日益加剧的进攻性军事威胁”。 俄罗斯在联合国安理会紧急会议上表示，美国周一对哈瓦那（Havana；夏湾拿）一座造船厂发动的袭击“完全没有根据，并且违反国际法”，并强调有关行动“没有任何正当理由”。 中国亦谴责这次袭击，表示支持古巴维护独立自主。 但美国常驻联合国大使迈克·华尔兹（Mike Wa…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/usa/20261230/subway-killing-response-online-in-person/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "梁杰财悲剧发生后，被放大的网络对立与重现的社区裂痕",
+    "link": "https://cn.nytimes.com/usa/20261230/subway-killing-response-online-in-person/dual",
+    "pub_date": "2026-12-30 12:06:02",
+    "author": "",
+    "description": "TROY CLOSSON, SANTUL NERKAR2026年12月30日 An anti-Asian screed delivered online by a divisive Black rapper. 一名制造分裂的黑人说唱歌手在网上发表的反亚裔长篇抨击。 A tirade about Black culture from a white far-right agitator at a Brooklyn rally. 一名白人极…",
+    "content": "TROY CLOSSON, SANTUL NERKAR 2026年12月30日 An anti-Asian screed delivered online by a divisive Black rapper. 一名制造分裂的黑人说唱歌手在网上发表的反亚裔长篇抨击。 A tirade about Black culture from a white far-right agitator at a Brooklyn rally. 一名白人极右翼煽动者在布鲁克林集会上针对黑人文化的长篇激烈抨击。 And tens of…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+    "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 11:31:51",
+    "author": "",
+    "description": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+    "content": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm7998yzp207o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "蒙古認定11歲男童為最高藏傳佛教領袖 北京不滿",
+    "link": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 11:29:58",
+    "author": "",
+    "description": "Getty Images / 这名男童的父母最初拒绝接受达赖喇嘛认定他为第十世哲布尊丹巴呼图克图。 一名在美国出生的11岁男童，在蒙古国首都乌兰巴托一座寺院举行的仪式后，成为蒙古地位最高的佛教领袖。 他于星期二（12月29日）正式坐床，成为第十世哲布尊丹巴呼图克图。哲布尊丹巴呼图克图是藏传佛教的重要人物，在蒙古广为人知的称号是“博格多格根”。蒙古是一个以藏传佛教为主要宗教的国家。 藏传佛教精神领袖达赖喇嘛于2023年公开认定这名男童为博…",
+    "content": "Getty Images / 这名男童的父母最初拒绝接受达赖喇嘛认定他为第十世哲布尊丹巴呼图克图。 一名在美国出生的11岁男童，在蒙古国首都乌兰巴托一座寺院举行的仪式后，成为蒙古地位最高的佛教领袖。 他于星期二（12月29日）正式坐床，成为第十世哲布尊丹巴呼图克图。哲布尊丹巴呼图克图是藏传佛教的重要人物，在蒙古广为人知的称号是“博格多格根”。蒙古是一个以藏传佛教为主要宗教的国家。 藏传佛教精神领袖达赖喇嘛于2023年公开认定这名男童为博格多格根活佛世系的最新一代转世灵童。 这项认定激怒了中国。中国统治西藏，长期以来…"
+  },
+  {
+    "id": "国外-纽约时报双语版-https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/dual",
+    "feed_name": "纽约时报双语版",
+    "category": "国外",
+    "title": "习近平党内清洗给中国带来日益严重的风险",
+    "link": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/dual",
+    "pub_date": "2026-12-30 11:06:03",
+    "author": "",
+    "description": "JULIAN GEWIRTZ2026年12月30日 Chen Jining seemed destined for the highest levels of power in China. 陈吉宁似乎注定要在中国的权力巅峰占据一席之地。 A scientist by training who had served as mayor of Beijing and president of the prestigious Tsinghua…",
+    "content": "JULIAN GEWIRTZ 2026年12月30日 Chen Jining seemed destined for the highest levels of power in China. 陈吉宁似乎 注定 要在中国的 权力巅峰 占据一席之地。 A scientist by training who had served as mayor of Beijing and president of the prestigious Tsinghua University, Mr. Chen was a technoc…"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
@@ -36,23 +432,12 @@ const jsonData = [
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "Cuba backlash puts distance between US and European allies",
+    "title": "Cuba backlash at UN meeting puts distance between US and European allies",
     "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-30 09:33:11",
     "author": "",
     "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
     "content": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 09:21:28",
-    "author": "",
-    "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-    "content": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/dual",
@@ -75,17 +460,6 @@ const jsonData = [
     "author": "",
     "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
     "content": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 08:47:02",
-    "author": "",
-    "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
-    "content": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq999npg0558o/simp?at_medium=RSS&at_campaign=rss",
@@ -121,61 +495,6 @@ const jsonData = [
     "content": "AFP via Getty Images 美国总统特朗普（Donald Trump；川普）下令美军对古巴首都哈瓦那（Havana；夏湾拿）的军事设施及海军造船厂发动“精准打击”，声称摧毁当地的无人机及导弹计划，引发中国批评。 美国近年多次指控古巴与中国及俄罗斯等战略对手合作，亦关注中国据称利用古巴的情报设施监控美国军事活动。中古双方已否认指控。 美军此次行动是否意在削弱中国在西半球的战略布局？北京会如何回应？事件又会否改变拉丁美洲国家在中美之间的选择，甚至影响台海局势？ BBC中文访问研究中美关系及拉丁美洲事务专家…"
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "UN Condemns U.S. Strikes while Miami cheers",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-    "pub_date": "2026-12-30 06:11:00",
-    "author": "",
-    "description": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-    "content": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
-    "pub_date": "2026-12-30 06:08:49",
-    "author": "",
-    "description": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
-    "content": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Texas Landowners push back against the Trump administration's border wall plans",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-    "pub_date": "2026-12-30 05:46:38",
-    "author": "",
-    "description": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
-    "content": "The Trump administration wants to build border wall through these landowners' property in south Texas."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "The last working day for Link, the hospital dog",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
-    "pub_date": "2026-12-30 05:46:35",
-    "author": "",
-    "description": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
-    "content": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri"
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Life goes on in Havana the day after",
-    "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-    "pub_date": "2026-12-30 05:41:24",
-    "author": "",
-    "description": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
-    "content": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -185,39 +504,6 @@ const jsonData = [
     "author": "",
     "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
     "content": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Spacewalk to replace faulty pump on ISS successful",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
-    "pub_date": "2026-12-30 04:40:14",
-    "author": "",
-    "description": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
-    "content": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-    "pub_date": "2026-12-30 04:01:21",
-    "author": "",
-    "description": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-    "content": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 03:26:38",
-    "author": "",
-    "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "content": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
@@ -231,17 +517,6 @@ const jsonData = [
     "content": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-    "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-    "pub_date": "2026-12-30 01:36:55",
-    "author": "",
-    "description": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-    "content": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -251,28 +526,6 @@ const jsonData = [
     "author": "",
     "description": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
     "content": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
-    "pub_date": "2026-12-29 23:52:49",
-    "author": "",
-    "description": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
-    "content": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "How the rivalry between the US and Cuba began",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-29 23:02:48",
-    "author": "",
-    "description": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-    "content": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
@@ -286,28 +539,6 @@ const jsonData = [
     "content": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "跨黨派施壓後 貝安德稱英國「不能支持」美國轟炸古巴",
-    "link": "https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-29 21:59:03",
-    "author": "",
-    "description": "Press Association / 安迪·伯纳姆称，英国政府尚未看到足以证明美国采取军事行动有正当理由的证据。 美国星期一（12月28日）对古巴首都哈瓦那的一座基地发动打击后，英国首相安迪·伯纳姆（Andy Burnham）表示，英国“尚未看到足以证明美国对古巴采取行动有正当理由的证据，因此不能支持有关行动”。 安迪·伯纳姆在社交媒体发文表示，政府正“致力缓和局势及推动外交”，并“与美国及合作伙伴保持联系”。 美国总统特朗普（Don…",
-    "content": "Press Association / 安迪·伯纳姆称，英国政府尚未看到足以证明美国采取军事行动有正当理由的证据。 美国星期一（12月28日）对古巴首都哈瓦那的一座基地发动打击后，英国首相安迪·伯纳姆（Andy Burnham）表示，英国“尚未看到足以证明美国对古巴采取行动有正当理由的证据，因此不能支持有关行动”。 安迪·伯纳姆在社交媒体发文表示，政府正“致力缓和局势及推动外交”，并“与美国及合作伙伴保持联系”。 美国总统特朗普（Donald Trump；川普）表示，星期一的袭击旨在摧毁古巴的“攻击性无人机及导弹”…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-29 21:52:30",
-    "author": "",
-    "description": "One survivor was recovered after the plane came down on Monday, authorities say.",
-    "content": "One survivor was recovered after the plane came down on Monday, authorities say."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -317,17 +548,6 @@ const jsonData = [
     "author": "",
     "description": "Satellite images showed at least one building had been almost entirely destroyed.",
     "content": "Satellite images showed at least one building had been almost entirely destroyed."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-    "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-    "pub_date": "2026-12-29 20:28:58",
-    "author": "",
-    "description": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-    "content": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
@@ -451,17 +671,6 @@ const jsonData = [
     "content": "《纽约时报》 2026年12月29日 上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。 Yamil Lage/Agence France-Presse — Getty Images The U.S. military struck a naval shipyard in Havana on Monday, in the most significant American military action against Cuba since the failed Bay of Pigs invasion in …"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-29 10:49:28",
-    "author": "",
-    "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-    "content": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -493,17 +702,6 @@ const jsonData = [
     "author": "",
     "description": "黄瑞黎2026年12月29日周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。 Danial Hakim/Associated Press Prosecutors in Singapore filed criminal charges on Monday against Megaspeed, the company at the center of a global scandal involving Nvidia,…",
     "content": "黄瑞黎 2026年12月29日 周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。 Danial Hakim/Associated Press Prosecutors in Singapore filed criminal charges on Monday against Megaspeed, the company at the center of a global scandal involving Nvidia, its chief executive Jensen Huang and …"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-    "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-29 09:01:47",
-    "author": "",
-    "description": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-    "content": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/dual",
@@ -539,17 +737,6 @@ const jsonData = [
     "content": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "How we got here: 7 moments that explain US-Cuba relations",
-    "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-29 03:52:02",
-    "author": "",
-    "description": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
-    "content": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -559,17 +746,6 @@ const jsonData = [
     "author": "",
     "description": "Vernon Yuen/Nexpher Images via Getty Images 自2026年年末，香港多个机构接连出现个人资料外泄事故，涉及数十间公私营机构、数百万的个人资料遭到外泄。 资料显示，接获通报的外泄事故较去年同期增加逾五成，有接近一半涉及黑客入侵。 专家向BBC中文分析，自人工智能代理（AI Agent，又称AI智能体）于今年开始盛行后，使用者只需要下达简单指令，便可自动执行网络攻击的工作，使成本急剧降低。 有专家警…",
     "content": "Vernon Yuen/Nexpher Images via Getty Images 自2026年年末，香港多个机构接连出现个人资料外泄事故，涉及数十间公私营机构、数百万的个人资料遭到外泄。 资料显示，接获通报的外泄事故较去年同期增加逾五成，有接近一半涉及黑客入侵。 专家向BBC中文分析，自人工智能代理（AI Agent，又称AI智能体）于今年开始盛行后，使用者只需要下达简单指令，便可自动执行网络攻击的工作，使成本急剧降低。 有专家警告，目前的资料外泄浪潮只属第一波攻击，未来或会出现针对金融机构的第二波攻势。除了…"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261228/heres-the-latest/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "特朗普称美国已对古巴发动军事打击",
-    "link": "https://cn.nytimes.com/world/20261228/heres-the-latest/dual",
-    "pub_date": "2026-12-28 16:36:03",
-    "author": "",
-    "description": "JAMES C. MCKINLEY JR.2026年12月28日本月早些时候，古巴和美国国旗在哈瓦那的美国大使馆附近飘扬。 Norlys Perez/Reuters President Trump said on Monday that the United States had launched a military strike on Cuba, a dramatic escalation of his administration…",
-    "content": "JAMES C. MCKINLEY JR. 2026年12月28日 本月早些时候，古巴和美国国旗在哈瓦那的美国大使馆附近飘扬。 Norlys Perez/Reuters President Trump said on Monday that the United States had launched a military strike on Cuba, a dramatic escalation of his administration’s campaign to topple the Communist go…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/simp?at_medium=RSS&at_campaign=rss",
@@ -592,28 +768,6 @@ const jsonData = [
     "author": "",
     "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
     "content": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings."
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/technology/20261228/nvidia-supermicro-chip-smuggling/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "英伟达最古老的盟友如何成为中国芯片走私的后门",
-    "link": "https://cn.nytimes.com/technology/20261228/nvidia-supermicro-chip-smuggling/dual",
-    "pub_date": "2026-12-28 14:36:02",
-    "author": "",
-    "description": "ADAM SATARIANO, SELAM GEBREKIDAN, ANA SWANSON2026年12月28日 For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. 30年来，英伟达与超微电脑在硅谷并肩发展壮大。 Jensen Huang founded Nvidia in April 1993. Charles Liang sta…",
-    "content": "ADAM SATARIANO, SELAM GEBREKIDAN, ANA SWANSON 2026年12月28日 For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. 30年来，英伟达与超微电脑在硅谷并肩发展壮大。 Jensen Huang founded Nvidia in April 1993. Charles Liang started Super Micro that year in a garage …"
-  },
-  {
-    "id": "国外-纽约时报双语版-https://cn.nytimes.com/china/20261228/taiwan-chips-spies-smuggling-china-nvidia/dual",
-    "feed_name": "纽约时报双语版",
-    "category": "国外",
-    "title": "间谍、幌子公司和走私：中国如何窃取台湾芯片技术",
-    "link": "https://cn.nytimes.com/china/20261228/taiwan-chips-spies-smuggling-china-nvidia/dual",
-    "pub_date": "2026-12-28 13:36:02",
-    "author": "",
-    "description": "储百亮2026年12月28日台积电位于台湾西北部新竹的办公楼。这家全球芯片巨头制造由英伟达和其他科技公司设计的先进半导体。 Lam Yik Fei for The New York Times America designs cutting-edge chips that keep it ahead of China in the artificial intelligence race, but it doesn’t make man…",
-    "content": "储百亮 2026年12月28日 台积电位于台湾西北部新竹的办公楼。这家全球芯片巨头制造由英伟达和其他科技公司设计的先进半导体。 Lam Yik Fei for The New York Times America designs cutting-edge chips that keep it ahead of China in the artificial intelligence race, but it doesn’t make many of them. For that, it relies on Taiw…"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
@@ -682,17 +836,6 @@ const jsonData = [
     "content": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-27 21:34:38",
-    "author": "",
-    "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "content": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -713,17 +856,6 @@ const jsonData = [
     "author": "",
     "description": "BBC 过去60年我为BBC报导国际事务，如果说，这个经历教会了我一件最重要的事，那就是不要以为明天必然会和昨天一样。世界可能在毫无预警的情况下彻底改变。 举个例子。1989年11月9日星期四早上，一切看起来都十分平常。但当时受苏联控制的东德局势动荡，许多人认为，只要作出一些让步，给予民众多一点自由，问题便能解决。西德总理赫尔穆特·科尔（Helmut Kohl）深信当天不会发生甚么特别的事，因此启程访问波兰。 我跟着他去了。就在当晚稍早…",
     "content": "BBC 过去60年我为BBC报导国际事务，如果说，这个经历教会了我一件最重要的事，那就是不要以为明天必然会和昨天一样。世界可能在毫无预警的情况下彻底改变。 举个例子。1989年11月9日星期四早上，一切看起来都十分平常。但当时受苏联控制的东德局势动荡，许多人认为，只要作出一些让步，给予民众多一点自由，问题便能解决。西德总理赫尔穆特·科尔（Helmut Kohl）深信当天不会发生甚么特别的事，因此启程访问波兰。 我跟着他去了。就在当晚稍早，我们一群人围在他身边时，我听见几位高层官员低声对他说起“die Mauer”—…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-    "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-27 08:03:03",
-    "author": "",
-    "description": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-    "content": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/simp?at_medium=RSS&at_campaign=rss",
@@ -792,17 +924,6 @@ const jsonData = [
     "content": "NASA via Getty Images / 美国太空总署（NASA）具有历史意义的“阿提米丝二号”任务，将四名太空人送往月球背面，再安全返回地球。 从极微小的粒子到新发现的物种，2026年有不少值得庆祝的科学成果。 以下是我们对今年七大科学突破的回顾。文章最后还将独家揭晓一项新发现的命名结果。 土耳其发现全球最古老沉船 Hakan Öniz / 沉船上的部分陶罐仍留有当年盛载物品的残余物。 全球最古老的沉船在土耳其凯考瓦岛（Kekova Island）附近海域被发现。 虽然船上的木材已无一留存，但潜水员发现了三…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6799npy208ro/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
-    "link": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-24 08:19:24",
-    "author": "",
-    "description": "Getty Images 世界各国纷纷谴责美国进一步限制向海外销售最强大人工智能（artificial intelligence, AI；人工智慧）芯片（晶片）的计划。 在新加坡和马来西亚，专家警告，限制中国取得这些芯片的努力将徒劳无功。这两个国家被指是涉嫌向中国走私 Nvidia（辉达／英伟达）芯片行动的核心地点。 礼徳律师事务所（Reed Smith）新加坡办事处的律师马诺杰·普鲁斯（Manoj Purush）说：“中国人是一群意志…",
-    "content": "Getty Images 世界各国纷纷谴责美国进一步限制向海外销售最强大人工智能（artificial intelligence, AI；人工智慧）芯片（晶片）的计划。 在新加坡和马来西亚，专家警告，限制中国取得这些芯片的努力将徒劳无功。这两个国家被指是涉嫌向中国走私 Nvidia（辉达／英伟达）芯片行动的核心地点。 礼徳律师事务所（Reed Smith）新加坡办事处的律师马诺杰·普鲁斯（Manoj Purush）说：“中国人是一群意志非常坚定的人。他们会找到自己的方法，绕过任何限制或封锁。”他为区内的数据中心客户…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -825,17 +946,6 @@ const jsonData = [
     "content": "Getty Images 中美科技竞争持续升温，美国国会一致通过一项收紧先进晶片出口管制的法案。众议院当地时间周一（12月21日）以331票赞成、零票反对通过法案，参议院前一天已一致表决通过。 中国商务部新闻发言人22日在答记者问时表示，美方此举泛化国家安全，严重破坏国际经贸秩序。他并称，该法案违背市场规律，严重冲击全球产供链稳定；严重阻碍科技普惠发展与良性竞争。 “如美方一意孤行，中方必将坚决采取措施予以反制。”中方发言人说。 而就在几天前（18日），美国商务部将47个实体列入出口管制“实体清单”，涉及包括中国在…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
-    "link": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-23 08:21:36",
-    "author": "",
-    "description": "Peggy Cheung / E+ / Getty Images / 圣诞节前后容易大餐连场，节后便有些关于身体要考虑的事情。 圣诞节快到了，对不少人来说，这也是连续数星期放纵饮食的高峰期。从公司聚餐、家庭庆祝活动，到各式各样的节日小吃，这段时间有很多理由让我们大吃大喝、减少运动。 但有些人可能会开始担心这些习惯会对身体造成甚么影响。 当日常生活规律被打乱，平日的健身活动又被各种节日美食取代，短短几星期的放纵饮食究竟会对身体造成多大影响…",
-    "content": "Peggy Cheung / E+ / Getty Images / 圣诞节前后容易大餐连场，节后便有些关于身体要考虑的事情。 圣诞节快到了，对不少人来说，这也是连续数星期放纵饮食的高峰期。从公司聚餐、家庭庆祝活动，到各式各样的节日小吃，这段时间有很多理由让我们大吃大喝、减少运动。 但有些人可能会开始担心这些习惯会对身体造成甚么影响。 当日常生活规律被打乱，平日的健身活动又被各种节日美食取代，短短几星期的放纵饮食究竟会对身体造成多大影响？又是否真的会带来损害？ 血糖像坐过山车 营养师海泽尔·肖尔（Hazel Sho…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -845,17 +955,6 @@ const jsonData = [
     "author": "",
     "description": "戴上颜色鲜豔、造型夸张的假发，年轻人们涌入城市的俱乐部，跟随世纪初的歌曲唱跳。一种诞生于20年前、名为“杀马特”的文化正在中国重新流行。 这是中国南方工厂青年在城市边缘创造出的流行文化——“杀马特”取自英文单词“Smart”的谐音，意为追求时髦、有型。在中国制造业迅速发展的千禧年代，他们从农村进入城市，每天在流水线工作超过12小时，闲时用发型确认身份。 但后来无论在现实或互联网上，“杀马特”被主流取笑和嘲讽，逐渐销声匿迹。一位曾经的“杀…",
     "content": "戴上颜色鲜豔、造型夸张的假发，年轻人们涌入城市的俱乐部，跟随世纪初的歌曲唱跳。一种诞生于20年前、名为“杀马特”的文化正在中国重新流行。 这是中国南方工厂青年在城市边缘创造出的流行文化——“杀马特”取自英文单词“Smart”的谐音，意为追求时髦、有型。在中国制造业迅速发展的千禧年代，他们从农村进入城市，每天在流水线工作超过12小时，闲时用发型确认身份。 但后来无论在现实或互联网上，“杀马特”被主流取笑和嘲讽，逐渐销声匿迹。一位曾经的“杀马特”成员说，流水线没有历史，“杀马特”才有历史。 身处不同的时代，今天的年轻人…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cklyey56xq86o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "預訂假期時你的個人資料有多安全？我們請教了專家",
-    "link": "https://www.bbc.com/zhongwen/articles/cklyey56xq86o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-20 11:24:45",
-    "author": "",
-    "description": "Witthaya Prasongsin / Getty Images / 从护照号码到医疗资讯，预订假期可能令我们生活中一些出乎意料的私密资料面临外泄风险。 从超市、银行到政府机构，近期接连发生的网络攻击事件，令人对个人资料究竟有多安全产生严重疑虑。随着外界日益担忧人工智能（artificial intelligence, AI；人工智慧）可能加速这类攻击，有一个行业尤其值得关注：旅游业。 12月10日，新加坡樟宜机场（Changi A…",
-    "content": "Witthaya Prasongsin / Getty Images / 从护照号码到医疗资讯，预订假期可能令我们生活中一些出乎意料的私密资料面临外泄风险。 从超市、银行到政府机构，近期接连发生的网络攻击事件，令人对个人资料究竟有多安全产生严重疑虑。随着外界日益担忧人工智能（artificial intelligence, AI；人工智慧）可能加速这类攻击，有一个行业尤其值得关注：旅游业。 12月10日，新加坡樟宜机场（Changi Airport）披露，黑客窃取了约170万名旅客的个人资料，包括护照资讯。两星期前…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/simp?at_medium=RSS&at_campaign=rss",
@@ -891,17 +990,6 @@ const jsonData = [
     "content": "BBC 在中国，高等教育一直被视为通往稳定生活、“上岸”的敲门砖。然而，2026年高校毕业生人数创下历史新高，达到1270万，加上经济增长放缓，中国城镇青年失业率升至近19%。 BBC以一年多时间，近距离纪录两名在理想与现实之间挣扎的毕业生：22岁的小张毕业即失业，在北京求职百次失败后被迫搬回娘家；25岁的小晒，父母花费23万元人民币为他买来一份的“铁饭碗”国企工作，但发现自己陷入一场骗局而开始维权斗争。 在前业内人士的引导下，卧底记者进一步调查央国企招聘陷阱的幕后操盘人，该名女子自称是这个百万美元骗局的核心人物。…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」",
-    "link": "https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-09 19:44:27",
-    "author": "",
-    "description": "BBC / BBC中文在台北专访前中国官媒主播成蕾 曾在中国央视与中国环球电视网（CGTN）任职财经主播多年，澳籍华裔的成蕾一度相信能在体制之内发挥影响力，却在2020年因涉嫌“为境外非法提供国家秘密罪”遭北京当局关押逾三年。 成蕾透露，她被指控以手机把官方文件在限定宣布时间前几分钟对外分享，当局指她被捕后“认罪认罚”。 成蕾从中国获释返回澳洲后，她把这段经历写成回忆录《如果墙能说话：她在国安牢狱的1154天》。成蕾在11月下旬到访台北…",
-    "content": "BBC / BBC中文在台北专访前中国官媒主播成蕾 曾在中国央视与中国环球电视网（CGTN）任职财经主播多年，澳籍华裔的成蕾一度相信能在体制之内发挥影响力，却在2020年因涉嫌“为境外非法提供国家秘密罪”遭北京当局关押逾三年。 成蕾透露，她被指控以手机把官方文件在限定宣布时间前几分钟对外分享，当局指她被捕后“认罪认罚”。 成蕾从中国获释返回澳洲后，她把这段经历写成回忆录《如果墙能说话：她在国安牢狱的1154天》。成蕾在11月下旬到访台北期间接受了BBC中文的专访，回忆这段经历如何改变了她的人生轨迹。 在中国出生，十…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c98r747662jgo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -922,28 +1010,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / 调查发现，加纳、利比里亚和尼日利亚的年轻人最有可能考虑移居海外。 一项最新调查发现，对于希望到海外工作和求学的非洲年轻人而言，中国的吸引力如今已几乎与西欧不相上下。 在考虑离开非洲的年轻人中，约16%将中国列为首选目的地，高于两年前的13%，仅落后西欧一个百分点。美国仍是最受欢迎的目的地，占45%。 加纳、利比里亚和尼日利亚的年轻人最有可能考虑移居海外。 与此同时，非洲民众对中国签证政策的不满日益加剧。大多…",
     "content": "Getty Images / 调查发现，加纳、利比里亚和尼日利亚的年轻人最有可能考虑移居海外。 一项最新调查发现，对于希望到海外工作和求学的非洲年轻人而言，中国的吸引力如今已几乎与西欧不相上下。 在考虑离开非洲的年轻人中，约16%将中国列为首选目的地，高于两年前的13%，仅落后西欧一个百分点。美国仍是最受欢迎的目的地，占45%。 加纳、利比里亚和尼日利亚的年轻人最有可能考虑移居海外。 与此同时，非洲民众对中国签证政策的不满日益加剧。大多数非洲国家的公民仍须申请签证才能前往中国，而世界其他地区数十个国家的公民却可享有…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "中國微短劇熱潮下的監管風暴：「霸總」、穿越等套路遭整治",
-    "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-03 17:17:24",
-    "author": "",
-    "description": "Getty Images / 专为手机观看而设计、以肥皂剧形式呈现的微短剧，近年在中国迅速走红。 “霸道总裁”、小人物逆袭复仇和穿越爱情故事，已成为中国微短剧热潮中的常见题材。如今，这些内容正受到中国政府的审查。 中国国家广播电视总局（广电总局）周二（12月1日）宣布展开新一轮专项整治行动，规范国内迅速发展的微短剧产业。 监管部门表示，整治行动针对他们所称的有害和低俗内容，包括过度崇尚物质享受、炫富和美化暴力。 当局表示，已下架约50万…",
-    "content": "Getty Images / 专为手机观看而设计、以肥皂剧形式呈现的微短剧，近年在中国迅速走红。 “霸道总裁”、小人物逆袭复仇和穿越爱情故事，已成为中国微短剧热潮中的常见题材。如今，这些内容正受到中国政府的审查。 中国国家广播电视总局（广电总局）周二（12月1日）宣布展开新一轮专项整治行动，规范国内迅速发展的微短剧产业。 监管部门表示，整治行动针对他们所称的有害和低俗内容，包括过度崇尚物质享受、炫富和美化暴力。 当局表示，已下架约50万部被认定为粗俗、内容重复或情节套路化的微短剧。 这次行动亦将加强对未成年人的保护…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
-    "link": "https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-01 08:07:55",
-    "author": "",
-    "description": "Rodong Sinmun / 朝鲜官媒10月报导了位于西南部沙里院市（Sariwon）的一家新烤肉店开幕的消息。 如果以官方媒体的报导来判断，朝鲜（北韩）的烤肉似乎变得更为普及。 据朝鲜官方报纸《劳动新闻》（Rodong Sinmun）报导，自9月以来，已有十多家主打“bulgogi”（在朝鲜指烤肉）的高档餐厅开业。 照片显示，这些餐厅设有华丽的用餐大厅，桌上摆放着一尘不染的烤肉炉。部分餐厅还装有壁挂电视。用餐者身着盛装，男性穿着西式…",
-    "content": "Rodong Sinmun / 朝鲜官媒10月报导了位于西南部沙里院市（Sariwon）的一家新烤肉店开幕的消息。 如果以官方媒体的报导来判断，朝鲜（北韩）的烤肉似乎变得更为普及。 据朝鲜官方报纸《劳动新闻》（Rodong Sinmun）报导，自9月以来，已有十多家主打“bulgogi”（在朝鲜指烤肉）的高档餐厅开业。 照片显示，这些餐厅设有华丽的用餐大厅，桌上摆放着一尘不染的烤肉炉。部分餐厅还装有壁挂电视。用餐者身着盛装，男性穿着西式西装或军装，女性则穿着传统韩服。 报导指出，这些餐厅不仅在平壤——这个专供菁英阶…"
   },
   {
     "id": "国外-RFI 法国国际广播电台-https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261022-%E4%B8%AD%E5%9B%BD%E8%AD%A6%E6%96%B9%E9%80%9A%E8%BF%87%E4%B8%A4%E4%BA%BF%E9%83%A8%E6%89%8B%E6%9C%BA%E6%96%B0%E5%8F%8D%E8%AF%88%E7%A8%8B%E5%BA%8F%E8%AF%86%E5%88%AB%E7%9B%98%E9%97%AE%E6%B5%8F%E8%A7%88%E5%A2%99%E5%A4%96%E8%B4%A2%E7%BB%8F%E7%BD%91%E7%AB%99%E4%BA%BA%E5%91%98",
