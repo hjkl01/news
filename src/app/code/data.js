@@ -1,99 +1,165 @@
 const jsonData = [
   {
-    "id": "技术-Hacker News-https://fi-le.net/bingo/",
+    "id": "技术-Lobsters-https://vitez.me/functor-applicative-monad",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Functor, Applicative, Monad",
+    "link": "https://vitez.me/functor-applicative-monad",
+    "pub_date": "2027-01-01 22:13:39",
+    "author": "vitez.me via abhin4v",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Bingo 2027",
-    "link": "https://fi-le.net/bingo/",
-    "pub_date": "2027-01-01 11:05:17",
+    "title": "localhost has automatic subdomains",
+    "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "pub_date": "2027-01-01 20:46:10",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://news.ycombinator.com/item?id=51142125",
+    "id": "技术-Hacker News-https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Tell HN: Today I have some hope about programming",
-    "link": "https://news.ycombinator.com/item?id=51142125",
-    "pub_date": "2027-01-01 10:45:08",
+    "title": "How not to release historic source code (2024)",
+    "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+    "pub_date": "2027-01-01 20:23:28",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://pathguided.com/reports/workhorses",
+    "id": "技术-Hacker News-https://news.ycombinator.com/item?id=51145835",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-    "link": "https://pathguided.com/reports/workhorses",
-    "pub_date": "2027-01-01 10:27:19",
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "link": "https://news.ycombinator.com/item?id=51145835",
+    "pub_date": "2027-01-01 20:02:37",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "id": "技术-Hacker News-https://vnymay.github.io/Manicule/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Chat titles and location data erroneously shared with fraud prevention provider",
-    "link": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-    "pub_date": "2027-01-01 10:25:31",
+    "title": "Show HN: I built a local-first typesetting studio, Manicule",
+    "link": "https://vnymay.github.io/Manicule/",
+    "pub_date": "2027-01-01 19:50:41",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://bcmullins.github.io/research-from-1926/",
+    "id": "技术-Lobsters-https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Solving Advent of Code “Amplification Circuit” in Co",
+    "link": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
+    "pub_date": "2027-01-01 19:47:46",
+    "author": "abhinavsarkar.net by abhin4v",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "What are you doing this weekend?",
+    "link": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+    "pub_date": "2027-01-01 19:16:13",
+    "author": " by caius",
+    "description": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+    "content": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/ianchitdas/Cadence",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Interesting Research from 1926",
-    "link": "https://bcmullins.github.io/research-from-1926/",
-    "pub_date": "2027-01-01 09:27:11",
+    "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+    "link": "https://github.com/ianchitdas/Cadence",
+    "pub_date": "2027-01-01 18:46:35",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+    "id": "技术-Lobsters-https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "How software development lost its way, and how we can continue to make serious software",
+    "link": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+    "pub_date": "2027-01-01 16:33:43",
+    "author": "berthub.eu via radex",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
-    "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-    "pub_date": "2027-01-01 09:24:45",
+    "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+    "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+    "pub_date": "2027-01-01 16:13:18",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://opengamemaster.com/",
+    "id": "技术-Hacker News-https://github.com/openai/codex/issues/71902",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-    "link": "https://opengamemaster.com/",
-    "pub_date": "2027-01-01 09:22:38",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "link": "https://github.com/openai/codex/issues/71902",
+    "pub_date": "2027-01-01 15:21:10",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+    "id": "技术-Lobsters-https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Supporting UTF-16/32 in ClickHouse",
+    "link": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
+    "pub_date": "2027-01-01 14:57:35",
+    "author": "hp77-creator.github.io by hp77",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "AI isn't out of control. Its CEOs are",
-    "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-    "pub_date": "2027-01-01 09:20:18",
+    "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+    "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+    "pub_date": "2027-01-01 13:54:22",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+    "id": "技术-Hacker News-https://www.autodidacts.io/the-joy-of-kintsugi/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Wriston, Havelock, and the Return of Orality",
-    "link": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
-    "pub_date": "2027-01-01 08:47:08",
+    "title": "The Joy of Kintsugi",
+    "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "pub_date": "2027-01-01 12:28:53",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Keeping SSH keys off my laptop",
+    "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "pub_date": "2027-01-01 09:13:03",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -110,28 +176,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "The $25B Eigenvector [pdf]",
-    "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-    "pub_date": "2027-01-01 08:33:49",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://news.ycombinator.com/item?id=51140488",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-    "link": "https://news.ycombinator.com/item?id=51140488",
-    "pub_date": "2027-01-01 07:58:38",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -141,50 +185,6 @@ const jsonData = [
     "author": " by slightknack",
     "description": "I believe LaTeX in comments could elevate the presentation quality of discussion on Lobsters. For example, today I came across this comment by ~thasso: https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992#c_b54ybq It's …",
     "content": "I believe LaTeX in comments could elevate the presentation quality of discussion on Lobsters. For example, today I came across this comment by ~thasso : https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992#c_b54ybq It's a wonderful comment, and as a student s…"
-  },
-  {
-    "id": "技术-Hacker News-https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "What Do People Do All Day?",
-    "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-    "pub_date": "2027-01-01 07:45:18",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Grok 5 and River-1-Base",
-    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-    "pub_date": "2027-01-01 07:40:31",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://security.plaud.ai/notice",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Plaud – Cybersecurity Incident",
-    "link": "https://security.plaud.ai/notice",
-    "pub_date": "2027-01-01 07:32:05",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://github.com/exoharness/firecracker-macos",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Firecracker for macOS",
-    "link": "https://github.com/exoharness/firecracker-macos",
-    "pub_date": "2027-01-01 07:20:07",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-Lobsters-https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
@@ -201,7 +201,7 @@ const jsonData = [
     "id": "技术-Hacker News-https://news.ycombinator.com/item?id=51139671",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
     "link": "https://news.ycombinator.com/item?id=51139671",
     "pub_date": "2027-01-01 06:33:02",
     "author": "",
@@ -220,32 +220,10 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
-    "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
-    "pub_date": "2027-01-01 06:13:04",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-    "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-    "pub_date": "2027-01-01 06:05:10",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://news.ycombinator.com/item?id=51139409",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Ask HN: Good Alternatives to Claude?",
+    "title": "Ask HN: Good alternatives to Claude?",
     "link": "https://news.ycombinator.com/item?id=51139409",
     "pub_date": "2027-01-01 06:05:00",
     "author": "",
@@ -264,12 +242,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://fil-c.org/forks",
+    "id": "技术-Hacker News-https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Fil-C Forks",
-    "link": "https://fil-c.org/forks",
-    "pub_date": "2027-01-01 05:41:33",
+    "title": "Squid reveal a different evolutionary route to complex nervous systems",
+    "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+    "pub_date": "2027-01-01 05:37:17",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -304,6 +282,50 @@ const jsonData = [
     "link": "https://orlp.net/blog/anchorsort/",
     "pub_date": "2027-01-01 03:55:40",
     "author": "orlp.net via fanf",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Humans will walk on the Moon again before HS2 is finished",
+    "link": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "pub_date": "2027-01-01 03:26:24",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://thelastshelf.org/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "link": "https://thelastshelf.org/",
+    "pub_date": "2027-01-01 03:19:02",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Optimus Gen 3 plays soccer [video]",
+    "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "pub_date": "2027-01-01 03:00:02",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.henrikkarlsson.xyz/p/boredom",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Bliss lies on the other side of boredom",
+    "link": "https://www.henrikkarlsson.xyz/p/boredom",
+    "pub_date": "2027-01-01 02:36:08",
+    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -352,6 +374,17 @@ const jsonData = [
     "content": "A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code. Comments"
   },
   {
+    "id": "技术-Lobsters-https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "pub_date": "2027-01-01 00:52:31",
+    "author": "mooth.ai via dhruvp",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
     "id": "技术-Lobsters-https://mstdn.ca/@jmcneill/117878391142282560",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -361,17 +394,6 @@ const jsonData = [
     "author": "mstdn.ca by nomadlogic",
     "description": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3. Comments",
     "content": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3. Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Claude Sift Beacon Evidence",
-    "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "pub_date": "2027-01-01 00:22:24",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-Lobsters-https://just-use-rsa-4096-and-stop-caring.com/",
@@ -495,17 +517,6 @@ const jsonData = [
     "content": "编辑推荐：展锐 Android 设备在休眠唤醒阶段触发看门狗 FIQ，作者查到 CPU0 上的 ttyS1 串口中断有问题。用调试工具 drgn 读取串口结构体时，接收的 231 帧全是错误帧。 原文：“累计触发 3,492,729 次（其余 7 核为 0）” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2027-01-01.html"
   },
   {
-    "id": "技术-Hacker News-https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "ChatGPT Desktop uploads local code with training and analytics off",
-    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-    "pub_date": "2026-12-31 23:01:25",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://leejo.github.io/2026/12/31/liability/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -513,17 +524,6 @@ const jsonData = [
     "link": "https://leejo.github.io/2026/12/31/liability/",
     "pub_date": "2026-12-31 22:24:59",
     "author": "leejo.github.io via LolPython",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "\"Good Enough\" Local Inference on Mac",
-    "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-    "pub_date": "2026-12-31 22:04:36",
-    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -539,39 +539,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://fasterthanli.me/articles/where-to-find-me-2027",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Where to find me",
-    "link": "https://fasterthanli.me/articles/where-to-find-me-2027",
-    "pub_date": "2026-12-31 20:34:56",
-    "author": "fasterthanli.me via mond",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Performance Prompts",
-    "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-    "pub_date": "2026-12-31 20:15:39",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://arxiv.org/abs/math/9205211",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Two notes on notation (1992)",
-    "link": "https://arxiv.org/abs/math/9205211",
-    "pub_date": "2026-12-31 20:10:32",
-    "author": "arxiv.org via ontouchstart",
-    "description": "The reading list of papers of DEK on arXiv is a treasure. Comments",
-    "content": "The reading list of papers of DEK on arXiv is a treasure. Comments"
-  },
-  {
     "id": "技术-Lobsters-https://alexalejandre.com/interviews/doug-moen/",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -581,6 +548,17 @@ const jsonData = [
     "author": "alexalejandre.com by veqq",
     "description": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: how computers could serve their…",
     "content": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: how computers could serve their users, like Alan Kay's STEPS sought doc…"
+  },
+  {
+    "id": "技术-Hacker News-https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+    "link": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+    "pub_date": "2026-12-31 16:51:18",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
   },
   {
     "id": "技术-Lobsters-https://www.gnu.org/philosophy/tentative-no-llm-code.html",
@@ -601,6 +579,17 @@ const jsonData = [
     "link": "https://100r.co/site/permacomputing_101.html",
     "pub_date": "2026-12-31 15:19:40",
     "author": "100r.co via binjip978",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://github.com/RoanBrand/espix",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Espix: A small Unix-like operating system for the ESP32",
+    "link": "https://github.com/RoanBrand/espix",
+    "pub_date": "2026-12-31 13:17:39",
+    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -665,28 +654,6 @@ const jsonData = [
     "content": ""
   },
   {
-    "id": "技术-Lobsters-https://priyavr.at/blog/vlc-santa-hat/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "What's under VLC's Santa Hat?",
-    "link": "https://priyavr.at/blog/vlc-santa-hat/",
-    "pub_date": "2026-12-31 09:31:20",
-    "author": "priyavr.at via raoulmillais",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://csrc.nist.gov/projects/crypto-transitions",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Cryptographic Algorithm Transitions",
-    "link": "https://csrc.nist.gov/projects/crypto-transitions",
-    "pub_date": "2026-12-31 08:47:14",
-    "author": "csrc.nist.gov via zg",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://fedia.io/m/fediverse@lemmy.world/t/4716636",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -709,13 +676,13 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
-    "feed_name": "Lobsters",
+    "id": "技术-Hacker News-https://dave.cheney.net/tinygo-m68k/",
+    "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Drawing 2D SDFs as if they were vector shapes",
-    "link": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
-    "pub_date": "2026-12-31 06:52:05",
-    "author": "hugodaniel.com by HugoDaniel",
+    "title": "TinyGo on a Macintosh Plus",
+    "link": "https://dave.cheney.net/tinygo-m68k/",
+    "pub_date": "2026-12-31 04:44:14",
+    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -819,23 +786,34 @@ const jsonData = [
     "content": "编辑推荐：搬家后家里的小主机第四次崩溃，博客跟着掉线，作者把 Halo 和 Ghost 下线了。年初还天天用的服务器面板 1Panel，机器上常驻了 AI agent 之后，作者再没打开过它，11 月底干脆拆掉。 原文：“想看哪个容器吃内存、想挪个目录，开个对话框说一句就完事儿了，躺在床上拿手机也能说。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-31.html"
   },
   {
-    "id": "技术-Lobsters-https://gleam.run/news/banning-zerover-and-verifying-semver/",
-    "feed_name": "Lobsters",
+    "id": "技术-Hacker News-https://explainextended.com/2025/12/31/happy-new-year-17/",
+    "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-    "link": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
-    "pub_date": "2026-12-30 21:00:26",
-    "author": "gleam.run via seafoamteal",
+    "title": "Lisp Interpreter in SQL (2025)",
+    "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+    "pub_date": "2026-12-30 13:17:55",
+    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
+    "id": "技术-Hacker News-https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
-    "link": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
-    "pub_date": "2026-12-30 05:27:10",
+    "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+    "link": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+    "pub_date": "2026-12-30 12:35:53",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://oldster.substack.com/p/read-kierkegaard-and-flush",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "\"Read Kierkegaard. And Flush.\"",
+    "link": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+    "pub_date": "2026-12-30 03:37:40",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -951,23 +929,23 @@ const jsonData = [
     "content": "编辑推荐：前阵子，作者想订一月去拉斯维加斯的机票和酒店，都要用航司和酒店的点数，就把需求丢给自己搭的 agent。十来分钟后，agent 推荐好往返时间，又用作者登录好的账号把机票和酒店都订了下来。这套东西是在家折腾一年的结果。 原文：“当时我明明说了用 A 卡，付款页默认选的是 B 卡，它没核对就点了下去，最后还是我自己去取消的。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-30.html"
   },
   {
-    "id": "技术-Hacker News-https://media.ccc.de/v/40c3-3133-deriving-the-stars-decompiling-a-defunct-browser-game-through-cracks-in-math-random",
+    "id": "技术-Hacker News-https://aartaka.me/plaintext-formats.html",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "\"Decompiling\" a defunct browser game through cracks in Math.random[video]",
-    "link": "https://media.ccc.de/v/40c3-3133-deriving-the-stars-decompiling-a-defunct-browser-game-through-cracks-in-math-random",
-    "pub_date": "2026-12-29 23:22:19",
+    "title": "Nice Plaintext Formats",
+    "link": "https://aartaka.me/plaintext-formats.html",
+    "pub_date": "2026-12-29 23:18:35",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+    "id": "技术-Hacker News-https://arxiv.org/abs/2404.18603",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "BeanDeck: A Z80 Cyberdeck",
-    "link": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
-    "pub_date": "2026-12-29 12:15:32",
+    "title": "Beating Posits at Their Own Game: Takum Arithmetic",
+    "link": "https://arxiv.org/abs/2404.18603",
+    "pub_date": "2026-12-29 16:24:01",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -991,6 +969,28 @@ const jsonData = [
     "author": " 科技云报到",
     "description": "",
     "content": ""
+  },
+  {
+    "id": "技术-Hacker News-https://omalled.com/projects/apps/uncraq/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+    "link": "https://omalled.com/projects/apps/uncraq/",
+    "pub_date": "2026-12-29 08:28:19",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "40C3: The (Esperanto) ET-SoC-1 talk [video]",
+    "link": "https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk",
+    "pub_date": "2026-12-29 07:34:29",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/87/173697/rss",
