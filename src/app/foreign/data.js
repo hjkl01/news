@@ -1,14 +1,256 @@
 const jsonData = [
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 21:29:33",
+    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 10:52:11",
     "author": "",
-    "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-    "content": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+    "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+    "content": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 10:43:08",
+    "author": "",
+    "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+    "content": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "印控克什米爾雪崩造成嚴重傷亡",
+    "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 10:36:29",
+    "author": "",
+    "description": "Indian Air Force / 印度空军在网上发布这张照片，展示古雷兹和索纳文地区的救援行动。 据报导，印控克什米尔（Indian-administered Kashmir；印控喀什米尔）一条偏远村庄近日遭遇大规模雪崩，造成至少60人死亡。 印度联邦科学技术与地球科学部长吉滕德拉·辛格（Jitendra Singh）表示，死亡人数为65人。他补充说，由于天气条件极端恶劣，遗体搜寻工作“面临困难”。 雪崩掩埋了风景秀丽的古雷兹谷（G…",
+    "content": "Indian Air Force / 印度空军在网上发布这张照片，展示古雷兹和索纳文地区的救援行动。 据报导，印控克什米尔（Indian-administered Kashmir；印控喀什米尔）一条偏远村庄近日遭遇大规模雪崩，造成至少60人死亡。 印度联邦科学技术与地球科学部长吉滕德拉·辛格（Jitendra Singh）表示，死亡人数为65人。他补充说，由于天气条件极端恶劣，遗体搜寻工作“面临困难”。 雪崩掩埋了风景秀丽的古雷兹谷（Gurez Valley）内 GG Sheikh 村的多间房屋。古雷兹谷是热门旅游…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "At least 60 dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 09:43:18",
+    "author": "",
+    "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+    "content": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "中風重生的蘇珊大媽：「我想演唱007電影主題曲」",
+    "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 09:33:20",
+    "author": "",
+    "description": "Getty Images / 有关苏珊·波伊尔中风康复过程的BBC外包纪录片在除夕夜播出。 2022年，昵称“苏珊大妈”的苏格兰歌手苏珊·波伊尔（Susan Boyle）因为中风而失去了说话能力，她曾经怀疑自己能否再次唱歌。 但在经历戏剧性的康复后，这位65岁的音乐人已重返录音室，继续录制音乐。 她相信自己获得了“第二次机会”，并计划要好好把握。 她的待办事项包括了推出新专辑、举行巡回演唱会、尝试舞曲音乐，甚至可能为詹姆斯·邦德（Jam…",
+    "content": "Getty Images / 有关苏珊·波伊尔中风康复过程的BBC外包纪录片在除夕夜播出。 2022年，昵称“苏珊大妈”的苏格兰歌手苏珊·波伊尔（Susan Boyle）因为中风而失去了说话能力，她曾经怀疑自己能否再次唱歌。 但在经历戏剧性的康复后，这位65岁的音乐人已重返录音室，继续录制音乐。 她相信自己获得了“第二次机会”，并计划要好好把握。 她的待办事项包括了推出新专辑、举行巡回演唱会、尝试舞曲音乐，甚至可能为詹姆斯·邦德（James Bond；詹士邦）电影演唱主题曲。 Getty Images / 2009…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
+    "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 09:33:18",
+    "author": "",
+    "description": "Getty Images / 研究人员正揭开消化食物的肠道与大脑之间的深层连结。 有没有某些食物能改善情绪、帮助我们应对压力，甚至能在治疗心理健康疾病时与药物相辅相成？ 这背后的原理，远不止于早餐吃光一只朱古力圣诞老人后带来的血糖飙升与兴奋感，也不单单是发现一盒本该够吃好几个月的糖果礼盒只剩下空包装纸时的那股罪恶感。 现在，研究人员现在正拆解我们消化食物的肠道与大脑之间的深层关系——所谓的“肠脑轴”（gut-brain axis）。 你…",
+    "content": "Getty Images / 研究人员正揭开消化食物的肠道与大脑之间的深层连结。 有没有某些食物能改善情绪、帮助我们应对压力，甚至能在治疗心理健康疾病时与药物相辅相成？ 这背后的原理，远不止于早餐吃光一只朱古力圣诞老人后带来的血糖飙升与兴奋感，也不单单是发现一盒本该够吃好几个月的糖果礼盒只剩下空包装纸时的那股罪恶感。 现在，研究人员现在正拆解我们消化食物的肠道与大脑之间的深层关系——所谓的“肠脑轴”（gut-brain axis）。 你可能没听过这个科学术语，但你已感受过这两个器官如何深度交织。 当全场最迷人的人向…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 09:08:55",
+    "author": "",
+    "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+    "content": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "South Africans turn to drones to help tackle sky-high crime rate",
+    "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 08:38:44",
+    "author": "",
+    "description": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+    "content": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 07:49:15",
+    "author": "",
+    "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "content": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "pub_date": "2027-01-01 07:16:36",
+    "author": "",
+    "description": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+    "content": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+    "pub_date": "2027-01-01 06:52:55",
+    "author": "",
+    "description": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+    "content": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+    "pub_date": "2027-01-01 06:50:49",
+    "author": "",
+    "description": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+    "content": "What the latest tariffs on Canadian imports will mean for the American car industry."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+    "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 06:01:34",
+    "author": "",
+    "description": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+    "content": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 05:46:27",
+    "author": "",
+    "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "content": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 05:12:28",
+    "author": "",
+    "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "content": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'The toughest year for Cubans' - BBC reports from Havana",
+    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 05:09:02",
+    "author": "",
+    "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+    "content": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 04:15:31",
+    "author": "",
+    "description": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "content": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'This is no way to live': Cubans call for change after US strikes",
+    "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 01:51:20",
+    "author": "",
+    "description": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+    "content": "Cubans in Havana tell the BBC about what change they wish to see in their country."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "2026 was the year that AI became impossible to ignore",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+    "pub_date": "2027-01-01 01:31:03",
+    "author": "",
+    "description": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+    "content": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+    "pub_date": "2027-01-01 01:24:51",
+    "author": "",
+    "description": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+    "content": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 01:09:13",
+    "author": "",
+    "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+    "content": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」",
+    "link": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-31 23:58:46",
+    "author": "",
+    "description": "Xinhua / 新年前夕，中国国家主席习近平发表2026年新年贺词。 中国国家主席习近平于12月31日发表2027年新年贺词，每年贺词内容和措辞，都透露中国当局所关注的重点和未来走向。 在约十分钟的讲话中，习近平先总结中国经济表现和科技方面发展，其后谈到过去一年中国在国际外交上的“积极作用”；在国内方面，习又称自己“一直惦念着”就业就学、医疗和养老托育问题。 值得注意的是，贺词对台论述不再称“统一大势不可阻挡”，而是希望台湾同胞一同参…",
+    "content": "Xinhua / 新年前夕，中国国家主席习近平发表2026年新年贺词。 中国国家主席习近平于12月31日发表2027年新年贺词，每年贺词内容和措辞，都透露中国当局所关注的重点和未来走向。 在约十分钟的讲话中，习近平先总结中国经济表现和科技方面发展，其后谈到过去一年中国在国际外交上的“积极作用”；在国内方面，习又称自己“一直惦念着”就业就学、医疗和养老托育问题。 值得注意的是，贺词对台论述不再称“统一大势不可阻挡”，而是希望台湾同胞一同参与“两岸和平发展和祖国统一大业”；比起往年，贺词没提及“一国两制”，仅称祖国是港…"
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Why has the US banned Chinese cars?",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-31 23:16:36",
+    "author": "",
+    "description": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+    "content": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
@@ -33,15 +275,15 @@ const jsonData = [
     "content": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 19:25:36",
+    "title": "俄烏戰爭形勢在2026年有多出乎預料，未來又將如何發展？",
+    "link": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-31 19:45:45",
     "author": "",
-    "description": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "content": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+    "description": "EPA 莫斯科与基辅之间新一轮停火协议生效，预计将持续至2027年1月1日晚间。这是圣诞节及新年假期期间预定实施的三次停火中的第二次。 在星期三（12月30日）深夜最新一轮停火开始前，莫斯科与基辅互相指责对方发动造成伤亡的袭击。乌克兰当局表示，俄罗斯袭击关键基础设施后，超过40万个家庭的电力及供水中断。 停火开始前，双方各有约350名战俘获释并返回各自国家。 尽管俄罗斯在乌克兰各地的推进速度有所放缓，但随着这场战争即将届满五周年，针对经…",
+    "content": "EPA 莫斯科与基辅之间新一轮停火协议生效，预计将持续至2027年1月1日晚间。这是圣诞节及新年假期期间预定实施的三次停火中的第二次。 在星期三（12月30日）深夜最新一轮停火开始前，莫斯科与基辅互相指责对方发动造成伤亡的袭击。乌克兰当局表示，俄罗斯袭击关键基础设施后，超过40万个家庭的电力及供水中断。 停火开始前，双方各有约350名战俘获释并返回各自国家。 尽管俄罗斯在乌克兰各地的推进速度有所放缓，但随着这场战争即将届满五周年，针对经济和交通基础设施的袭击已日益成为战争的显著特征，对平民造成严重影响。BBC俄语（…"
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
@@ -99,17 +341,6 @@ const jsonData = [
     "content": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-    "pub_date": "2026-12-31 18:00:00",
-    "author": "",
-    "description": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
-    "content": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther."
-  },
-  {
     "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
     "feed_name": "NPR News",
     "category": "国外",
@@ -119,6 +350,17 @@ const jsonData = [
     "author": "",
     "description": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
     "content": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+    "pub_date": "2026-12-31 18:00:00",
+    "author": "",
+    "description": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
+    "content": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther."
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
@@ -132,37 +374,15 @@ const jsonData = [
     "content": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas."
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Morning news brief",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-    "pub_date": "2026-12-31 17:48:34",
-    "author": "",
-    "description": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm.",
-    "content": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm."
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/simp?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "俄烏戰爭形勢在2026年有多出乎預料，未來又將如何發展？",
-    "link": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 17:23:47",
+    "title": "特朗普簽署法律禁止中國電動車進口美國15年",
+    "link": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-31 15:27:38",
     "author": "",
-    "description": "EPA 莫斯科与基辅之间新一轮停火协议生效，预计将持续至2027年1月1日晚间。这是圣诞节及新年假期期间预定实施的三次停火中的第二次。 在星期三（12月30日）深夜最新一轮停火开始前，莫斯科与基辅互相指责对方发动造成伤亡的袭击。乌克兰当局表示，俄罗斯袭击关键基础设施后，超过40万个家庭的电力及供水中断。 停火开始前，双方各有约350名战俘获释并返回各自国家。 尽管俄罗斯在乌克兰各地的推进速度有所放缓，但随着这场战争即将届满五周年，针对经…",
-    "content": "EPA 莫斯科与基辅之间新一轮停火协议生效，预计将持续至2027年1月1日晚间。这是圣诞节及新年假期期间预定实施的三次停火中的第二次。 在星期三（12月30日）深夜最新一轮停火开始前，莫斯科与基辅互相指责对方发动造成伤亡的袭击。乌克兰当局表示，俄罗斯袭击关键基础设施后，超过40万个家庭的电力及供水中断。 停火开始前，双方各有约350名战俘获释并返回各自国家。 尽管俄罗斯在乌克兰各地的推进速度有所放缓，但随着这场战争即将届满五周年，针对经济和交通基础设施的袭击已日益成为战争的显著特征，对平民造成严重影响。BBC俄语（…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 16:35:33",
-    "author": "",
-    "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "content": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+    "description": "VCG via Getty Images / 特朗普最新签署的禁令，有效期长达15年。 白宫表示，美国总统唐纳德·特朗普（Donald Trump；川普）已签署法案，禁止中国汽车在美国销售，禁令将至少持续至2042年。 尽管美国现有对中国汽车征收的高额关税已实际上阻止中国汽车进入美国市场，但国会议员仍对国家安全和就业问题表示担忧，因此推出这项措施。 这项措施是华盛顿数十年来在汽车产业采取的最重大行动之一，并将允许美国商务部无限期延长禁令…",
+    "content": "VCG via Getty Images / 特朗普最新签署的禁令，有效期长达15年。 白宫表示，美国总统唐纳德·特朗普（Donald Trump；川普）已签署法案，禁止中国汽车在美国销售，禁令将至少持续至2042年。 尽管美国现有对中国汽车征收的高额关税已实际上阻止中国汽车进入美国市场，但国会议员仍对国家安全和就业问题表示担忧，因此推出这项措施。 这项措施是华盛顿数十年来在汽车产业采取的最重大行动之一，并将允许美国商务部无限期延长禁令。 中国批评美国“将经贸问题政治化、武器化”对特朗普签署该法案表达“强烈不满，坚…"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -209,15 +429,15 @@ const jsonData = [
     "content": "BBC / 美国与特朗普在联合国安理会会议上，因针对古巴的军事行动而遭受抨击。（英语影片） 美国总统特朗普（Donald Trump；川普）表示，美军周一（12月28日）对古巴发动“精确攻击”，摧毁了位于首都哈瓦那的军事设施及海军造船厂。 美国官员就袭击这个岛国提出了多项理由，而古巴总统米格尔·迪亚斯—卡内尔（Miguel Díaz-Canel）则称，这些空袭“完全没有正当理由”，联合国秘书长古特雷斯（António Guterres）表示，空袭违反国际法。 特朗普周一早上在“真相社交”（TRUTH Social）…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/simp?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "特朗普簽署法律禁止中國電動車進口美國15年",
-    "link": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 13:33:15",
+    "title": "洩露錄音稱人類「愚蠢」並使用侮辱性言辭 Meta AI 主管致歉",
+    "link": "https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-31 13:41:10",
     "author": "",
-    "description": "VCG via Getty Images / 特朗普最新签署的禁令，有效期长达15年。 白宫表示，美国总统唐纳德·特朗普（Donald Trump；川普）已签署法案，禁止中国汽车在美国销售，禁令将至少持续至2042年。 尽管美国现有对中国汽车征收的高额关税已实际上阻止中国汽车进入美国市场，但国会议员仍对国家安全和就业问题表示担忧，因此推出这项措施。 这项措施是华盛顿数十年来在汽车产业采取的最重大行动之一，并将允许美国商务部无限期延长禁令…",
-    "content": "VCG via Getty Images / 特朗普最新签署的禁令，有效期长达15年。 白宫表示，美国总统唐纳德·特朗普（Donald Trump；川普）已签署法案，禁止中国汽车在美国销售，禁令将至少持续至2042年。 尽管美国现有对中国汽车征收的高额关税已实际上阻止中国汽车进入美国市场，但国会议员仍对国家安全和就业问题表示担忧，因此推出这项措施。 这项措施是华盛顿数十年来在汽车产业采取的最重大行动之一，并将允许美国商务部无限期延长禁令。 此外，特朗普星期三（12月30日）亦签署公告，对进口美国的铜征收关税。从20…"
+    "description": "Bloomberg via Getty Images / Meta首席人工智慧长汪滔在6月于旧金山举行的彭博科技大会上发表演说。 Meta首席人工智能官汪滔（Alexandr Wang）因一段外泄露录音道歉。他在录音中称人类“愚蠢”，并使用了针对人类智力的冒犯性侮辱言辞。 他在去年夏天，矽谷初创公司创办人的一次静修活动中发表这些言论。录音由《纽约时报》取得，并于本周二报导中披露。 汪滔在会议中还暗示，AI（Artifical Intel…",
+    "content": "Bloomberg via Getty Images / Meta首席人工智慧长汪滔在6月于旧金山举行的彭博科技大会上发表演说。 Meta首席人工智能官汪滔（Alexandr Wang）因一段外泄露录音道歉。他在录音中称人类“愚蠢”，并使用了针对人类智力的冒犯性侮辱言辞。 他在去年夏天，矽谷初创公司创办人的一次静修活动中发表这些言论。录音由《纽约时报》取得，并于本周二报导中披露。 汪滔在会议中还暗示，AI（Artifical Intelligence；人工智能；人工智慧）可能在商业上超越人类，改变财富分配方式。 消…"
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/dual",
@@ -229,28 +449,6 @@ const jsonData = [
     "author": "",
     "description": "GRACE KAY, CORY WEINBERG2026年12月31日利用一个人工智能模型的答案来训练另一个模型被称为“蒸馏”，这已成为科技行业的一种普遍做法。但大多数公司的服务条款都禁止这种做法。 Jason Henry for The New York Times Last month, engineers at Elon Musk’s SpaceX and Tesla were told that their use of Ant…",
     "content": "GRACE KAY, CORY WEINBERG 2026年12月31日 利用一个人工智能模型的答案来训练另一个模型被称为“蒸馏”，这已成为科技行业的一种普遍做法。但大多数公司的服务条款都禁止这种做法。 Jason Henry for The New York Times Last month, engineers at Elon Musk’s SpaceX and Tesla were told that their use of Anthropic’s artificial intelligence model…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "洩露錄音稱人類「愚蠢」並使用侮辱性言辭 Meta AI主管致歉",
-    "link": "https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 12:43:09",
-    "author": "",
-    "description": "Bloomberg via Getty Images / Meta首席人工智慧长汪滔在6月于旧金山举行的彭博科技大会上发表演说。 Meta首席人工智能官汪滔（Alexandr Wang）因一段外泄露录音道歉。他在录音中称人类“愚蠢”，并使用了针对人类智力的冒犯性侮辱言辞。 他在去年夏天，矽谷初创公司创办人的一次静修活动中发表这些言论。录音由《纽约时报》取得，并于本周二报导中披露。 汪滔在会议中还暗示，AI（Artifical Intel…",
-    "content": "Bloomberg via Getty Images / Meta首席人工智慧长汪滔在6月于旧金山举行的彭博科技大会上发表演说。 Meta首席人工智能官汪滔（Alexandr Wang）因一段外泄露录音道歉。他在录音中称人类“愚蠢”，并使用了针对人类智力的冒犯性侮辱言辞。 他在去年夏天，矽谷初创公司创办人的一次静修活动中发表这些言论。录音由《纽约时报》取得，并于本周二报导中披露。 汪滔在会议中还暗示，AI（Artifical Intelligence；人工智能；人工智慧）可能在商业上超越人类，改变财富分配方式。 消…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "Gucci母公司老闆為「把大戶當擠乳牛般榨取」言論道歉",
-    "link": "https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 11:56:48",
-    "author": "",
-    "description": "@carmine.rotondaro/Luca de Meo / 观看：Gucci母公司老板称他们像“挤乳牛”一样从大客户口袋捞钱 （英文字幕） 古驰（Gucci）母公司老板因形容其高消费客户“疯狂”，且可“像乳牛一样”被榨干而致歉。 本周在社群媒体上分享的影片显示，开云集团（Kering，也拥有时装品牌巴黎世家与圣罗兰）大老板卢卡·德梅奥（Luca de Meo）于12月4日在一场内部古驰会议上发表这些言论。 对此，德梅奥在周三一份声…",
-    "content": "@carmine.rotondaro/Luca de Meo / 观看：Gucci母公司老板称他们像“挤乳牛”一样从大客户口袋捞钱 （英文字幕） 古驰（Gucci）母公司老板因形容其高消费客户“疯狂”，且可“像乳牛一样”被榨干而致歉。 本周在社群媒体上分享的影片显示，开云集团（Kering，也拥有时装品牌巴黎世家与圣罗兰）大老板卢卡·德梅奥（Luca de Meo）于12月4日在一场内部古驰会议上发表这些言论。 对此，德梅奥在周三一份声明中表示，他对部分言论“真的很抱歉”，并补充：“我们当时在进行艰难的对话，因为古…"
   },
   {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/dual",
@@ -273,28 +471,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images 李敖逝世八年后，他生前位于台北市大安区、收藏大量书籍与史料的书房即将因都市更新走入历史。儿子李戡近年整理父亲留下的藏书、手稿与文件，并首度开放故居参观，希望让更多人认识“真实的李敖”。 从党外运动、立法委员到两岸统一主张，李敖一生充满争议。面对外界不同评价，李戡认为，人们总会从自己的立场认识李敖，但父亲最值得被记住的，或许是始终忠于信念、坚持到底的人生态度。",
     "content": "Getty Images 李敖逝世八年后，他生前位于台北市大安区、收藏大量书籍与史料的书房即将因都市更新走入历史。儿子李戡近年整理父亲留下的藏书、手稿与文件，并首度开放故居参观，希望让更多人认识“真实的李敖”。 从党外运动、立法委员到两岸统一主张，李敖一生充满争议。面对外界不同评价，李戡认为，人们总会从自己的立场认识李敖，但父亲最值得被记住的，或许是始终忠于信念、坚持到底的人生态度。"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "《沙丘3》中國首映禮取消後獲准上映",
-    "link": "https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 10:25:00",
-    "author": "",
-    "description": "Reuters / 《沙丘：第三部》已被列入中国官方电影上映时间表，定于星期四上映。 尽管好莱坞（Hollywood；荷里活）电影《沙丘：第三部》（Dune: Part Three）在中国的首映礼及优先场放映被取消，但电影仍将按计划在中国上映。 据报，放映活动被取消与电影服装设计师的言论有关。她表示，提莫西·查拉梅（Timothée Chalamet；提摩西·夏勒梅／添麦菲·查洛美）穿着的一套服装，其设计灵感来自西藏流亡精神领袖达赖喇嘛…",
-    "content": "Reuters / 《沙丘：第三部》已被列入中国官方电影上映时间表，定于星期四上映。 尽管好莱坞（Hollywood；荷里活）电影《沙丘：第三部》（Dune: Part Three）在中国的首映礼及优先场放映被取消，但电影仍将按计划在中国上映。 据报，放映活动被取消与电影服装设计师的言论有关。她表示，提莫西·查拉梅（Timothée Chalamet；提摩西·夏勒梅／添麦菲·查洛美）穿着的一套服装，其设计灵感来自西藏流亡精神领袖达赖喇嘛。 电影原定于12月21日在中国举行首映礼，导演丹尼斯·维伦纽瓦（Denis V…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "California's Rose Parade postponed for first time ever over relentless storm",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 10:19:56",
-    "author": "",
-    "description": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-    "content": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
@@ -363,28 +539,6 @@ const jsonData = [
     "content": "Getty 2026年，可以说是“末日论”走入主流的一年。 今年秋季，英国政府仿效多个国家的做法，呼吁民众储备食物和瓶装水，以防极端天气、网络攻击或其他重大突发事件。 过去几年，矽谷不断传出关乎人类存亡的警告，这些声音在2026年尤其响亮。 9月，人工智能（AI）研究员雅各布·科克森（Jacob Coxon）辞去聊天机器人Claude开发商、AI巨头Anthropic的职务，成为新闻焦点。 他告诉BBC：“我相信，如果我们不放慢目前的发展速度，我们所有人很可能在不久的将来死去。” 这句话让人忍不住要再读一遍。 An…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "The 'quiet' Indian films that made a mark in 2026",
-    "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 07:17:53",
-    "author": "",
-    "description": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-    "content": "Indian cinema saw many smaller films win over audiences in unexpected ways this year."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-    "pub_date": "2026-12-31 06:44:09",
-    "author": "",
-    "description": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
-    "content": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -394,17 +548,6 @@ const jsonData = [
     "author": "",
     "description": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
     "content": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "California will ring in the New Year with heavy rain and snow",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-    "pub_date": "2026-12-31 03:57:31",
-    "author": "",
-    "description": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
-    "content": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
@@ -440,28 +583,6 @@ const jsonData = [
     "content": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-31 01:50:01",
-    "author": "",
-    "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-    "content": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-    "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-    "pub_date": "2026-12-31 01:31:40",
-    "author": "",
-    "description": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-    "content": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -471,17 +592,6 @@ const jsonData = [
     "author": "",
     "description": "Local police released footage showing the vehicle inside the damaged store.",
     "content": "Local police released footage showing the vehicle inside the damaged store."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-    "pub_date": "2026-12-31 01:16:54",
-    "author": "",
-    "description": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
-    "content": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack"
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
@@ -528,17 +638,6 @@ const jsonData = [
     "content": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "New Dune film to be released in China despite cancellation of premiere",
-    "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 20:51:21",
-    "author": "",
-    "description": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-    "content": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -550,17 +649,6 @@ const jsonData = [
     "content": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "What reasons are US leaders giving for Cuba strikes?",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 19:43:44",
-    "author": "",
-    "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "content": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -570,17 +658,6 @@ const jsonData = [
     "author": "",
     "description": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
     "content": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Google says cutting-edge AI code stolen in Christmas hack",
-    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 18:47:35",
-    "author": "",
-    "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-    "content": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
@@ -737,17 +814,6 @@ const jsonData = [
     "content": "储百亮, 郭莉莉 2026年12月30日 周一，哈瓦那一处古巴海军基地遭到美国打击后冒起滚滚浓烟。 The New York Times President Trump’s strike against Cuba could bolster Beijing’s campaign to absorb Taiwan by lending weight to an idea that China has applied to its own region: that a great power can impose it…"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "The end of the world? Why some experts are worried - and others aren't",
-    "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 09:03:49",
-    "author": "",
-    "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-    "content": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cq999npg0558o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -759,17 +825,6 @@ const jsonData = [
     "content": "BBC/ Emmanuel Lafont 想想自己的社交圈子，你可能很快便会把身边的人分成三大类。 第一类是能够带来纯粹快乐的人——每次见面，他们总能让你的心情变好；第二类完全相反，是会为你带来负面影响的人，他们令人难以忍受，只要有可能，你都会主动避免与他们相处。 然而两者之间还有一类关系，称为“矛盾关系”（ambivalent ties）：这些人带给你的帮助和伤害不相上下。他们可能是你的父母、兄弟姊妹、同事、朋友，甚至是伴侣。 与真正的敌人不同，你对他们有一定程度的喜爱甚至爱意，因此会尊重他们的意见，也关心他们的…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/ck200jzy0wgno/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧",
-    "link": "https://www.bbc.com/zhongwen/articles/ck200jzy0wgno/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 08:24:05",
-    "author": "",
-    "description": "Getty Images 2026年，香港及澳门多宗国安案件审结。在国安框架全面落实后，港府施政重心转向全方位对接国家发展大局。 黎智英、支联会骨干及黄之锋等人被判入狱，判决引发国际回响。澳门也迅速完成首宗国案审判。 国安执法亦延伸至出版及传媒等公共领域，公民空间持续受到关注。 与此同时，港府首次制定五年规划，进一步对接中国的发展战略。在经济增长预测上调之际，政府的管治模式与政策方向也出现新变化。 去年造成168人死亡的大埔宏福苑火灾，…",
-    "content": "Getty Images 2026年，香港及澳门多宗国安案件审结。在国安框架全面落实后，港府施政重心转向全方位对接国家发展大局。 黎智英、支联会骨干及黄之锋等人被判入狱，判决引发国际回响。澳门也迅速完成首宗国案审判。 国安执法亦延伸至出版及传媒等公共领域，公民空间持续受到关注。 与此同时，港府首次制定五年规划，进一步对接中国的发展战略。在经济增长预测上调之际，政府的管治模式与政策方向也出现新变化。 去年造成168人死亡的大埔宏福苑火灾，其影响贯穿2026年。从灾民安置、调查问责到周年悼念，这场灾难持续牵动香港社会。…"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c623385myrrxo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -779,17 +834,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images 中国上海公布新修订的出租车规定，首次将计程车与网约车纳入同一法规规管，重点清退无证网约车，惩治平台违规派单等行为。 新规定于12月20日实施，引发社会间两极意见。受网约车竞争影响的出租车司机表示近期日收入破千元人民币，终于迎来“春天”。但有市民反映叫车相当困难，严重影响出行，也有人关注被清退的网约车司机生计。 上海交通部门公布的数据显示，新例实施后，网约车在线车辆比同期下降一成许，估计约清退逾一万辆无牌网约车，…",
     "content": "Getty Images 中国上海公布新修订的出租车规定，首次将计程车与网约车纳入同一法规规管，重点清退无证网约车，惩治平台违规派单等行为。 新规定于12月20日实施，引发社会间两极意见。受网约车竞争影响的出租车司机表示近期日收入破千元人民币，终于迎来“春天”。但有市民反映叫车相当困难，严重影响出行，也有人关注被清退的网约车司机生计。 上海交通部门公布的数据显示，新例实施后，网约车在线车辆比同期下降一成许，估计约清退逾一万辆无牌网约车，平均接驾时间增加28%。 有学者向BBC中文指出，在经济下行的大环境下，网约车行…"
-  },
-  {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cr15534dyvejo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "2026台灣回顧：安全壓力持續、AI帶動經濟、九合一選舉",
-    "link": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-29 19:13:28",
-    "author": "",
-    "description": "Getty Images / 台湾今年四年一度的地方选举掀起热潮，结果也牵动2028年总统大选。 2026年元旦，台湾总统赖清德发表新年谈话。被问及北京未来一年对台动武的可能性时，他强调台湾“必须做最坏的打算”。 这一年，中国未公布举行大型围台军演，但持续透过灰色地带行动对台施压。台湾则持续强化防卫准备，并首次实施行动网路降速演练。 尽管两岸关系持续面临安全风险，沟通管道受限，台湾经济在AI（人工智慧；人工智能）及半导体需求带动下，迎来…",
-    "content": "Getty Images / 台湾今年四年一度的地方选举掀起热潮，结果也牵动2028年总统大选。 2026年元旦，台湾总统赖清德发表新年谈话。被问及北京未来一年对台动武的可能性时，他强调台湾“必须做最坏的打算”。 这一年，中国未公布举行大型围台军演，但持续透过灰色地带行动对台施压。台湾则持续强化防卫准备，并首次实施行动网路降速演练。 尽管两岸关系持续面临安全风险，沟通管道受限，台湾经济在AI（人工智慧；人工智能）及半导体需求带动下，迎来近半世纪罕见的高速成长。 此外，今年台湾也举行四年一度的九合一选举，选举结果牵动…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwj33nj21v55o/simp?at_medium=RSS&at_campaign=rss",
