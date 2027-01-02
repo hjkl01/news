@@ -1,25 +1,168 @@
 const jsonData = [
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
+    "id": "国外-NPR News-https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+    "feed_name": "NPR News",
     "category": "国外",
-    "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
-    "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2027-01-01 21:36:45",
+    "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+    "pub_date": "2027-01-02 09:13:46",
     "author": "",
-    "description": "Anadolu via Getty Images / 赖清德在新年讲话中重提台海两岸“互不隶属”，同时称两岸有责任“共同维持和平现状”。 台湾总统赖清德发表2027新年谈话，主题定为“以实力守护和平，以繁荣照顾人民”。这场谈话在国际社会高度关注台海情势、中国大陆解放军建军百年，以及香港移交30周年的背景下登场。 在元旦日早晨的演说中，身兼执政民主进步党主席的赖清德除了呈现台湾经济成绩亮眼之外，也提出中国国民党执政时期解严40周年的历史，…",
-    "content": "Anadolu via Getty Images / 赖清德在新年讲话中重提台海两岸“互不隶属”，同时称两岸有责任“共同维持和平现状”。 台湾总统赖清德发表2027新年谈话，主题定为“以实力守护和平，以繁荣照顾人民”。这场谈话在国际社会高度关注台海情势、中国大陆解放军建军百年，以及香港移交30周年的背景下登场。 在元旦日早晨的演说中，身兼执政民主进步党主席的赖清德除了呈现台湾经济成绩亮眼之外，也提出中国国民党执政时期解严40周年的历史，重申两岸都有责任以人民福祉为念，共同维持和平现状。 赖清德还以“香港经验”强调“…"
+    "description": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+    "content": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "pub_date": "2027-01-02 07:48:46",
+    "author": "",
+    "description": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "content": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-02 07:42:46",
+    "author": "",
+    "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    "content": "BBC News has been told British bases were not used in the US strikes on Friday evening."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-02 06:20:53",
+    "author": "",
+    "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "content": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-02 05:48:47",
+    "author": "",
+    "description": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+    "content": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Truck explosion in New York City injures eight people",
+    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-02 04:38:39",
+    "author": "",
+    "description": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+    "content": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+    "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-02 03:52:32",
+    "author": "",
+    "description": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+    "content": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-02 02:18:02",
+    "author": "",
+    "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+    "content": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
-    "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
     "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2027-01-01 21:10:09",
+    "pub_date": "2027-01-02 01:37:50",
     "author": "",
-    "description": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-    "content": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
+    "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+    "content": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+    "pub_date": "2027-01-02 01:24:12",
+    "author": "",
+    "description": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
+    "content": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "Inside Havana shipyard targeted by US strikes",
+    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-02 01:12:38",
+    "author": "",
+    "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+    "content": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 23:21:46",
+    "author": "",
+    "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+    "content": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+  },
+  {
+    "id": "国外-NPR News-https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+    "feed_name": "NPR News",
+    "category": "国外",
+    "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+    "pub_date": "2027-01-01 22:44:40",
+    "author": "",
+    "description": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
+    "content": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon."
+  },
+  {
+    "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC World",
+    "category": "国外",
+    "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+    "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 22:39:55",
+    "author": "",
+    "description": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+    "content": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead."
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+    "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2027-01-01 21:44:55",
+    "author": "",
+    "description": "Anadolu via Getty Images / 赖清德在新年讲话中重提台海两岸“互不隶属”，同时称两岸有责任“共同维持和平现状”。 台湾总统赖清德发表2027新年谈话，主题定为“以实力守护和平，以繁荣照顾人民”。这场谈话在国际社会高度关注台海情势、中国大陆解放军建军百年，以及香港移交30周年的背景下登场。 在元旦日早晨的演说中，身兼执政民主进步党主席的赖清德除了呈现台湾经济成绩亮眼之外，也提出中国国民党执政时期解严40周年的历史，…",
+    "content": "Anadolu via Getty Images / 赖清德在新年讲话中重提台海两岸“互不隶属”，同时称两岸有责任“共同维持和平现状”。 台湾总统赖清德发表2027新年谈话，主题定为“以实力守护和平，以繁荣照顾人民”。这场谈话在国际社会高度关注台海情势、中国大陆解放军建军百年，以及香港移交30周年的背景下登场。 在元旦日早晨的演说中，身兼执政民主进步党主席的赖清德除了呈现台湾经济成绩亮眼之外，也提出中国国民党执政时期解严40周年的历史，重申两岸都有责任以人民福祉为念，共同维持和平现状。 赖清德还以“香港经验”强调“…"
   },
   {
     "id": "国外-NPR News-https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
@@ -64,28 +207,6 @@ const jsonData = [
     "author": "",
     "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
     "content": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2027-01-01 19:03:29",
-    "author": "",
-    "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "content": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2027-01-01 18:41:37",
-    "author": "",
-    "description": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-    "content": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/simp?at_medium=RSS&at_campaign=rss",
@@ -154,17 +275,6 @@ const jsonData = [
     "content": "Getty Images 中国广东法院宣告“恒大地产集团”破产。这是恒大集团旗下地产业务子公司之一。 此前，母公司中国恒大集团已于2024年被香港法院清盘，翌年8月被香港交易所除牌；旗下其他地产子公司亦陆续进入破产程序。 去年8月，集团创始人许家印被深圳市中级法院判处无期徒刑，没收个人全部财产，并追缴违法所得，象征“恒大爆雷事件”告一段落。 是次再有旗下地产子公司被宣告破产，亦意味该房地产巨头帝国渐走向瓦解。 Getty Images / 恒大迅猛扩张的帝国大多建立在庞大借债之上，但这一态势在2020年碰上高墙。 …"
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-    "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2027-01-01 14:13:43",
-    "author": "",
-    "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-    "content": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cv622jp56npzo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -198,17 +308,6 @@ const jsonData = [
     "content": "Getty Images/Rockstar Games / 乔治·安东尼·理查森（左）表示，布比·艾克拥有“与其本人高度对应”的身体特征。 一名演员起诉《侠盗猎车手6》（Grand Theft Auto 6；GTA 6》的制作方，称该游戏其中一个角色的形像与自己高度相似。 乔治·安东尼·理查森（George Anthony Richardson）表示，他曾参与该游戏的动作捕捉扫描和录制，而布比·艾克（Boobie Ike）的部分影像“描绘出与他本人高度对应的可辨识面部、身体及表演特征”。 Rockstar Game…"
   },
   {
-    "id": "国外-NPR News-https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "The year ahead: What the world can expect in 2027",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-    "pub_date": "2027-01-01 13:00:00",
-    "author": "",
-    "description": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
-    "content": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?"
-  },
-  {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
@@ -229,17 +328,6 @@ const jsonData = [
     "author": "",
     "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
     "content": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2027-01-01 10:52:11",
-    "author": "",
-    "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-    "content": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
@@ -306,39 +394,6 @@ const jsonData = [
     "author": "",
     "description": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
     "content": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-    "pub_date": "2027-01-01 07:16:36",
-    "author": "",
-    "description": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
-    "content": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
-    "pub_date": "2027-01-01 06:52:55",
-    "author": "",
-    "description": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
-    "content": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects."
-  },
-  {
-    "id": "国外-NPR News-https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-    "feed_name": "NPR News",
-    "category": "国外",
-    "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-    "pub_date": "2027-01-01 06:50:49",
-    "author": "",
-    "description": "What the latest tariffs on Canadian imports will mean for the American car industry.",
-    "content": "What the latest tariffs on Canadian imports will mean for the American car industry."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
@@ -410,7 +465,7 @@ const jsonData = [
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」學者：對台論述轉趨「懷柔」",
+    "title": "習近平新年賀詞 冀台灣同胞參與「兩岸和平發展」 學者：對台論述轉趨「懷柔」",
     "link": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-31 23:58:46",
     "author": "",
@@ -704,17 +759,6 @@ const jsonData = [
     "content": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
   },
   {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 23:32:19",
-    "author": "",
-    "description": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-    "content": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
-  },
-  {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC World",
     "category": "国外",
@@ -724,17 +768,6 @@ const jsonData = [
     "author": "",
     "description": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
     "content": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "Resident investigated after eight killed in German building collapse",
-    "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 19:30:30",
-    "author": "",
-    "description": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-    "content": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cw077z4n8kgvo/simp?at_medium=RSS&at_campaign=rss",
@@ -751,12 +784,12 @@ const jsonData = [
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "譚秦東去世：鴻茅藥酒舊案再引中國網民悼念與反思",
+    "title": "譚秦東去世：八年前因質疑鴻茅藥酒遭跨省拘捕，舊案再引中國網民悼念與反思",
     "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-30 17:24:05",
     "author": "",
-    "description": "Hu Dingfeng / 取保候审走出看守所后，谭秦东说自己一度被吓得快要小便失禁。当时此事再次引发了对滥用警权的争议。 中国广东医生谭秦东于周一（12月28日）去世，享年47岁。他曾因公开质疑中国知名的“鸿茅药酒”而遭到警方跨省抓捕，该事件在当年备受瞩目。 其妻子刘璇于微博上发文，指谭秦东于本月上旬因心衰引发全身多个器官衰竭，周一凌晨心脏骤停、经医院抢救八小时后终告不治。 谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入鸿…",
-    "content": "Hu Dingfeng / 取保候审走出看守所后，谭秦东说自己一度被吓得快要小便失禁。当时此事再次引发了对滥用警权的争议。 中国广东医生谭秦东于周一（12月28日）去世，享年47岁。他曾因公开质疑中国知名的“鸿茅药酒”而遭到警方跨省抓捕，该事件在当年备受瞩目。 其妻子刘璇于微博上发文，指谭秦东于本月上旬因心衰引发全身多个器官衰竭，周一凌晨心脏骤停、经医院抢救八小时后终告不治。 谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被讨论。 鸿茅药酒的网站于谭…"
+    "description": "Hu Dingfeng / 取保候审走出看守所后，谭秦东说自己一度被吓得快要小便失禁。此事再次引发了对滥用警权的争议。 中国广东医生谭秦东于周一（12月28日）去世，享年47岁。他曾因公开质疑中国知名的“鸿茅药酒”而遭到警方跨省抓捕，该事件在当年备受瞩目。 其妻子刘璇于微博上发文，指谭秦东于本月上旬因心衰引发全身多个器官衰竭，周一凌晨心脏骤停、经医院抢救八小时后终告不治。 谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入鸿茅药…",
+    "content": "Hu Dingfeng / 取保候审走出看守所后，谭秦东说自己一度被吓得快要小便失禁。此事再次引发了对滥用警权的争议。 中国广东医生谭秦东于周一（12月28日）去世，享年47岁。他曾因公开质疑中国知名的“鸿茅药酒”而遭到警方跨省抓捕，该事件在当年备受瞩目。 其妻子刘璇于微博上发文，指谭秦东于本月上旬因心衰引发全身多个器官衰竭，周一凌晨心脏骤停、经医院抢救八小时后终告不治。 谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被讨论。 鸿茅药酒的网站于谭秦东…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/simp?at_medium=RSS&at_campaign=rss",
@@ -768,17 +801,6 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / 古巴总统迪亚斯—卡内尔（左）和委内瑞拉总统马杜罗是亲密盟友 美国周一（12月28日）凌晨对古巴的攻击，在委内瑞拉引发似曾相识的感觉。 针对古巴的行动中，哈瓦那一处军事设施与一艘海军船坞遭打击，几乎正好在美国部队突袭委内瑞拉首都加拉加斯一年后发生。 在那场改变委内瑞拉政治走向的军事行动中，他们逮捕了其领导人尼古拉斯·马杜罗（Nicolás Maduro），华府指控他贩运毒品与武器。 两次事件有明显相似之处，例…",
     "content": "Getty Images / 古巴总统迪亚斯—卡内尔（左）和委内瑞拉总统马杜罗是亲密盟友 美国周一（12月28日）凌晨对古巴的攻击，在委内瑞拉引发似曾相识的感觉。 针对古巴的行动中，哈瓦那一处军事设施与一艘海军船坞遭打击，几乎正好在美国部队突袭委内瑞拉首都加拉加斯一年后发生。 在那场改变委内瑞拉政治走向的军事行动中，他们逮捕了其领导人尼古拉斯·马杜罗（Nicolás Maduro），华府指控他贩运毒品与武器。 两次事件有明显相似之处，例如两次攻击都发生在清晨，美国事前在加勒比海大规模部署军力，并有报导称领导人曾获提…"
-  },
-  {
-    "id": "国外-BBC World-https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC World",
-    "category": "国外",
-    "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-    "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 16:25:19",
-    "author": "",
-    "description": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-    "content": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
   },
   {
     "id": "国外-BBC World-https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
@@ -836,17 +858,6 @@ const jsonData = [
     "content": "JULIAN GEWIRTZ 2026年12月30日 Chen Jining seemed destined for the highest levels of power in China. 陈吉宁似乎 注定 要在中国的 权力巅峰 占据一席之地。 A scientist by training who had served as mayor of Beijing and president of the prestigious Tsinghua University, Mr. Chen was a technoc…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/simp?at_medium=RSS&at_campaign=rss",
-    "feed_name": "BBC 中文版",
-    "category": "国外",
-    "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
-    "link": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-30 09:53:25",
-    "author": "",
-    "description": "AFP via Getty Images 美国总统特朗普（Donald Trump；川普）下令美军对古巴首都哈瓦那（Havana；夏湾拿）的军事设施及海军造船厂发动“精准打击”，声称摧毁当地的无人机及导弹计划，引发中国批评。 美国近年多次指控古巴与中国及俄罗斯等战略对手合作，亦关注中国据称利用古巴的情报设施监控美国军事活动。中古双方已否认指控。 美军此次行动是否意在削弱中国在西半球的战略布局？北京会如何回应？事件又会否改变拉丁美洲国家在…",
-    "content": "AFP via Getty Images 美国总统特朗普（Donald Trump；川普）下令美军对古巴首都哈瓦那（Havana；夏湾拿）的军事设施及海军造船厂发动“精准打击”，声称摧毁当地的无人机及导弹计划，引发中国批评。 美国近年多次指控古巴与中国及俄罗斯等战略对手合作，亦关注中国据称利用古巴的情报设施监控美国军事活动。中古双方已否认指控。 美军此次行动是否意在削弱中国在西半球的战略布局？北京会如何回应？事件又会否改变拉丁美洲国家在中美之间的选择，甚至影响台海局势？ BBC中文访问研究中美关系及拉丁美洲事务专家…"
-  },
-  {
     "id": "国外-纽约时报双语版-https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/dual",
     "feed_name": "纽约时报双语版",
     "category": "国外",
@@ -869,15 +880,15 @@ const jsonData = [
     "content": "BBC/ Emmanuel Lafont 想想自己的社交圈子，你可能很快便会把身边的人分成三大类。 第一类是能够带来纯粹快乐的人——每次见面，他们总能让你的心情变好；第二类完全相反，是会为你带来负面影响的人，他们令人难以忍受，只要有可能，你都会主动避免与他们相处。 然而两者之间还有一类关系，称为“矛盾关系”（ambivalent ties）：这些人带给你的帮助和伤害不相上下。他们可能是你的父母、兄弟姊妹、同事、朋友，甚至是伴侣。 与真正的敌人不同，你对他们有一定程度的喜爱甚至爱意，因此会尊重他们的意见，也关心他们的…"
   },
   {
-    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c623385myrrxo/simp?at_medium=RSS&at_campaign=rss",
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/simp?at_medium=RSS&at_campaign=rss",
     "feed_name": "BBC 中文版",
     "category": "国外",
-    "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
-    "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/simp?at_medium=RSS&at_campaign=rss",
-    "pub_date": "2026-12-29 22:28:49",
+    "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
+    "link": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-30 08:24:00",
     "author": "",
-    "description": "Getty Images 中国上海公布新修订的出租车规定，首次将计程车与网约车纳入同一法规规管，重点清退无证网约车，惩治平台违规派单等行为。 新规定于12月20日实施，引发社会间两极意见。受网约车竞争影响的出租车司机表示近期日收入破千元人民币，终于迎来“春天”。但有市民反映叫车相当困难，严重影响出行，也有人关注被清退的网约车司机生计。 上海交通部门公布的数据显示，新例实施后，网约车在线车辆比同期下降一成许，估计约清退逾一万辆无牌网约车，…",
-    "content": "Getty Images 中国上海公布新修订的出租车规定，首次将计程车与网约车纳入同一法规规管，重点清退无证网约车，惩治平台违规派单等行为。 新规定于12月20日实施，引发社会间两极意见。受网约车竞争影响的出租车司机表示近期日收入破千元人民币，终于迎来“春天”。但有市民反映叫车相当困难，严重影响出行，也有人关注被清退的网约车司机生计。 上海交通部门公布的数据显示，新例实施后，网约车在线车辆比同期下降一成许，估计约清退逾一万辆无牌网约车，平均接驾时间增加28%。 有学者向BBC中文指出，在经济下行的大环境下，网约车行…"
+    "description": "AFP via Getty Images 美国总统特朗普（Donald Trump；川普）下令美军对古巴首都哈瓦那（Havana；夏湾拿）的军事设施及海军造船厂发动“精准打击”，声称摧毁当地的无人机及导弹计划，引发中国批评。 美国近年多次指控古巴与中国及俄罗斯等战略对手合作，亦关注中国据称利用古巴的情报设施监控美国军事活动。中古双方已否认指控。 美军此次行动是否意在削弱中国在西半球的战略布局？北京会如何回应？事件又会否改变拉丁美洲国家在…",
+    "content": "AFP via Getty Images 美国总统特朗普（Donald Trump；川普）下令美军对古巴首都哈瓦那（Havana；夏湾拿）的军事设施及海军造船厂发动“精准打击”，声称摧毁当地的无人机及导弹计划，引发中国批评。 美国近年多次指控古巴与中国及俄罗斯等战略对手合作，亦关注中国据称利用古巴的情报设施监控美国军事活动。中古双方已否认指控。 美军此次行动是否意在削弱中国在西半球的战略布局？北京会如何回应？事件又会否改变拉丁美洲国家在中美之间的选择，甚至影响台海局势？ BBC中文访问研究中美关系及拉丁美洲事务专家…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwj33nj21v55o/simp?at_medium=RSS&at_campaign=rss",
@@ -887,8 +898,8 @@ const jsonData = [
     "link": "https://www.bbc.com/zhongwen/articles/cwj33nj21v55o/simp?at_medium=RSS&at_campaign=rss",
     "pub_date": "2026-12-29 19:05:52",
     "author": "",
-    "description": "2026年的中国大陆、台湾、香港、澳门，有哪些大事与瞬间让你印象深刻？ 这一年，中美领导人前所未有地四度会面，中国军政高层剧烈洗牌；港澳法庭写下多个关键的国安案判决；宏福苑大火过后，人们在伤痕中持续寻找公义。与此同时，也有台股创新高、港产太空人升空与中国动画《牛来》意外爆红的振奋时刻。",
-    "content": "2026年的中国大陆、台湾、香港、澳门，有哪些大事与瞬间让你印象深刻？ 这一年，中美领导人前所未有地四度会面，中国军政高层剧烈洗牌；港澳法庭写下多个关键的国安案判决；宏福苑大火过后，人们在伤痕中持续寻找公义。与此同时，也有台股创新高、港产太空人升空与中国动画《牛来》意外爆红的振奋时刻。"
+    "description": "2026年的中国大陆、台湾、香港、澳门，有哪些大事与瞬间让你印象深刻？ 这一年，中美领导人前所未有地四度会面，中国军政高层剧烈洗牌；港澳法庭写下多个关键的国安案判决；宏福苑大火过后，人们在伤痕中持续寻找公义。与此同时，也有台股创新高、港产太空人专家升空与中国动画《牛来》意外爆红的振奋时刻。",
+    "content": "2026年的中国大陆、台湾、香港、澳门，有哪些大事与瞬间让你印象深刻？ 这一年，中美领导人前所未有地四度会面，中国军政高层剧烈洗牌；港澳法庭写下多个关键的国安案判决；宏福苑大火过后，人们在伤痕中持续寻找公义。与此同时，也有台股创新高、港产太空人专家升空与中国动画《牛来》意外爆红的振奋时刻。"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/simp?at_medium=RSS&at_campaign=rss",
@@ -999,6 +1010,17 @@ const jsonData = [
     "author": "",
     "description": "Getty Images / 中国游客在俄罗斯旅游。图中并非被罚款游客。 一名中国游客在俄罗斯远东城市符拉迪沃斯托克（Vladivostok；中国旧称“海参崴”）旅游期间，因在微信发布涉及当地历史领土归属的影片，被俄罗斯法院以“煽动仇恨”为由，罚款1万卢布（122美元；803元人民币；4,006元新台币）。 据俄罗斯财经报章《生意人报》（Kommersant）及远东地方媒体PrimaMedia报道，这名来自中国黑龙江省的男子，俄文姓名音…",
     "content": "Getty Images / 中国游客在俄罗斯旅游。图中并非被罚款游客。 一名中国游客在俄罗斯远东城市符拉迪沃斯托克（Vladivostok；中国旧称“海参崴”）旅游期间，因在微信发布涉及当地历史领土归属的影片，被俄罗斯法院以“煽动仇恨”为由，罚款1万卢布（122美元；803元人民币；4,006元新台币）。 据俄罗斯财经报章《生意人报》（Kommersant）及远东地方媒体PrimaMedia报道，这名来自中国黑龙江省的男子，俄文姓名音译为范金宇（Фань Цзиньюй，中文姓名未获确认），在微信发布影片，将俄罗…"
+  },
+  {
+    "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/c623385myrrxo/simp?at_medium=RSS&at_campaign=rss",
+    "feed_name": "BBC 中文版",
+    "category": "国外",
+    "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
+    "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/simp?at_medium=RSS&at_campaign=rss",
+    "pub_date": "2026-12-25 10:51:25",
+    "author": "",
+    "description": "Getty Images 中国上海公布新修订的出租车规定，首次将计程车与网约车纳入同一法规规管，重点清退无证网约车，惩治平台违规派单等行为。 新规定于12月20日实施，引发社会间两极意见。受网约车竞争影响的出租车司机表示近期日收入破千元人民币，终于迎来“春天”。但有市民反映叫车相当困难，严重影响出行，也有人关注被清退的网约车司机生计。 上海交通部门公布的数据显示，新例实施后，网约车在线车辆比同期下降一成许，估计约清退逾一万辆无牌网约车，…",
+    "content": "Getty Images 中国上海公布新修订的出租车规定，首次将计程车与网约车纳入同一法规规管，重点清退无证网约车，惩治平台违规派单等行为。 新规定于12月20日实施，引发社会间两极意见。受网约车竞争影响的出租车司机表示近期日收入破千元人民币，终于迎来“春天”。但有市民反映叫车相当困难，严重影响出行，也有人关注被清退的网约车司机生计。 上海交通部门公布的数据显示，新例实施后，网约车在线车辆比同期下降一成许，估计约清退逾一万辆无牌网约车，平均接驾时间增加28%。 有学者向BBC中文指出，在经济下行的大环境下，网约车行…"
   },
   {
     "id": "国外-BBC 中文版-https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/simp?at_medium=RSS&at_campaign=rss",
