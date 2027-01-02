@@ -1,5 +1,170 @@
 const jsonData = [
   {
+    "id": "技术-Lobsters-https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "6K Monitors",
+    "link": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+    "pub_date": "2027-01-02 20:42:45",
+    "author": "etbe.coker.com.au via jeanthomas",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://data.pewdiepie.com/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+    "link": "https://data.pewdiepie.com/",
+    "pub_date": "2027-01-02 19:58:16",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+    "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+    "pub_date": "2027-01-02 19:48:35",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "link": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+    "pub_date": "2027-01-02 18:52:17",
+    "author": "media.ccc.de via dancer",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "credcheck v6.1 has been released",
+    "link": "https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/",
+    "pub_date": "2027-01-02 18:41:18",
+    "author": "postgresql.org via ndr",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://www.vidarholen.net/contents/blog/vga-latches/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "How and why Windows 3.1 used VGA latches to draw window outlines",
+    "link": "https://www.vidarholen.net/contents/blog/vga-latches/",
+    "pub_date": "2027-01-02 18:07:28",
+    "author": "vidarholen.net via nortti",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://alex-j-lowry.github.io/savia84l.html",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Savia 84LP homebrew Z80 trainer",
+    "link": "https://alex-j-lowry.github.io/savia84l.html",
+    "pub_date": "2027-01-02 17:26:46",
+    "author": "alex-j-lowry.github.io via classichasclass",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://font.subf.dev/?v=8",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+    "link": "https://font.subf.dev/?v=8",
+    "pub_date": "2027-01-02 16:15:53",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://sr.ht/~sircmpwn/thunderbolt/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "Thunderbolt: a runtime for the Bolt scripting language",
+    "link": "https://sr.ht/~sircmpwn/thunderbolt/",
+    "pub_date": "2027-01-02 15:54:58",
+    "author": "sr.ht via dirk",
+    "description": "You can find the actual announcement post with some web searching: it’s genuinely a cool mashup/remixing in the scripting space. Sadly, the pro-VC mods got “tired” of the proletarian dissent and banned the creator’s doma…",
+    "content": "You can find the actual announcement post with some web searching: it’s genuinely a cool mashup/remixing in the scripting space. Sadly, the pro-VC mods got “tired” of the proletarian dissent and banned the creator’s domain: Url is from banned origin drewdevaul…"
+  },
+  {
+    "id": "技术-Lobsters-https://bal-e.org/speed/krabby/2027/a-busy-three-months/",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "a busy three months",
+    "link": "https://bal-e.org/speed/krabby/2027/a-busy-three-months/",
+    "pub_date": "2027-01-02 14:25:11",
+    "author": "bal-e.org via fanf",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Blood language: More sweat and tears than proper benchmarking",
+    "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+    "pub_date": "2027-01-02 13:49:21",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+    "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+    "pub_date": "2027-01-02 12:43:15",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://ghost.hack.build",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "StarCraft Ghost Full Game Restored (Mostly)",
+    "link": "https://ghost.hack.build",
+    "pub_date": "2027-01-02 12:13:42",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Lobsters-https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+    "feed_name": "Lobsters",
+    "category": "技术",
+    "title": "meta: Add a neutral \"I disagree\" flag",
+    "link": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+    "pub_date": "2027-01-02 11:37:00",
+    "author": " by joshka",
+    "description": "I think in a lot of cases flags tend to be the only way some people can use to disagree with some point. I often do the opposite though - up vote something I disagree with and reply to it. This is in the interest of maki…",
+    "content": "I think in a lot of cases flags tend to be the only way some people can use to disagree with some point. I often do the opposite though - up vote something I disagree with and reply to it. This is in the interest of making discourse surface the ideas that are …"
+  },
+  {
+    "id": "技术-Hacker News-https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Stewart Brand has died",
+    "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "pub_date": "2027-01-02 10:42:33",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
     "id": "技术-Hacker News-https://www.petervijeh.com/projects/iran-strike",
     "feed_name": "Hacker News",
     "category": "技术",
@@ -22,17 +187,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://openaudible.org/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "OpenAudible has been discontinued",
-    "link": "https://openaudible.org/",
-    "pub_date": "2027-01-02 08:52:42",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://dl.acm.org/doi/10.1145/1283920.1283921",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -42,17 +196,6 @@ const jsonData = [
     "author": "dl.acm.org via ontouchstart",
     "description": "The very first Turing Award lecture. (ACM open access) Comments",
     "content": "The very first Turing Award lecture. (ACM open access) Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Outperforming Rust's HashMap with 300 Lines of C",
-    "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-    "pub_date": "2027-01-02 07:40:58",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-Hacker News-https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
@@ -66,12 +209,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://weirdstuff.com/",
+    "id": "技术-Hacker News-https://spacexsi.com/legal/terms-of-service",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Weirdstuff Warehouse Reopens",
-    "link": "https://weirdstuff.com/",
-    "pub_date": "2027-01-02 06:17:40",
+    "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+    "link": "https://spacexsi.com/legal/terms-of-service",
+    "pub_date": "2027-01-02 05:44:14",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -88,17 +231,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.heliosinc.ai/engineer",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-    "link": "https://www.heliosinc.ai/engineer",
-    "pub_date": "2027-01-02 05:00:50",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://arxiv.org/abs/2612.49265",
     "feed_name": "Hacker News",
     "category": "技术",
@@ -106,17 +238,6 @@ const jsonData = [
     "link": "https://arxiv.org/abs/2612.49265",
     "pub_date": "2027-01-02 04:54:03",
     "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "pg_statement_rollback v1.7 has been released",
-    "link": "https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/",
-    "pub_date": "2027-01-02 04:22:54",
-    "author": "postgresql.org via ndr",
     "description": "Comments",
     "content": "Comments"
   },
@@ -187,56 +308,12 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-    "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-    "pub_date": "2027-01-02 00:58:18",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Hacker News-https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
     "feed_name": "Hacker News",
     "category": "技术",
     "title": "Newer Claude seems more willing to implement user tracking",
     "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
     "pub_date": "2027-01-02 00:38:30",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Chongqing on Cyberpunk 35mm",
-    "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-    "pub_date": "2027-01-02 00:32:13",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://etbe.coker.com.au/2027/01/01/6k-monitors/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "6K Monitors",
-    "link": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
-    "pub_date": "2027-01-02 00:26:24",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
-    "link": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
-    "pub_date": "2027-01-02 00:00:15",
     "author": "",
     "description": "Comments",
     "content": "Comments"
@@ -273,17 +350,6 @@ const jsonData = [
     "author": "",
     "description": "编辑推荐：元旦前最后一个工作日去爬西安城墙，是作者学校初二、高二的惯例。初二从长乐门上去，走到永宁门再折返，每到一个门，就在班里那份通关文牒上盖一个章。 原文：“我还给我们班主任和语文老师拍了几张照片，这是我唯一有的珍贵历史班主任照片资料” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2027-01-02.html",
     "content": "编辑推荐：元旦前最后一个工作日去爬西安城墙，是作者学校初二、高二的惯例。初二从长乐门上去，走到永宁门再折返，每到一个门，就在班里那份通关文牒上盖一个章。 原文：“我还给我们班主任和语文老师拍了几张照片，这是我唯一有的珍贵历史班主任照片资料” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2027-01-02.html"
-  },
-  {
-    "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/92/174849/rss",
-    "feed_name": "十年之约",
-    "category": "技术",
-    "title": "心碎念 Part#2",
-    "link": "https://www.foreverblog.cn/daily/read/92/174849/rss",
-    "pub_date": "2027-01-02 00:00:05",
-    "author": "",
-    "description": "编辑推荐：作者 12 月 7 日在被窝里记了个梦，梦里逛到一个个人网站，几天前刚停止运营，成了存档站。网站大概是偶然火起来的，站长用来表达自己的地方，一下子被许多人审视。 原文：“总有一些观点不合的对其大肆批评，也有许多人看到这个站火了之后开始用 AI 复刻整个站点或里面的动效。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2027-01-02.html",
-    "content": "编辑推荐：作者 12 月 7 日在被窝里记了个梦，梦里逛到一个个人网站，几天前刚停止运营，成了存档站。网站大概是偶然火起来的，站长用来表达自己的地方，一下子被许多人审视。 原文：“总有一些观点不合的对其大肆批评，也有许多人看到这个站火了之后开始用 AI 复刻整个站点或里面的动效。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2027-01-02.html"
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/92/174648/rss",
@@ -429,39 +495,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://news.ycombinator.com/item?id=51146328",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "Ask HN: What career will you switch to when AI replaces developers?",
-    "link": "https://news.ycombinator.com/item?id=51146328",
-    "pub_date": "2027-01-01 21:04:49",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Hacker News-https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "localhost has automatic subdomains",
-    "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-    "pub_date": "2027-01-01 20:46:10",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Solving Advent of Code “Amplification Circuit” in Co",
-    "link": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
-    "pub_date": "2027-01-01 19:47:46",
-    "author": "abhinavsarkar.net by abhin4v",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -517,17 +550,6 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://sajidanwar.com/blog/2026/contributing-to-firefox/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Contributing to Firefox in 2026",
-    "link": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
-    "pub_date": "2027-01-01 05:55:45",
-    "author": "sajidanwar.com via freddyb",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://zyghost.com/articles/expert-witness.html",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -539,24 +561,13 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Hacker News-https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+    "id": "技术-Hacker News-https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
-    "link": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
-    "pub_date": "2027-01-01 04:10:46",
+    "title": "The Anthropocene Reviewed: Auld Lang Syne (2019) [audio]",
+    "link": "https://www.wnycstudios.org/podcasts/anthropocene-reviewed/episodes/anthropocene-reviewed-auld-lang-syne",
+    "pub_date": "2027-01-01 03:22:03",
     "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://orlp.net/blog/anchorsort/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-    "link": "https://orlp.net/blog/anchorsort/",
-    "pub_date": "2027-01-01 03:55:40",
-    "author": "orlp.net via fanf",
     "description": "Comments",
     "content": "Comments"
   },
@@ -568,17 +579,6 @@ const jsonData = [
     "link": "https://river.ai/river-1-base",
     "pub_date": "2027-01-01 02:35:42",
     "author": "",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://bernsteinbear.com/blog/tiny-proof/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Building a tiny proof checker",
-    "link": "https://bernsteinbear.com/blog/tiny-proof/",
-    "pub_date": "2027-01-01 01:51:55",
-    "author": "bernsteinbear.com via eatonphil",
     "description": "Comments",
     "content": "Comments"
   },
@@ -726,17 +726,6 @@ const jsonData = [
     "content": "编辑推荐：展锐 Android 设备在休眠唤醒阶段触发看门狗 FIQ，作者查到 CPU0 上的 ttyS1 串口中断有问题。用调试工具 drgn 读取串口结构体时，接收的 231 帧全是错误帧。 原文：“累计触发 3,492,729 次（其余 7 核为 0）” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2027-01-01.html"
   },
   {
-    "id": "技术-Lobsters-https://leejo.github.io/2026/12/31/liability/",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Maybe We're All A Bit Liable?",
-    "link": "https://leejo.github.io/2026/12/31/liability/",
-    "pub_date": "2026-12-31 22:24:59",
-    "author": "leejo.github.io via LolPython",
-    "description": "Comments",
-    "content": "Comments"
-  },
-  {
     "id": "技术-Lobsters-https://roblillack.net/write-html-email",
     "feed_name": "Lobsters",
     "category": "技术",
@@ -748,15 +737,15 @@ const jsonData = [
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://alexalejandre.com/interviews/doug-moen/",
-    "feed_name": "Lobsters",
+    "id": "技术-Hacker News-https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+    "feed_name": "Hacker News",
     "category": "技术",
-    "title": "Lobsters Interview with Doug Moen",
-    "link": "https://alexalejandre.com/interviews/doug-moen/",
-    "pub_date": "2026-12-31 18:02:48",
-    "author": "alexalejandre.com by veqq",
-    "description": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: how computers could serve their…",
-    "content": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: how computers could serve their users, like Alan Kay's STEPS sought doc…"
+    "title": "How many hours does it take to make a friend?",
+    "link": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+    "pub_date": "2026-12-31 17:24:37",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
   },
   {
     "id": "技术-Hacker News-https://suvirbhargav.github.io/claymaid/",
@@ -768,17 +757,6 @@ const jsonData = [
     "author": "",
     "description": "Comments",
     "content": "Comments"
-  },
-  {
-    "id": "技术-Lobsters-https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-    "feed_name": "Lobsters",
-    "category": "技术",
-    "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
-    "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-    "pub_date": "2026-12-31 15:19:44",
-    "author": "gnu.org via vu3rdd",
-    "description": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above lin…",
-    "content": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mo…"
   },
   {
     "id": "技术-安全客-https://www.anquanke.com/post/id/316768",
@@ -841,24 +819,35 @@ const jsonData = [
     "content": ""
   },
   {
-    "id": "技术-Hacker News-https://en.wikipedia.org/wiki/Nth_Country_Experiment",
+    "id": "技术-Hacker News-https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
     "feed_name": "Hacker News",
     "category": "技术",
-    "title": "The Nth Country Experiment",
-    "link": "https://en.wikipedia.org/wiki/Nth_Country_Experiment",
-    "pub_date": "2026-12-31 10:48:44",
+    "title": "My 250-kilowatt home radar system",
+    "link": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+    "pub_date": "2026-12-31 07:56:19",
     "author": "",
     "description": "Comments",
     "content": "Comments"
   },
   {
-    "id": "技术-Lobsters-https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-    "feed_name": "Lobsters",
+    "id": "技术-Hacker News-https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+    "feed_name": "Hacker News",
     "category": "技术",
-    "title": "I just stole $960 from the lemmy.1095.me spambots",
-    "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-    "pub_date": "2026-12-31 08:07:36",
-    "author": "fedia.io via FedericoSchonborn",
+    "title": "3D printing: How we print our own server parts",
+    "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+    "pub_date": "2026-12-31 02:55:50",
+    "author": "",
+    "description": "Comments",
+    "content": "Comments"
+  },
+  {
+    "id": "技术-Hacker News-https://techiavellian.com/fonts-can-do-what",
+    "feed_name": "Hacker News",
+    "category": "技术",
+    "title": "Fonts Can Do What?",
+    "link": "https://techiavellian.com/fonts-can-do-what",
+    "pub_date": "2026-12-31 00:18:18",
+    "author": "",
     "description": "Comments",
     "content": "Comments"
   },
@@ -960,17 +949,6 @@ const jsonData = [
     "author": "",
     "description": "编辑推荐：搬家后家里的小主机第四次崩溃，博客跟着掉线，作者把 Halo 和 Ghost 下线了。年初还天天用的服务器面板 1Panel，机器上常驻了 AI agent 之后，作者再没打开过它，11 月底干脆拆掉。 原文：“想看哪个容器吃内存、想挪个目录，开个对话框说一句就完事儿了，躺在床上拿手机也能说。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-31.html",
     "content": "编辑推荐：搬家后家里的小主机第四次崩溃，博客跟着掉线，作者把 Halo 和 Ghost 下线了。年初还天天用的服务器面板 1Panel，机器上常驻了 AI agent 之后，作者再没打开过它，11 月底干脆拆掉。 原文：“想看哪个容器吃内存、想挪个目录，开个对话框说一句就完事儿了，躺在床上拿手机也能说。” 来自十年之约“今天读什么”：https://www.foreverblog.cn/daily/2026-12-31.html"
-  },
-  {
-    "id": "技术-Hacker News-https://github.com/idlehandsdev/the-bell",
-    "feed_name": "Hacker News",
-    "category": "技术",
-    "title": "The Bell: A Muon Detecting Christmas Ornament",
-    "link": "https://github.com/idlehandsdev/the-bell",
-    "pub_date": "2026-12-30 07:25:45",
-    "author": "",
-    "description": "Comments",
-    "content": "Comments"
   },
   {
     "id": "技术-十年之约-https://www.foreverblog.cn/daily/read/88/174068/rss",
@@ -1525,6 +1503,28 @@ const jsonData = [
     "author": "",
     "description": "作者：Zhiguo Ding、Zhenyu Wang、Liu Yang、Xiaoyang Zhang、Yang Zhao、Tao Liu、Jin Nie、Xiaolong Wu、Wanpeng Pan 原文链接：https://arxiv.org/pdf/2612.27884v2 摘要 移动图形用户界面（GUI）智能体如今已能直接操作手机界面，完成授权、支付与内容发布等操作，由此引入的内容安全风险...",
     "content": "作者：Zhiguo Ding、Zhenyu Wang、Liu Yang、Xiaoyang Zhang、Yang Zhao、Tao Liu、Jin Nie、Xiaolong Wu、Wanpeng Pan 原文链接：https://arxiv.org/pdf/2612.27884v2 摘要 移动图形用户界面（GUI）智能体如今已能直接操作手机界面，完成授权、支付与内容发布等操作，由此引入的内容安全风险..."
+  },
+  {
+    "id": "技术-Seebug Paper-https://paper.seebug.org/3550",
+    "feed_name": "Seebug Paper",
+    "category": "技术",
+    "title": "SPOT：特征存在性引导的医疗数据梯度反演攻击",
+    "link": "https://paper.seebug.org/3550",
+    "pub_date": "2026-12-18 16:33:11",
+    "author": "",
+    "description": "作者：Yingying Huang，Zirui Gong，Jianting Ning，Min Luo，Zongyang Zhang，Leo Yu Zhang 原文链接：https://arxiv.org/pdf/2612.16802v2 摘要 梯度反演攻击（Gradient Inversion Attacks, GIAs）对联邦学习（Federated Learning, FL）构成了严重的隐私威...",
+    "content": "作者：Yingying Huang，Zirui Gong，Jianting Ning，Min Luo，Zongyang Zhang，Leo Yu Zhang 原文链接：https://arxiv.org/pdf/2612.16802v2 摘要 梯度反演攻击（Gradient Inversion Attacks, GIAs）对联邦学习（Federated Learning, FL）构成了严重的隐私威..."
+  },
+  {
+    "id": "技术-阮一峰的网络日志-http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+    "feed_name": "阮一峰的网络日志",
+    "category": "技术",
+    "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+    "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+    "pub_date": "2026-12-18 08:12:18",
+    "author": "阮一峰",
+    "description": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（via） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做\"Aweso…",
+    "content": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（ via ） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做\"Awesome xxx\"，比如 Awesome Java、Awesom…"
   }
 ];
 
